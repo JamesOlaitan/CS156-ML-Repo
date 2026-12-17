@@ -1,0 +1,473 @@
+{
+  "checkpoint": {
+    "package_version": "0.11.0",
+    "type": "rapid",
+    "url": "https://drive.google.com/uc?id=1gbC1-c7c0EQOPPAVpGWubezeEW8grVwc",
+    "sha256": "65aae8465eed5e65df66a24ea7370715579f9e5435098d06fe18bdb1e267e997"
+  },
+  "device": "cpu",
+  "torch_version": "2.8.0",
+  "seed": 156,
+  "head_lr": 0.001,
+  "tail_lr": 2e-05,
+  "move_rank": 16,
+  "risk_hidden_width": 48,
+  "move_loss_weight": 0.3,
+  "batch_size": 128,
+  "encoder_batch_size": 128,
+  "max_epochs": 16,
+  "prefix_tokens_per_board": [
+    8,
+    1024
+  ],
+  "encoder_output_width": 1024,
+  "move_vocabulary_size": 1880,
+  "prefix_unique_inputs": 40071,
+  "prefix_seconds": 10.858712874993216,
+  "prefix_reused_inputs": 8642,
+  "prefix_device": "mps",
+  "ratings": {
+    "active_train_medians": {
+      "bullet": 1282,
+      "rapid": 1069
+    },
+    "missing_active_rows": 24,
+    "missing_opponent_rows": 36026,
+    "missing_by_format_split": [
+      {
+        "format": "bullet",
+        "split": "test",
+        "n": 1145,
+        "missing_active_rows": 0,
+        "missing_opponent_rows": 1025
+      },
+      {
+        "format": "bullet",
+        "split": "train",
+        "n": 30417,
+        "missing_active_rows": 12,
+        "missing_opponent_rows": 27086
+      },
+      {
+        "format": "bullet",
+        "split": "validation",
+        "n": 1403,
+        "missing_active_rows": 0,
+        "missing_opponent_rows": 1260
+      },
+      {
+        "format": "rapid",
+        "split": "test",
+        "n": 368,
+        "missing_active_rows": 0,
+        "missing_opponent_rows": 356
+      },
+      {
+        "format": "rapid",
+        "split": "train",
+        "n": 1425,
+        "missing_active_rows": 12,
+        "missing_opponent_rows": 1238
+      },
+      {
+        "format": "rapid",
+        "split": "validation",
+        "n": 5496,
+        "missing_active_rows": 0,
+        "missing_opponent_rows": 5061
+      }
+    ]
+  },
+  "clock_encoding": {
+    "fields": [
+      "pre_clock_seconds",
+      "opponent_pre_clock_seconds",
+      "base_seconds",
+      "increment_seconds",
+      "ply"
+    ],
+    "log1p_train_medians": [
+      3.6189933266497696,
+      3.505557396986398,
+      4.110873864173311,
+      0.0,
+      3.58351893845611
+    ],
+    "filled_train_mean": [
+      3.5200450512905155,
+      3.385248578169165,
+      4.163070180988593,
+      0.054548008153014006,
+      3.5160865448986685
+    ],
+    "filled_train_std": [
+      0.9059629917630871,
+      1.0318065546039585,
+      0.5741989281555989,
+      0.21379793200474964,
+      0.5718733218554972
+    ]
+  },
+  "models": {
+    "maia_context": {
+      "validation_history": [
+        {
+          "epoch": 1,
+          "macro_ap": 0.1692132563436522,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 2,
+          "macro_ap": 0.15666821260201708,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 3,
+          "macro_ap": 0.1556336151096811,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 4,
+          "macro_ap": 0.16181929239421272,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 5,
+          "macro_ap": 0.16013030572050813,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 6,
+          "macro_ap": 0.16485342346604853,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 7,
+          "macro_ap": 0.16104775350106387,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 8,
+          "macro_ap": 0.16680812453696478,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 9,
+          "macro_ap": 0.1713351396795061,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 10,
+          "macro_ap": 0.16866948673613802,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 11,
+          "macro_ap": 0.16931195046910036,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 12,
+          "macro_ap": 0.1715773376154739,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 13,
+          "macro_ap": 0.17252759574893858,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 14,
+          "macro_ap": 0.17518884581326183,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 15,
+          "macro_ap": 0.17293682620950965,
+          "macro_move_log_loss": null
+        },
+        {
+          "epoch": 16,
+          "macro_ap": 0.17475517461687354,
+          "macro_move_log_loss": null
+        }
+      ],
+      "risk_epoch": 14,
+      "move_epoch": null,
+      "trainable_head_parameters": 1154,
+      "trainable_encoder_parameters": 0,
+      "seconds": 1.3904364579939283
+    },
+    "maia_frozen": {
+      "validation_history": [
+        {
+          "epoch": 1,
+          "macro_ap": 0.20477566830573718,
+          "macro_move_log_loss": 1.6404342651367188
+        },
+        {
+          "epoch": 2,
+          "macro_ap": 0.2291617459673049,
+          "macro_move_log_loss": 1.636629343032837
+        },
+        {
+          "epoch": 3,
+          "macro_ap": 0.2647384975688579,
+          "macro_move_log_loss": 1.635636329650879
+        },
+        {
+          "epoch": 4,
+          "macro_ap": 0.26856784456536664,
+          "macro_move_log_loss": 1.6345731019973755
+        },
+        {
+          "epoch": 5,
+          "macro_ap": 0.2711782247735016,
+          "macro_move_log_loss": 1.6349701881408691
+        },
+        {
+          "epoch": 6,
+          "macro_ap": 0.27670661607107266,
+          "macro_move_log_loss": 1.633085012435913
+        },
+        {
+          "epoch": 7,
+          "macro_ap": 0.2807229493212875,
+          "macro_move_log_loss": 1.6333503723144531
+        },
+        {
+          "epoch": 8,
+          "macro_ap": 0.28702116819521595,
+          "macro_move_log_loss": 1.635434627532959
+        },
+        {
+          "epoch": 9,
+          "macro_ap": 0.2761560114471118,
+          "macro_move_log_loss": 1.6377205848693848
+        },
+        {
+          "epoch": 10,
+          "macro_ap": 0.2773467165012654,
+          "macro_move_log_loss": 1.6392555236816406
+        },
+        {
+          "epoch": 11,
+          "macro_ap": 0.27348945629516375,
+          "macro_move_log_loss": 1.6414363384246826
+        },
+        {
+          "epoch": 12,
+          "macro_ap": 0.2736698514238973,
+          "macro_move_log_loss": 1.6455594301223755
+        },
+        {
+          "epoch": 13,
+          "macro_ap": 0.27256902468049643,
+          "macro_move_log_loss": 1.6504008769989014
+        },
+        {
+          "epoch": 14,
+          "macro_ap": 0.2683916473923287,
+          "macro_move_log_loss": 1.6516358852386475
+        },
+        {
+          "epoch": 15,
+          "macro_ap": 0.2705206408674772,
+          "macro_move_log_loss": 1.6555068492889404
+        },
+        {
+          "epoch": 16,
+          "macro_ap": 0.2667141409076519,
+          "macro_move_log_loss": 1.6616121530532837
+        }
+      ],
+      "risk_epoch": 8,
+      "move_epoch": 6,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 0,
+      "seconds": 10.500325207976857
+    },
+    "maia_shared": {
+      "validation_history": [
+        {
+          "epoch": 1,
+          "macro_ap": 0.20501333189824453,
+          "macro_move_log_loss": 1.6322309970855713
+        },
+        {
+          "epoch": 2,
+          "macro_ap": 0.2309713989565726,
+          "macro_move_log_loss": 1.6262208223342896
+        },
+        {
+          "epoch": 3,
+          "macro_ap": 0.26585003955205166,
+          "macro_move_log_loss": 1.6244062185287476
+        },
+        {
+          "epoch": 4,
+          "macro_ap": 0.2695343247283345,
+          "macro_move_log_loss": 1.6239373683929443
+        },
+        {
+          "epoch": 5,
+          "macro_ap": 0.2719686654087314,
+          "macro_move_log_loss": 1.6254847049713135
+        },
+        {
+          "epoch": 6,
+          "macro_ap": 0.2759055964761673,
+          "macro_move_log_loss": 1.6252343654632568
+        },
+        {
+          "epoch": 7,
+          "macro_ap": 0.28130208014299846,
+          "macro_move_log_loss": 1.6277008056640625
+        },
+        {
+          "epoch": 8,
+          "macro_ap": 0.2872874843379937,
+          "macro_move_log_loss": 1.6310698986053467
+        },
+        {
+          "epoch": 9,
+          "macro_ap": 0.2763457279061307,
+          "macro_move_log_loss": 1.636439323425293
+        },
+        {
+          "epoch": 10,
+          "macro_ap": 0.2781952069776806,
+          "macro_move_log_loss": 1.6405333280563354
+        },
+        {
+          "epoch": 11,
+          "macro_ap": 0.2737901574259522,
+          "macro_move_log_loss": 1.6459519863128662
+        },
+        {
+          "epoch": 12,
+          "macro_ap": 0.2739233973054799,
+          "macro_move_log_loss": 1.653937816619873
+        },
+        {
+          "epoch": 13,
+          "macro_ap": 0.2740082238276445,
+          "macro_move_log_loss": 1.6632375717163086
+        },
+        {
+          "epoch": 14,
+          "macro_ap": 0.26913451390639176,
+          "macro_move_log_loss": 1.6681855916976929
+        },
+        {
+          "epoch": 15,
+          "macro_ap": 0.2709701220427981,
+          "macro_move_log_loss": 1.6757009029388428
+        },
+        {
+          "epoch": 16,
+          "macro_ap": 0.2674820999350643,
+          "macro_move_log_loss": 1.6877717971801758
+        }
+      ],
+      "risk_epoch": 8,
+      "move_epoch": 4,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 2101248,
+      "seconds": 95.92300070900819
+    },
+    "maia_separate": {
+      "validation_history": [
+        {
+          "epoch": 1,
+          "macro_ap": 0.20511721150981566,
+          "macro_move_log_loss": 1.6354913711547852
+        },
+        {
+          "epoch": 2,
+          "macro_ap": 0.23059364207942618,
+          "macro_move_log_loss": 1.6300017833709717
+        },
+        {
+          "epoch": 3,
+          "macro_ap": 0.2654327402558137,
+          "macro_move_log_loss": 1.6262428760528564
+        },
+        {
+          "epoch": 4,
+          "macro_ap": 0.26867430560882083,
+          "macro_move_log_loss": 1.6231622695922852
+        },
+        {
+          "epoch": 5,
+          "macro_ap": 0.26983155924682256,
+          "macro_move_log_loss": 1.6227866411209106
+        },
+        {
+          "epoch": 6,
+          "macro_ap": 0.2754320915548007,
+          "macro_move_log_loss": 1.620760440826416
+        },
+        {
+          "epoch": 7,
+          "macro_ap": 0.28060394097156194,
+          "macro_move_log_loss": 1.6204240322113037
+        },
+        {
+          "epoch": 8,
+          "macro_ap": 0.2854239116159988,
+          "macro_move_log_loss": 1.6226696968078613
+        },
+        {
+          "epoch": 9,
+          "macro_ap": 0.27450802722783485,
+          "macro_move_log_loss": 1.6253582239151
+        },
+        {
+          "epoch": 10,
+          "macro_ap": 0.27721309888981066,
+          "macro_move_log_loss": 1.6270697116851807
+        },
+        {
+          "epoch": 11,
+          "macro_ap": 0.27295340007839136,
+          "macro_move_log_loss": 1.629831314086914
+        },
+        {
+          "epoch": 12,
+          "macro_ap": 0.27078681598453913,
+          "macro_move_log_loss": 1.6352810859680176
+        },
+        {
+          "epoch": 13,
+          "macro_ap": 0.2728479781211428,
+          "macro_move_log_loss": 1.6400761604309082
+        },
+        {
+          "epoch": 14,
+          "macro_ap": 0.26783513650186663,
+          "macro_move_log_loss": 1.6441676616668701
+        },
+        {
+          "epoch": 15,
+          "macro_ap": 0.26757329549860814,
+          "macro_move_log_loss": 1.6478145122528076
+        },
+        {
+          "epoch": 16,
+          "macro_ap": 0.26411149813983564,
+          "macro_move_log_loss": 1.6556243896484375
+        }
+      ],
+      "risk_epoch": 8,
+      "move_epoch": 7,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 4202496,
+      "seconds": 72.0838192079973
+    }
+  },
+  "selected_by_validation": {
+    "risk": "maia_shared",
+    "move": "maia_separate"
+  }
+}

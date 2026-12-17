@@ -1,0 +1,263 @@
+{
+  "source_sha256": "b7c5dbaceed4bb2ffa4b84ab180f561bf647f5535886484a3bc7f21d6b808315",
+  "thresholds": [
+    0.05,
+    0.1,
+    0.15
+  ],
+  "target": "Positive if native Stockfish expected game points lost are at least the threshold. Compare integer expected-points ticks out of 2000, including values exactly on the cutoff.",
+  "training": "Re-fit the six pooled scratch and Maia risk model variants at 0.05 and 0.15 with the original candidate grids and update rules. The independently validated 0.10 fits were reused after checking every original label.",
+  "selection": "Independent within each cutoff. Choose configurations, checkpoints and model using average precision averaged equally over Bullet and Rapid validation. List order resolves exact model ties.",
+  "AP_reference": "A constant risk score based on pooled training frequency. Its AP equals the actual prevalence in the evaluated subset. Macro averages are equal by format.",
+  "AP_lift": "Model AP minus the prevalence in the same split and format. The ratio divides AP by prevalence; the macro ratio divides macro AP by mean format prevalence.",
+  "bootstrap": {
+    "seed": 156,
+    "draws": 4000,
+    "unit": "Whole test games within each format",
+    "comparison": "AP lift against the constant score on each draw",
+    "interval": "2.5th and 97.5th percentiles conditional on the fitted models"
+  },
+  "limits": "This is a comparison on the same previously inspected test games across different, nested targets. Absolute AP changes partly track prevalence. Finite engine searches can shift labels near a cutoff. Thresholds were fixed before the comparison.",
+  "fits": [
+    {
+      "cutoff": 0.1,
+      "reused_published_fit": true,
+      "model": "XGBoost",
+      "training_scope": "pooled",
+      "depth": 3,
+      "learning_rate": 0.06,
+      "regularization": 3.0,
+      "split_cost": 0.05,
+      "min_leaf": 319,
+      "max_bins": 32,
+      "max_steps": 104,
+      "step": 96,
+      "candidate": "depth_3",
+      "validation_ap": 0.25485422459673457,
+      "checkpoint": "baseline_checkpoints/xgboost_pooled.json"
+    },
+    {
+      "cutoff": 0.1,
+      "reused_published_fit": true,
+      "model": "Fully connected",
+      "training_scope": "pooled",
+      "hidden": [
+        24,
+        12
+      ],
+      "step": 15,
+      "candidate": "width_24_12",
+      "validation_ap": 0.2981307687965511,
+      "max_steps": 28,
+      "seed": 156,
+      "learning_rate": 0.002,
+      "weight_decay": 0.03,
+      "batch_size": 96,
+      "patience": 6,
+      "parameters": 1633,
+      "checkpoint": "baseline_checkpoints/fully_connected_pooled.npz"
+    },
+    {
+      "cutoff": 0.1,
+      "reused_published_fit": true,
+      "model": "CNN",
+      "training_scope": "pooled",
+      "filters": 8,
+      "hidden": 24,
+      "step": 20,
+      "candidate": "filters_8",
+      "validation_ap": 0.2335288969899933,
+      "max_steps": 20,
+      "seed": 156,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.03,
+      "batch_size": 96,
+      "patience": 6,
+      "parameters": 5201,
+      "checkpoint": "baseline_checkpoints/cnn_pooled.npz"
+    },
+    {
+      "cutoff": 0.1,
+      "reused_published_fit": true,
+      "model": "maia_frozen",
+      "candidate": "maia_frozen",
+      "step": 8,
+      "validation_ap": 0.28702116819521595,
+      "max_steps": 16
+    },
+    {
+      "cutoff": 0.1,
+      "reused_published_fit": true,
+      "model": "maia_shared",
+      "candidate": "maia_shared",
+      "step": 8,
+      "validation_ap": 0.2872874843379937,
+      "max_steps": 16
+    },
+    {
+      "cutoff": 0.1,
+      "reused_published_fit": true,
+      "model": "maia_separate",
+      "candidate": "maia_separate",
+      "step": 8,
+      "validation_ap": 0.2854239116159988,
+      "max_steps": 16
+    },
+    {
+      "model": "XGBoost",
+      "cutoff": 0.05,
+      "depth": 3,
+      "learning_rate": 0.06,
+      "regularization": 3.0,
+      "split_cost": 0.05,
+      "min_leaf": 319,
+      "max_bins": 32,
+      "max_steps": 104,
+      "step": 104,
+      "candidate": "depth_3",
+      "validation_ap": 0.3364744797884035
+    },
+    {
+      "model": "Fully connected",
+      "cutoff": 0.05,
+      "hidden": [
+        48,
+        24
+      ],
+      "step": 11,
+      "candidate": "width_48_24",
+      "validation_ap": 0.36822297637804735,
+      "max_steps": 28,
+      "seed": 156,
+      "learning_rate": 0.002,
+      "weight_decay": 0.03,
+      "batch_size": 96,
+      "patience": 6,
+      "parameters": 3841
+    },
+    {
+      "model": "CNN",
+      "cutoff": 0.05,
+      "filters": 8,
+      "hidden": 24,
+      "step": 9,
+      "candidate": "filters_8",
+      "validation_ap": 0.295975376802315,
+      "max_steps": 20,
+      "seed": 156,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.03,
+      "batch_size": 96,
+      "patience": 6,
+      "parameters": 5201
+    },
+    {
+      "model": "XGBoost",
+      "cutoff": 0.15,
+      "depth": 3,
+      "learning_rate": 0.06,
+      "regularization": 3.0,
+      "split_cost": 0.05,
+      "min_leaf": 319,
+      "max_bins": 32,
+      "max_steps": 104,
+      "step": 56,
+      "candidate": "depth_3",
+      "validation_ap": 0.22184012778490664
+    },
+    {
+      "model": "Fully connected",
+      "cutoff": 0.15,
+      "hidden": [
+        48,
+        24
+      ],
+      "step": 9,
+      "candidate": "width_48_24",
+      "validation_ap": 0.255200381969327,
+      "max_steps": 28,
+      "seed": 156,
+      "learning_rate": 0.002,
+      "weight_decay": 0.03,
+      "batch_size": 96,
+      "patience": 6,
+      "parameters": 3841
+    },
+    {
+      "model": "CNN",
+      "cutoff": 0.15,
+      "filters": 12,
+      "hidden": 24,
+      "step": 13,
+      "candidate": "filters_12",
+      "validation_ap": 0.19469291000938538,
+      "max_steps": 20,
+      "seed": 156,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.03,
+      "batch_size": 96,
+      "patience": 6,
+      "parameters": 8077
+    },
+    {
+      "model": "maia_frozen",
+      "cutoff": 0.05,
+      "candidate": "maia_frozen",
+      "step": 7,
+      "validation_ap": 0.3489881135196877,
+      "max_steps": 16,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 0
+    },
+    {
+      "model": "maia_shared",
+      "cutoff": 0.05,
+      "candidate": "maia_shared",
+      "step": 7,
+      "validation_ap": 0.34928221001280363,
+      "max_steps": 16,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 2101248
+    },
+    {
+      "model": "maia_separate",
+      "cutoff": 0.05,
+      "candidate": "maia_separate",
+      "step": 7,
+      "validation_ap": 0.348114027672777,
+      "max_steps": 16,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 4202496
+    },
+    {
+      "model": "maia_frozen",
+      "cutoff": 0.15,
+      "candidate": "maia_frozen",
+      "step": 8,
+      "validation_ap": 0.25209185959603053,
+      "max_steps": 16,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 0
+    },
+    {
+      "model": "maia_shared",
+      "cutoff": 0.15,
+      "candidate": "maia_shared",
+      "step": 8,
+      "validation_ap": 0.2519322926577017,
+      "max_steps": 16,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 2101248
+    },
+    {
+      "model": "maia_separate",
+      "cutoff": 0.15,
+      "candidate": "maia_separate",
+      "step": 8,
+      "validation_ap": 0.2477674390537709,
+      "max_steps": 16,
+      "trainable_head_parameters": 192708,
+      "trainable_encoder_parameters": 4202496
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "status": "executed",
+  "source_sha256": "b7c5dbaceed4bb2ffa4b84ab180f561bf647f5535886484a3bc7f21d6b808315",
+  "training_percentages": [
+    10,
+    25,
+    50,
+    75,
+    100
+  ],
+  "subset_seeds": [
+    1201,
+    1202,
+    1203,
+    1204,
+    1205,
+    1206
+  ],
+  "date_blocks_per_format": 5,
+  "subset_rule": "Within format, sort games by completion and divide into five contiguous equal-count blocks. Permute each block once per seed and interleave by normalized rank. Take a prefix with the nearest whole-game quota within each format. Keep every archived turn of each sampled game and preserve original position order.",
+  "settings": {
+    "XGBoost": {
+      "model": "XGBoost",
+      "training_scope": "pooled",
+      "depth": 3,
+      "learning_rate": 0.06,
+      "regularization": 3.0,
+      "split_cost": 0.05,
+      "min_leaf": 319,
+      "max_bins": 32,
+      "max_steps": 104,
+      "step": 96,
+      "candidate": "depth_3",
+      "validation_ap": 0.25485422459673457,
+      "checkpoint": "baseline_checkpoints/xgboost_pooled.json"
+    },
+    "Fully connected": {
+      "model": "Fully connected",
+      "training_scope": "pooled",
+      "hidden": [
+        24,
+        12
+      ],
+      "step": 15,
+      "candidate": "width_24_12",
+      "validation_ap": 0.2981307687965511,
+      "max_steps": 28,
+      "seed": 156,
+      "learning_rate": 0.002,
+      "weight_decay": 0.03,
+      "batch_size": 96,
+      "patience": 6,
+      "parameters": 1633,
+      "checkpoint": "baseline_checkpoints/fully_connected_pooled.npz"
+    }
+  },
+  "tree_min_leaf_rule": "max(15, ceil(1% of fitting positions))",
+  "validation_rule": "Fixed full-validation games and macro AP checkpoint rule. Dense stops with the original step limit and patience. Trees inspect rounds 1, 2, then every fourth round up to 104.",
+  "training_budget": "All dense fits use the same batch size and epoch limit. A larger subset therefore supplies more optimizer updates per epoch.",
+  "full_fit": "Refit once per model, then verify checkpoint and probabilities against the archived full run.",
+  "full_fit_max_probability_differences": {
+    "Fully connected": {
+      "validation": 9.985502008591496e-17,
+      "test": 9.90960785651751e-17
+    },
+    "XGBoost": {
+      "validation": 9.71445146547012e-17,
+      "test": 9.71445146547012e-17
+    }
+  },
+  "row_level_predictions": "The prediction export contains test rows only. Both splits appear in the score export.",
+  "held_out": "All fits score the original test turns. These games were inspected in the earlier pipeline analysis. The size results are a retrospective comparison on the same test set.",
+  "bootstrap_seed": 156,
+  "bootstrap_draws": 4000,
+  "bootstrap_rule": "Resample whole test games within format. Use the same game multiplicities for every fit. For each draw, subtract the mean of six 75% scores from the full-fit score. Macro gives the two formats equal weight. Use the 2.5th and 97.5th percentiles. Intervals condition on fitted models and the six sampled training subsets; the fixed-test range across subset seeds describes training-set sensitivity."
+}

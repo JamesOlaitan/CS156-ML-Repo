@@ -1,0 +1,36 @@
+\subsection{Do move history and the attack graph help?}\label{sec:extensions}
+The dense network was the best risk model in the original validation comparison. For this follow-up, I compare it with the two new models on the same turns, using the .10 mistake label. I also try averaging their probabilities. I use the same weights for Bullet and Rapid and search weights in steps of .25 on validation games only. The selected blend is
+\[
+p_{\mathrm{blend}}=.50p_{\mathrm{dense}}+.25p_{\mathrm{sequence}}+.25p_{\mathrm{graph}}.
+\]
+That raises average validation AP from .298 to .306. I then score the chosen blend on the same test games as before.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & Validation & \multicolumn{2}{c}{Bullet test} & \multicolumn{2}{c}{Rapid test}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Risk model & Mean AP & AP & Brier & AP & Brier\\
+\midrule
+Fully connected & .298 & .357 & .125 & .256 & .124\\
+Sequence GRU & .293 & .307 & .126 & .278 & .120\\
+Shuffled sequence & .289 & .344 & .121 & .283 & .119\\
+Graph network & .295 & .346 & .123 & .281 & .122\\
+Same network with side mixing & .292 & .340 & .122 & .288 & .121\\
+Validation blend & \textbf{.306} & .344 & .123 & .283 & .120\\
+\bottomrule
+\end{tabular}
+\captionof{table}{The follow-up uses the same 1,145 Bullet and 368 Rapid test turns. The shuffled sequence and side-mixing models are controls. Lower Brier is better.}\label{tab:extensions}
+\end{minipage}
+\end{center}
+
+\textbf{Recent moves.} The ordered model lost .050 AP in Bullet compared with the dense network, with a paired 95\% interval of $[-.097,-.002]$. It gained .022 in Rapid, with an interval of $[-.034,.089]$. The intervals for ordered versus shuffled AP included zero in both formats. These comparisons give me little reason to rely on move order to move mistakes up my review list.
+
+I also checked whether my recent clock use showed a clear pattern in the game records. I use the median time on my previous moves in the window, with at least two readings. I call a history fast if it falls at or below the lower quarter of the training distribution for its format. The cutoffs are .65 seconds in Bullet and 3.15 in Rapid. The Bullet mistake rates were 46 of 274 (16.8\%) for fast histories and 144 of 871 (16.5\%) for the others. In Rapid the rates were 17 of 115 (14.8\%) and 39 of 253 (15.4\%). A fast sequence can follow easy moves or reflect low time on the clock. These counts leave open whether I was rushing or why a move was quick.
+
+\textbf{Board relationships.} Compared with the matched side-mixing model, the typed graph gained .006 AP in Bullet and lost .007 in Rapid. Both paired intervals span zero. The graph makes a particular attack or protection easy to identify. Its test ranks leave the predictive value of routing messages along those links uncertain.
+
+\textbf{Combining the models.} Compared with the dense model, the blend's average test AP improved by .007, with a paired interval of $[-.014,.037]$. Its average Brier error fell by .0028, with an interval of $[-.0045,-.0009]$. I give Bullet and Rapid equal weight and resample whole test games within each format 4,000 times. This blend is a candidate for assigning risk scores for review. The game test is a follow-up on a set I already studied, so I would check the blend again on newer games. The practice selector continues to use observed mistake rates and the gains measured after exercises. An exercise choice is judged by how I do on new positions after practicing it.

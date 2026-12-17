@@ -1,0 +1,42 @@
+{
+  "protocol": "cs156-curriculum-001",
+  "number": 1,
+  "pair": 1,
+  "arm": "adaptive",
+  "conditional_arm_propensity": 0.5,
+  "action": {
+    "theme": "fork",
+    "difficulty": "easier",
+    "deadline": 20
+  },
+  "context": {
+    "fork": {
+      "risk": 0.19661138446490684,
+      "short": 0.5,
+      "long": 0.5,
+      "exposure": 0
+    },
+    "pin": {
+      "risk": 0.10493246084675395,
+      "short": 0.5,
+      "long": 0.5,
+      "exposure": 0
+    },
+    "hangingPiece": {
+      "risk": 0.11320758948434437,
+      "short": 0.5,
+      "long": 0.5,
+      "exposure": 0
+    }
+  },
+  "practice_seconds": 240,
+  "policy": "rule",
+  "action_propensity": 0.8166666666666668,
+  "assessed_positions": {
+    "pre": 6,
+    "post": 6
+  },
+  "completed_reward_observations": 0,
+  "scored_blocks": 0,
+  "completed_pairs": 0
+}

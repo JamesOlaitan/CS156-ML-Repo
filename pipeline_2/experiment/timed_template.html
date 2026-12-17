@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess thinking-time study</title>
+<style>
+:root{color-scheme:light;font-family:system-ui,sans-serif;color:#182a2a;background:#f3f1ea}
+*{box-sizing:border-box}main{max-width:930px;margin:2.5rem auto;padding:0 1rem}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:-.04em;margin:0}
+p{line-height:1.5}#study{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,245px);gap:1.4rem;margin-top:1.4rem}
+#study[hidden],button[hidden],#promo[hidden]{display:none}#board{aspect-ratio:1;display:grid;grid-template-columns:repeat(8,1fr);border:4px solid #24463f;border-radius:4px;overflow:hidden;position:relative;align-self:start}
+.square{font-family:"Apple Symbols","DejaVu Sans","Arial Unicode MS",sans-serif;border:0;border-radius:0;padding:0;position:relative;display:grid;place-items:center;line-height:1;font-size:clamp(1.13rem,7vw,3.45rem);cursor:pointer}
+.light{background:#ebdbb7}.dark{background:#809580}.marked{background:#d4c35d}.square:focus-visible{z-index:1;outline:3px solid #202eaf;outline-offset:-3px}
+.white{color:#fff8ea;-webkit-text-stroke:1px #141e1c;text-shadow:0 1px 2px #141e1c}.black{color:#14201c}
+.rank,.file{position:absolute;font:bold clamp(.55rem,1.75vw,.8rem) system-ui;color:#26372e}.rank{left:3px;top:2px}.file{right:3px;bottom:1px}
+#board.covered::after{content:"Board hidden until you start";position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1rem;background:#e3e8df;color:#354f44;font-weight:700}
+.panel{padding:1.1rem;border:1px solid #c6d2c7;background:#fcfbf6;border-radius:.6rem;align-self:start}
+#clock{font-size:2.15rem;font-variant-numeric:tabular-nums;font-weight:750}#bar{display:block;width:100%;height:9px;accent-color:#236456}
+button.control,#download{font:inherit;font-weight:650;border-radius:.35rem;border:1px solid #254b43;padding:.55rem .85rem;background:#244c43;color:#fff;cursor:pointer;text-decoration:none}
+button.control.secondary{background:transparent;color:#244c43}button.control:disabled{opacity:.55;cursor:default}
+#actions,#promo{display:flex;flex-wrap:wrap;gap:.45rem;margin:.7rem 0}
+#feedback{min-height:3em}#progress{color:#456556;font-weight:650}
+@media(max-width:650px){main{margin:1.1rem auto}#study{grid-template-columns:1fr}.panel{grid-row:1}#feedback{min-height:0;margin:.35rem 0}.panel p{margin:.3rem 0}.square{font-size:clamp(1.1rem,8vw,3.45rem)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Chess thinking-time study</h1>
+<section id="intro">
+<p>Play the move you would choose in each position. The first legal move you submit is final. Click a piece, then its destination. The side to move is at the bottom. You can also enter a move in coordinate notation, such as <code>e2e4</code>.</p>
+<p>Start with one warm-up. Then solve 24 fresh positions. Each gives you either 6 or 20 seconds from the moment the board appears. Take breaks between positions. Keep this tab visible during a trial and play without an engine, notes, or outside help.</p>
+<p>Allow about 10 minutes. At the end, download the response file and share it back in this chat.</p>
+<button class="control" id="begin">Begin warm-up</button>
+</section>
+<section id="study" hidden>
+<div id="board" class="covered" aria-label="Chess board"></div>
+<div class="panel">
+<div id="progress"></div>
+<div id="side"></div>
+<div id="clock">—</div>
+<progress id="bar" value="0" max="1" aria-label="Time remaining"></progress>
+<div id="actions">
+<button class="control" id="next">Show position</button>
+<button class="control secondary" id="skip" hidden>Skip</button>
+</div>
+<form id="coordinate" hidden>
+<label for="move">Coordinate move</label>
+<input id="move" style="width:6rem" type="text" maxlength="5" autocomplete="off" spellcheck="false" autocapitalize="none">
+<button class="control secondary">Play</button>
+</form>
+<div id="promo" hidden aria-label="Promotion piece"></div>
+<p id="feedback" role="status"></p>
+<button class="control" id="download" hidden>Download responses</button>
+</div>
+</section>
+</main>
+<script>
+const trials = __TRIALS__;
+const studyId = "__PROTOCOL_ID__";
+const warmup = __WARMUP__;
+const storageKey = "chess-thinking-" + studyId;
+const $ = id => document.getElementById(id);
+const squareNames = "abcdefgh", symbols = {k:"♚",q:"♛",r:"♜",b:"♝",n:"♞",p:"♟"};
+let records = [], index = -1, started = null, selected = "", interval, trial;
+try {
+  records = JSON.parse(localStorage.getItem(storageKey) || "[]");
+  if (!Array.isArray(records) || records.some((r,i) => r.id !== trials[i]?.id)) records = [];
+} catch {}
+if (records.length) $("begin").textContent = records.length === trials.length ? "Retrieve responses" : "Resume study";
+
+function showBoard(boardFen) {
+  const [placement,color] = boardFen.split(" ");
+  const rows = placement.split("/").map(row => row.replace(/[1-8]/g, n => ".".repeat(Number(n))));
+  const order = color === "w" ? [0,1,2,3,4,5,6,7] : [7,6,5,4,3,2,1,0];
+  $("board").replaceChildren();
+  for (const [r, rank] of order.entries()) {
+    for (const [f, file] of order.entries()) {
+      const square = squareNames[file] + (8 - rank), piece = rows[rank][file];
+      const cell = document.createElement("button");
+      cell.type = "button";
+      cell.className = "square " + ((rank + file) % 2 ? "dark" : "light");
+      cell.dataset.square = square;
+      cell.setAttribute("aria-label", square + (piece === "." ? "" : " " + piece));
+      const mark = document.createElement("span");
+      mark.className = piece === piece.toUpperCase() ? "white" : "black";
+      mark.textContent = symbols[piece.toLowerCase()] || "";
+      cell.append(mark);
+      if (f === 0 || r === 7) {
+        if (f === 0) cell.insertAdjacentHTML("beforeend", '<span class="rank">'+ (8-rank) +'</span>');
+        if (r === 7) cell.insertAdjacentHTML("beforeend", '<span class="file">'+ squareNames[file] +'</span>');
+      }
+      cell.onclick = () => pick(square);
+      $("board").append(cell);
+    }
+  }
+}
+function select(square) {
+  selected = square;
+  for (const cell of $("board").children) cell.classList.toggle("marked", cell.dataset.square === selected);
+  $("promo").hidden = true;
+}
+function pick(square) {
+  if (started === null || settleTimeout()) return;
+  const options = selected ? trial.legal.filter(move => move.startsWith(selected + square)) : [];
+  if (options.length === 1) return finish("move", options[0]);
+  if (options.length > 1) {
+    $("promo").replaceChildren();
+    for (const move of options) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "control secondary";
+      button.textContent = ({q:"Queen",r:"Rook",b:"Bishop",n:"Knight"})[move[4]];
+      button.onclick = () => tryMove(move);
+      $("promo").append(button);
+    }
+    $("promo").hidden = false;
+    return;
+  }
+  if (selected === square) select("");
+  else if (trial.legal.some(move => move.startsWith(square))) select(square);
+  else $("feedback").textContent = "Choose a legal move.";
+}
+function tryMove(move) {
+  if (started === null || settleTimeout()) return;
+  if (trial.legal.includes(move)) finish("move", move);
+  else $("feedback").textContent = "That move is illegal.";
+}
+$("coordinate").onsubmit = event => {
+  event.preventDefault();
+  tryMove($("move").value.trim().toLowerCase());
+};
+function ready() {
+  if (index === trials.length) {
+    $("board").replaceChildren();
+    $("board").classList.add("covered");
+    $("board").hidden = true;
+    $("progress").textContent = "Study complete";
+    $("side").textContent = trials.length + " positions recorded";
+    $("next").hidden = true;
+    $("clock").textContent = "";
+    $("bar").hidden = true;
+    $("feedback").textContent = "Download your responses and attach the JSON file in the chat.";
+    $("download").hidden = false;
+    return;
+  }
+  trial = index < 0 ? warmup : trials[index];
+  $("board").classList.add("covered");
+  $("board").replaceChildren();
+  $("progress").textContent = index < 0 ? "Warm-up" : "Position " + (index + 1) + " of " + trials.length;
+  $("side").textContent = "Ready when you are";
+  $("clock").textContent = "—";
+  $("bar").value = 0;
+  $("next").textContent = "Show position";
+  $("next").hidden = false;
+  $("feedback").textContent = "Start when you’re ready.";
+}
+function settleTimeout() {
+  const remaining = trial.seconds * 1000 - (performance.now() - started);
+  $("clock").textContent = Math.max(0, remaining / 1000).toFixed(1) + " s";
+  $("bar").value = Math.max(0, remaining / (trial.seconds * 1000));
+  if (remaining <= 0) {
+    finish("timeout");
+    return true;
+  }
+  return false;
+}
+function start() {
+  showBoard(trial.fen);
+  select("");
+  $("board").classList.remove("covered");
+  $("side").textContent = (trial.fen.split(" ")[1] === "w" ? "White" : "Black") + " to move";
+  $("next").hidden = true;
+  $("skip").hidden = false;
+  $("coordinate").hidden = false;
+  $("move").value = "";
+  $("feedback").textContent = "";
+  started = performance.now();
+  settleTimeout();
+  interval = setInterval(settleTimeout, 35);
+}
+function finish(status, uci=null) {
+  if (started === null) return;
+  const elapsed = performance.now() - started;
+  if (elapsed >= trial.seconds * 1000) {
+    status = "timeout";
+    uci = null;
+  }
+  clearInterval(interval);
+  if (index >= 0) {
+    records.push({id:trial.id, deadline_s:trial.seconds, status, uci,
+      elapsed_ms:Math.min(Math.round(elapsed), trial.seconds * 1000)});
+    try { localStorage.setItem(storageKey, JSON.stringify(records)); } catch {}
+  }
+  index++;
+  started = null;
+  $("board").classList.add("covered");
+  $("board").replaceChildren();
+  $("coordinate").hidden = true;
+  $("skip").hidden = true;
+  $("promo").hidden = true;
+  $("next").hidden = false;
+  $("next").textContent = index === trials.length ? "Finish study" : "Continue";
+  $("feedback").textContent = ({
+    move:"Move recorded.", timeout:"Time expired.", skip:"Position skipped.",
+    interrupted:"Tab became hidden. The interruption was recorded."
+  })[status];
+}
+$("begin").onclick = () => {
+  $("intro").hidden = true;
+  $("study").hidden = false;
+  index = records.length ? records.length : -1;
+  ready();
+};
+$("next").onclick = () => $("next").textContent === "Show position" ? start() : ready();
+$("skip").onclick = () => finish("skip");
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden && started !== null) finish("interrupted");
+});
+$("download").onclick = () => {
+  const blob = new Blob([JSON.stringify({protocol:studyId,responses:records}, null, 2)], {type:"application/json"});
+  const url = URL.createObjectURL(blob), link = document.createElement("a");
+  link.href = url;
+  link.download = "responses-thinking-time.json";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+format,model,games,positions,top3_hits,top3
+bullet,maia_frozen,84,190,107,0.5631578947368421
+bullet,maia_separate,84,190,110,0.5789473684210527
+bullet,maia_shared,84,190,105,0.5526315789473685
+bullet,maia_zero_shot,84,190,92,0.4842105263157895
+rapid,maia_frozen,27,56,35,0.625
+rapid,maia_separate,27,56,35,0.625
+rapid,maia_shared,27,56,35,0.625
+rapid,maia_zero_shot,27,56,34,0.6071428571428571

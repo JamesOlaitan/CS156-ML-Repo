@@ -1,0 +1,24 @@
+\subsection{Does the cutoff change which model I would use?}\label{sec:threshold}
+I compare a more inclusive mistake label, a loss of at least .05 expected points, with my .10 label and a stricter .15 label. I keep the same games and turns. At .05 and .15, I relabel the turns and refit the models trained on both formats with the tuning rules of the original comparison. I use the .10 label for the new sequence and graph experiments. The .10 results come from the original fits. I use validation to choose the saved model for each label. The fully connected network leads validation at all three cutoffs. Table~\ref{tab:thresholds} shows how it does on test.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}crrr|rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Bullet test} & \multicolumn{3}{c}{Rapid test}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Cutoff & Mistakes (rate) & AP & Brier & Mistakes (rate) & AP & Brier\\
+\midrule
+.05 & 237/1,145 (20.7\%) & .434 & .138 & 73/368 (19.8\%) & .337 & .155\\
+.10 & 190/1,145 (16.6\%) & .357 & .125 & 56/368 (15.2\%) & .256 & .124\\
+.15 & 160/1,145 (14.0\%) & .245 & .116 & 53/368 (14.4\%) & .263 & .116\\
+\bottomrule
+\end{tabular}
+\captionof{table}{Test performance of the validation-selected network for each mistake cutoff. The mistake rate is the AP of a constant ranking.}\label{tab:thresholds}
+\end{minipage}
+\end{center}
+
+Averaging the two formats, AP exceeds the corresponding mistake rate by .183, .147 and .112. The 95\% intervals from resampling whole test games are $[.141,.250]$, $[.108,.207]$ and $[.080,.174]$, respectively. All three labels give the model a signal it can use to rank mistakes. At the stricter cutoff, Bullet loses much of its advantage over a constant ranking, going from .227 to .105 above that baseline. Rapid's advantage is .139, .104 and .119. So the model choice is stable across these cutoffs, and the size of the ranking gain still depends on which errors I care about. Rarer mistakes can also reduce average Brier error even for a constant predictor. Compared with a predictor that always uses the pooled training mistake rate, the network improves mean Brier by .015, .010 and .006, respectively. I keep .10 as the main definition.

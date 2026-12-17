@@ -1,0 +1,25 @@
+\subsection{A sequence model for how I reached the board}
+The dense model sees how much time is left when my turn starts. That leaves out how I used the clock on the way to that position. For example, 15 seconds left can follow several quick moves or one long decision. The sequence model reads the eight completed moves immediately before my turn, four by each player. I reconstruct those moves from the full game record, so the sequence includes moves that were left out of the training table's sample of 12 turns per game.
+
+A move contributes the player, piece, starting and ending squares, whether it captured a piece or gave check, and the recorded clock information. For a completed move, time spent is the previous clock plus any bonus seconds minus the new clock. I fill missing times using training medians and add indicators that tell the model which readings were available. When I play Black, I flip the coordinates of every move in the sequence, including my opponent's. At prediction time I use the current board and clock plus the completed sequence. The move I am about to play, including the 0.1 seconds I spent on the bishop capture, becomes available only after I choose.
+
+I use a gated recurrent unit, or GRU, to turn that sequence into a short list of numbers. On each move it reads the new inputs $x_t$ and its previous state $h_{t-1}$. The reset gate $r_t$ controls how much of the prior state influences the proposed update $c_t$. The carry gate $u_t$ controls how much of the old state survives. Let $\odot$ mean multiplication entry by entry. \cite{gru}
+\[
+\begin{aligned}
+[u_t,r_t]&=\sigma(x_tW_g+h_{t-1}U_g+b_g),\\
+c_t&=\tanh\left(x_tW_c+(r_t\odot h_{t-1})U_c+b_c\right),\\
+h_t&=u_t\odot h_{t-1}+(1-u_t)\odot c_t.
+\end{aligned}
+\]
+When a carry entry is close to one, that part of the state changes little. When it is close to zero, the proposal determines most of the new value. I join the final state with the same 54 board and clock inputs as before, then use a dense risk head with 24 and 12 hidden units. I coded the gates and their gradients in NumPy. At training time the error travels from the final prediction back through each completed move, so the same gate weights learn from their use across the sequence.
+
+On the bishop board, the last input was Black's bishop moving from g4 to f3, a move that took 4.4 seconds. My earlier moves in the window took 4.8, 3.5, 35.1 and 3.4 seconds. To see what one update does, follow a single entry of the state on Black's final move. The entry was .9822. The carry gate kept .1109 of it and used the remaining .8891 on the proposal, .9879. The new entry was $(.1109)(.9822)+(.8891)(.9879)\approx.9873$. All 16 final entries join the current board and clocks, giving 70 inputs to the dense head. Its final score of $-2.740$ gives a 6.1\% risk for that position.
+
+\begin{lstlisting}[caption={One step from \texttt{sequence\_risk.py}. A real move updates the state. An empty slot leaves it where it was.}]
+carry, reset = np.split(carry_reset, 2, axis=1)
+proposal = np.tanh(fresh[:, 2 * self.units:] + (reset * state) @ p["proposal_weight"])
+next_state = carry * state + (1 - carry) * proposal
+state = np.where(present[:, None], next_state, state)
+\end{lstlisting}
+
+The 16-unit state reached .2934 validation AP, compared with .2910 for eight units. I also fit a control at the chosen width that reads the same eight completed moves in a shuffled order. The dense comparison asks whether adding history helps. The shuffled comparison asks whether presenting it in order helps. Both histories still contain clues to order, such as which clock reading came from earlier in a game.

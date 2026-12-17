@@ -1,0 +1,143 @@
+{
+  "row_id": "187888491336:20",
+  "fen": "rn1q1rk1/pp2ppbp/3p2p1/2pPn3/2P1P3/2N2b2/PP2BPPP/R1BQR1K1 w - - 0 11",
+  "clock_seconds": 544.0,
+  "played": "e2f3",
+  "label": 1,
+  "fully_connected": {
+    "clock_log": 6.300786018371582,
+    "clock_train_mean": 3.5200610160827637,
+    "clock_train_sd": 0.9059540629386902,
+    "first_unit": 0,
+    "second_unit": 2,
+    "first_bias": 0.5151359438896179,
+    "first_terms": [
+      {
+        "feature": "log_player_clock",
+        "raw_feature": 6.300786018371582,
+        "scaled": 3.0693886280059814,
+        "weight": 0.06757982075214386,
+        "contribution": 0.2074287384748459
+      },
+      {
+        "feature": "opponent_material",
+        "raw_feature": 39.0,
+        "scaled": 1.1491780281066895,
+        "weight": 0.6195864677429199,
+        "contribution": 0.7120151519775391
+      },
+      {
+        "feature": "own_material",
+        "raw_feature": 36.0,
+        "scaled": 0.9141985774040222,
+        "weight": -0.6093030571937561,
+        "contribution": -0.5570240020751953
+      }
+    ],
+    "first_other_terms": -0.35339340567588806,
+    "first_activation": 0.5241625308990479,
+    "inactive_example_preactivation": -1.926271677017212,
+    "second_first_weight": 0.8380664587020874,
+    "second_first_contribution": 0.4392830431461334,
+    "second_other_terms": 0.5006976127624512,
+    "second_bias": -0.04651905968785286,
+    "second_activation": 0.8934615850448608,
+    "output_second_weight": -0.606446385383606,
+    "output_second_contribution": -0.5418365597724915,
+    "output_other_terms": -0.7843242287635803,
+    "output_bias": -1.3137528896331787,
+    "logit": -2.639913558959961,
+    "risk": 0.06661340594291687,
+    "output_delta": -0.9333865940570831,
+    "active_path_sum": -1.0067589282989502,
+    "first_delta": 0.9396952871215163,
+    "clock_weight_gradient": 2.8842900280815975
+  },
+  "cnn": {
+    "square": "e2",
+    "filter": 4,
+    "nonzero_inputs": [
+      {
+        "square": "d1",
+        "plane": "own_queen",
+        "weight": 0.10594521462917328
+      },
+      {
+        "square": "e1",
+        "plane": "own_rook",
+        "weight": 0.4086419343948364
+      },
+      {
+        "square": "e2",
+        "plane": "own_bishop",
+        "weight": -0.11537795513868332
+      },
+      {
+        "square": "f2",
+        "plane": "own_pawn",
+        "weight": 0.36459416151046753
+      },
+      {
+        "square": "f3",
+        "plane": "opponent_bishop",
+        "weight": -0.1263577789068222
+      }
+    ],
+    "first_bias": 0.10933369398117065,
+    "first_activation": 0.7467792630195618,
+    "second_center_weight": 0.19323447346687317,
+    "second_center_contribution": 0.14430350065231323,
+    "second_bias": -0.10372307151556015,
+    "second_other_terms": 0.41271060705184937,
+    "second_activation": 0.45329102873802185,
+    "pooled_squares": [
+      "e1",
+      "f1",
+      "e2",
+      "f2"
+    ],
+    "pooled_terms": [
+      0.7223871946334839,
+      0.39895954728126526,
+      0.45329102873802185,
+      0.0
+    ],
+    "pooled_activation": 0.39365944266319275,
+    "dense_unit": 14,
+    "dense_pool_weight": -0.24303482472896576,
+    "dense_pool_contribution": -0.09567295014858246,
+    "dense_other_terms": 0.23459039628505707,
+    "dense_bias": 0.08399967104196548,
+    "dense_activation": 0.22291702032089233,
+    "output_dense_weight": -0.6654197573661804,
+    "output_dense_contribution": -0.1483333855867386,
+    "output_other_terms": -0.5329954624176025,
+    "output_bias": -1.6175150871276855,
+    "logit": -2.2988438606262207,
+    "risk": 0.09121875464916229,
+    "output_delta": -0.9087812453508377,
+    "pool_delta": -0.46120685338974,
+    "spatial_delta_per_square": -0.115301713347435,
+    "early_kernel_gradient": {
+      "plane": "own_bishop",
+      "kernel_row": 1,
+      "kernel_col": 1,
+      "weight": -0.11537795513868332,
+      "second_center_route": -0.022280266508460045,
+      "other_second_layer_routes": -0.45203141309320927,
+      "bishop_centers": [
+        {
+          "square": "c1",
+          "activation": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "square": "e2",
+          "activation": 0.7467792630195618,
+          "contribution": -0.4743116796016693
+        }
+      ],
+      "gradient": -0.4743116796016693
+    }
+  }
+}

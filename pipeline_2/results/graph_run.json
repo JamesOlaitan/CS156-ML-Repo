@@ -1,0 +1,62 @@
+{
+  "positions_sha256": "b7c5dbaceed4bb2ffa4b84ab180f561bf647f5535886484a3bc7f21d6b808315",
+  "target": "Stockfish expected points loss at least 0.10, identical to main dataset",
+  "node_features": "12 side and piece-type indicators and 2 rank/file coordinates in [-1, 1]",
+  "relation_orientation": "edges[receiver, source] on geometrically reachable occupied squares",
+  "control": "All opposite-side pieces replace geometric attackers. All other same-side pieces replace protectors.",
+  "pooling": "Componentwise mean and maximum over occupied pieces, split by side",
+  "selection": "Equal-format validation AP. Try 1 and 2 graph rounds. Use winning depth in the matched side-mixing control.",
+  "chronological_rows": {
+    "train": 31842,
+    "validation": 6899,
+    "test": 1513
+  },
+  "candidates": [
+    {
+      "model": "Graph GNN",
+      "rounds": 1,
+      "selected_epoch": 11,
+      "validation_macro_ap": 0.2954523073310281,
+      "parameters": 3905
+    },
+    {
+      "model": "Graph GNN",
+      "rounds": 2,
+      "selected_epoch": 6,
+      "validation_macro_ap": 0.2890718370032295,
+      "parameters": 4689
+    }
+  ],
+  "selected": [
+    {
+      "model": "Graph GNN",
+      "rounds": 1,
+      "selected_epoch": 11,
+      "validation_macro_ap": 0.2954523073310281,
+      "parameters": 3905
+    },
+    {
+      "model": "Side-mixing GNN",
+      "rounds": 1,
+      "selected_epoch": 6,
+      "validation_macro_ap": 0.29242770121542266,
+      "parameters": 3905
+    }
+  ],
+  "optimizer": {
+    "name": "AdamW",
+    "seed": 156,
+    "batch_size_limit": 192,
+    "learning_rate": 0.002,
+    "weight_decay": 0.03,
+    "max_epochs": 20,
+    "patience": 5
+  },
+  "graph_width": 16,
+  "readout_width": 24,
+  "bootstrap": {
+    "unit": "Whole test games within each format",
+    "draws": 4000,
+    "seed": 156
+  }
+}

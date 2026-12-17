@@ -1,0 +1,31 @@
+I use a fully connected network to learn how the clock and other measurements of the board work together. Every unit reads all the values from the preceding layer. I tried two sizes, with hidden layers of 24 and 12 units or 48 and 24 units. The smaller network reached a validation average precision of .29813 after 15 passes through training, compared with .28869 after six for the wider one. I kept the smaller network based on its ranking of mistakes in validation.
+
+Follow the Rapid turn where I moved my bishop from e2 to f3. The clock read 544.0 seconds. I take the natural log of one plus the number of seconds, subtract the training mean of that feature and divide by its training standard deviation. In this case the clock input is $x_{\mathrm{clock}}=(6.300786-3.520061)/.905954=3.069389$. I center and scale each numeric input using training values. Missing values are filled with their training medians and essentially constant features become zero.
+
+Each hidden unit computes $a_j=[b_j+\sum_i v_iW_{ij}]_+$, with $v_i$ drawn from the previous layer or the original input. The calculation inside the brackets is affine, a weighted sum plus an intercept of the same form used in linear regression. I fit the weights jointly for the final mistake label. If every layer were affine, they would combine into a single weighted sum. The rectifier $[u]_+=\max(0,u)$ lets a unit's influence vary with the inputs. On this board, first-layer unit 1 has a sum of $-1.926272$ and sends zero onward.
+
+Let $a^{(1)}$ and $a^{(2)}$ be the 24 and 12 rectified values, and let $z$ be the final score before the sigmoid. The unit numbers start at zero, as in the code. I show three first-layer input terms and group the remaining 51 into one sum. The material features count piece value, with a pawn worth one and a queen worth nine. Each layer ends its sum with the unit's fitted bias. I display rounded values.
+\[
+\begin{aligned}
+a^{(1)}_0 &=
+[\underbrace{.207429}_{\text{clock}}+
+ \underbrace{.712015}_{\text{opponent's pieces}}-
+ \underbrace{.557024}_{\text{my pieces}}-.353393+.515136]_+=.524163,\\
+a^{(2)}_2 &= [.838066(.524163)+.500698-.046519]_+=.893462,\\
+z &= -.606446(.893462)-.784324-1.313753=-2.639914,\\
+p &= (1+e^{-z})^{-1}=.066613.
+\end{aligned}
+\]
+The clock term in the first line is $3.069389(.067580)=.207429$. A positive hidden response can lower the final score, as the negative output weight for unit 2 shows.
+
+I use binary cross-entropy, $\ell=-y\log p-(1-y)\log(1-p)$. The sigmoid has slope $p(1-p)$, so multiplying that by the loss slope with respect to $p$ gives $\partial\ell/\partial z=p-y$. Stockfish labeled this move $y=1$ and the network gave it about 6.7\% risk, giving an output error signal of $-.933387$. First-layer unit 0 is active. To see what enters its clock weight, I multiply the output error by the sum of all open paths back to that unit. Each path multiplies a second-layer weight by its output weight and the rectifier's slope, which is zero for an inactive unit.
+\[
+\delta^{(1)}_0=(-.933387)(-1.006759)=.939695,\qquad
+\frac{\partial\ell}{\partial W^{(1)}_{\mathrm{clock},0}}
+=x_{\mathrm{clock}}\delta^{(1)}_0=2.884290.
+\]
+The positive derivative says that a small increase to this clock weight would raise the loss on this turn. The held-out turn stays outside training. On training batches I average the per-turn gradients and use Adam's running averages of gradients and squared gradients to scale the updates. \cite{murphy}
+
+\begin{lstlisting}[caption={The three outputs send the error to the previous layer, sum input-times-error for the weights, and sum the errors for the biases. From \texttt{dense\_backward} in \texttt{manual\_models.py}.}]
+return delta @ weight.T, inputs.T @ delta, delta.sum(axis=0)
+\end{lstlisting}

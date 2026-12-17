@@ -1,0 +1,143 @@
+{
+  "target_expected_points_loss": 0.1,
+  "criterion": "Mean Bullet and Rapid validation average precision",
+  "eligible_candidates": [
+    "Fully connected",
+    "Sequence GRU",
+    "Graph GNN",
+    "Validation blend"
+  ],
+  "validation_ap": {
+    "Fully connected": 0.2981307687965511,
+    "Sequence GRU": 0.2934395309091302,
+    "Graph GNN": 0.2954523073310281,
+    "Validation blend": 0.3060312338431135
+  },
+  "selected": "Validation blend",
+  "blend_weights": {
+    "Fully connected": 0.5,
+    "Sequence GRU": 0.25,
+    "Graph GNN": 0.25
+  },
+  "blend_grid": [
+    {
+      "validation_ap": 0.3060312338431135,
+      "weight_quarters": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "validation_ap": 0.30480691680293737,
+      "weight_quarters": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "validation_ap": 0.3034269813064993,
+      "weight_quarters": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "validation_ap": 0.30274908651642174,
+      "weight_quarters": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "validation_ap": 0.3025089198205467,
+      "weight_quarters": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "validation_ap": 0.30221894212208134,
+      "weight_quarters": [
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "validation_ap": 0.30185494915321076,
+      "weight_quarters": [
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "validation_ap": 0.30141878740521455,
+      "weight_quarters": [
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "validation_ap": 0.30037780974007944,
+      "weight_quarters": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "validation_ap": 0.29870790819453563,
+      "weight_quarters": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "validation_ap": 0.29854131445705345,
+      "weight_quarters": [
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "validation_ap": 0.29798141501560294,
+      "weight_quarters": [
+        0,
+        3,
+        1
+      ]
+    }
+  ],
+  "test_bootstrap": {
+    "unit": "Whole games within each format",
+    "draws": 4000,
+    "seed": 156
+  },
+  "case_risks": {
+    "anticipated": {
+      "Fully connected": 0.0666134059429168,
+      "Sequence GRU": 0.060652643,
+      "Shuffled history GRU": 0.040626243,
+      "Graph GNN": 0.04373184,
+      "Side-mixing GNN": 0.08474214,
+      "Validation blend": 0.0594028237214584
+    },
+    "missed": {
+      "Fully connected": 0.4195024967193603,
+      "Sequence GRU": 0.379602,
+      "Shuffled history GRU": 0.41067237,
+      "Graph GNN": 0.39557016,
+      "Side-mixing GNN": 0.28882354,
+      "Validation blend": 0.40354428835968015
+    }
+  }
+}

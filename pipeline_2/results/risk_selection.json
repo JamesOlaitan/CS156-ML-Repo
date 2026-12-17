@@ -1,0 +1,29 @@
+{
+  "risk_metric": "Mean of bullet and rapid average precision on validation games",
+  "candidate_scope": [
+    "Pooled scratch",
+    "Frozen Maia-2",
+    "Shared Maia-2",
+    "Separate Maia-2"
+  ],
+  "tie_rule": "First eligible model in the declared table order",
+  "selected_risk": {
+    "model": "Fully connected",
+    "training_scope": "pooled",
+    "display": "Pooled fully connected",
+    "validation_macro_ap": 0.2981307687965511
+  },
+  "best_pooled_scratch": {
+    "model": "Fully connected",
+    "training_scope": "pooled",
+    "display": "Pooled fully connected",
+    "validation_macro_ap": 0.2981307687965511
+  },
+  "bootstrap": {
+    "draws_per_format": 4000,
+    "seed": 156,
+    "unit": "Whole games within each test format",
+    "comparison": "Identical game draws for all models in a format",
+    "interval": "2.5th and 97.5th percentiles"
+  }
+}

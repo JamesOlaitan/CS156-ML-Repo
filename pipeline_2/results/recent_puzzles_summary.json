@@ -1,0 +1,31 @@
+{
+  "first_date": "2026-10-20",
+  "last_date": "2026-11-25",
+  "display_dates": 6,
+  "rating_range": [
+    1956,
+    2109
+  ],
+  "overall": {
+    "attempts": 25,
+    "solved": 10
+  },
+  "at_or_below_average": {
+    "attempts": 14,
+    "solved": 5
+  },
+  "above_average": {
+    "attempts": 11,
+    "solved": 5
+  },
+  "above_average_without_longest": {
+    "attempts": 10,
+    "solved": 5
+  },
+  "median_seconds_solved": 51.0,
+  "median_seconds_missed": 70.0,
+  "longest_seconds": 1154,
+  "longest_solved": false,
+  "mobile_rows_matched": 12,
+  "mobile_target_differs_from_average": 12
+}

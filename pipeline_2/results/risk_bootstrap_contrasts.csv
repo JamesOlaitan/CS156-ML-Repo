@@ -1,0 +1,25 @@
+contrast,first_model,second_model,format,metric,difference,ci_low,ci_high,games,draws
+Selected minus best pooled scratch,Pooled fully connected,Pooled fully connected,bullet,ap,0.0,0.0,0.0,98,4000
+Selected minus best pooled scratch,Pooled fully connected,Pooled fully connected,bullet,brier,0.0,0.0,0.0,98,4000
+Frozen minus matched context,Frozen Maia-2,Maia context-only heads,bullet,ap,0.11357588794639845,0.046394391764310296,0.18514016699418862,98,4000
+Frozen minus matched context,Frozen Maia-2,Maia context-only heads,bullet,brier,-0.006262941438115482,-0.0161488334396379,0.0034474858183372002,98,4000
+Frozen minus best pooled scratch,Frozen Maia-2,Pooled fully connected,bullet,ap,-0.014044734349152987,-0.09121958352992565,0.06661128180753145,98,4000
+Frozen minus best pooled scratch,Frozen Maia-2,Pooled fully connected,bullet,brier,0.0040038008877833625,-0.004678555987320019,0.013184574350010794,98,4000
+Shared fine-tuning minus separate fine-tuning,Fine-tuned shared Maia-2,Fine-tuned separate Maia-2,bullet,ap,0.00479137256531198,-0.0006858316404484448,0.010147107634213162,98,4000
+Shared fine-tuning minus separate fine-tuning,Fine-tuned shared Maia-2,Fine-tuned separate Maia-2,bullet,brier,-0.0012298581835903377,-0.00205972591243829,-0.0004580433143709163,98,4000
+Full tree minus context-only tree,Pooled XGBoost,Context-only XGBoost,bullet,ap,0.10365026235184502,0.055264657486383935,0.1670187188161272,98,4000
+Full tree minus context-only tree,Pooled XGBoost,Context-only XGBoost,bullet,brier,-0.008672460481627092,-0.01277802407818595,-0.005147922014956691,98,4000
+CNN minus full tree,Pooled CNN,Pooled XGBoost,bullet,ap,-0.058013028302582315,-0.11728673914215947,-0.006480549375374851,98,4000
+CNN minus full tree,Pooled CNN,Pooled XGBoost,bullet,brier,0.007354743399811875,0.003262528301815765,0.011697540401000446,98,4000
+Selected minus best pooled scratch,Pooled fully connected,Pooled fully connected,rapid,ap,0.0,0.0,0.0,32,4000
+Selected minus best pooled scratch,Pooled fully connected,Pooled fully connected,rapid,brier,0.0,0.0,0.0,32,4000
+Frozen minus matched context,Frozen Maia-2,Maia context-only heads,rapid,ap,0.07544557079973174,-0.03579312053609327,0.21319652401847308,32,4000
+Frozen minus matched context,Frozen Maia-2,Maia context-only heads,rapid,brier,-0.0038353051855546383,-0.015884087869264405,0.009679106490589545,32,4000
+Frozen minus best pooled scratch,Frozen Maia-2,Pooled fully connected,rapid,ap,0.00629124070489856,-0.08246992619026795,0.12514088396262218,32,4000
+Frozen minus best pooled scratch,Frozen Maia-2,Pooled fully connected,rapid,brier,0.0018821456250151941,-0.00903287356007333,0.013123279567416494,32,4000
+Shared fine-tuning minus separate fine-tuning,Fine-tuned shared Maia-2,Fine-tuned separate Maia-2,rapid,ap,0.00379581774927662,-0.002906451899310501,0.012369040041851805,32,4000
+Shared fine-tuning minus separate fine-tuning,Fine-tuned shared Maia-2,Fine-tuned separate Maia-2,rapid,brier,3.403286667688632e-05,-0.001087716459255966,0.0013258170951124535,32,4000
+Full tree minus context-only tree,Pooled XGBoost,Context-only XGBoost,rapid,ap,0.11678706783327852,0.04790786856386782,0.195518883281979,32,4000
+Full tree minus context-only tree,Pooled XGBoost,Context-only XGBoost,rapid,brier,-0.005932256405241726,-0.011001633808128975,-0.0012528478880767264,32,4000
+CNN minus full tree,Pooled CNN,Pooled XGBoost,rapid,ap,0.047852365755537585,-0.03066698243528768,0.12206428345942656,32,4000
+CNN minus full tree,Pooled CNN,Pooled XGBoost,rapid,brier,0.0033232998411068942,-0.005606732243881963,0.011101380181306875,32,4000

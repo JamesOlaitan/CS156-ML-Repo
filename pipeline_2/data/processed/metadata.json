@@ -1,0 +1,495 @@
+{
+  "username": "olaitanjames",
+  "archive_api_index": "https://api.chess.com/pub/player/olaitanjames/games/archives",
+  "archive_api_docs": "https://www.chess.com/news/view/published-data-api",
+  "archive_manifest": [
+    {
+      "filename": "2019_12.json",
+      "games": 12,
+      "sha256": "378c1c59672848922ce3c7d20c91e77e9e89ee6e41cbe3ecd0d43bfdc2d2d13b"
+    },
+    {
+      "filename": "2020_02.json",
+      "games": 15,
+      "sha256": "151af2abf43527953971e96fd213d469881b33c46e943009d97d5ea8f57d49ea"
+    },
+    {
+      "filename": "2020_03.json",
+      "games": 19,
+      "sha256": "9b12b86fbfad0affed9c0eb9fb3a817e9cd63d1c21362923a04ea7628e4b5686"
+    },
+    {
+      "filename": "2020_05.json",
+      "games": 18,
+      "sha256": "7bd10ba8247a4e14437cff5d3b054d55184a04fc026de5342c650023a40b11f9"
+    },
+    {
+      "filename": "2020_06.json",
+      "games": 20,
+      "sha256": "2d9361f862bcd25c94925f136731aa23e68c6f47bd1ade25775c3b11eb222144"
+    },
+    {
+      "filename": "2020_07.json",
+      "games": 185,
+      "sha256": "53933cb2778f9ff6ef5160b73311b166d30f518326aaebbae793992e838866ea"
+    },
+    {
+      "filename": "2020_08.json",
+      "games": 335,
+      "sha256": "f34ac93b678540c591217951655ac2f5972fca944b3c0a49c32a19004d9c842e"
+    },
+    {
+      "filename": "2020_09.json",
+      "games": 36,
+      "sha256": "b5f5ff72de9b76645ccb8436379624587c95e06583d2a096c59c660b7c6f5b81"
+    },
+    {
+      "filename": "2020_10.json",
+      "games": 552,
+      "sha256": "4ef6dea11564257f1fd21ac6b38e2f1beb3476c283b5241fe9c3f1a6ff7de192"
+    },
+    {
+      "filename": "2020_12.json",
+      "games": 460,
+      "sha256": "1e066daa40da68f740de6b9c9e87759f8bd696b5a4c6165486218295a6d76a76"
+    },
+    {
+      "filename": "2022_02.json",
+      "games": 54,
+      "sha256": "24843d22ead75d987f740de6a328b95ae99c6d843ea7e22d9a8f525dd0da9697"
+    },
+    {
+      "filename": "2022_03.json",
+      "games": 8,
+      "sha256": "4e7178dcb9d9295f97e1afd942838fc099037de13ef613a2f7def0df3a7c15ed"
+    },
+    {
+      "filename": "2022_04.json",
+      "games": 71,
+      "sha256": "edb04b23753ba55887f3d2a31658bf0b56fe40228c5ee4f3a715265e38a58767"
+    },
+    {
+      "filename": "2022_05.json",
+      "games": 17,
+      "sha256": "21a18a2fda792cb79f32e68c86a74094c1a5de158fe1c730c5ab78e6098a2360"
+    },
+    {
+      "filename": "2022_07.json",
+      "games": 26,
+      "sha256": "df4e56f0c69a5367299a0499dcbc038ef59525f2bcf52da223f6782466d7c2e9"
+    },
+    {
+      "filename": "2022_08.json",
+      "games": 3,
+      "sha256": "dbd33501b3c7b96ce934dd7c30a70b6f416765db928212f7157519a907642c79"
+    },
+    {
+      "filename": "2022_11.json",
+      "games": 11,
+      "sha256": "b30f45da3be40df962f1934a372675fc9794a55f2a2812a581b3ffe0818011b4"
+    },
+    {
+      "filename": "2023_01.json",
+      "games": 16,
+      "sha256": "2fe830219b0759afb4b202007c7af5e61ed1831e093ab41b25091659c10cb60d"
+    },
+    {
+      "filename": "2023_02.json",
+      "games": 118,
+      "sha256": "cbc453b9b24719c520db6c4573fd8e727291f6e381a38be515371932f476fab5"
+    },
+    {
+      "filename": "2023_03.json",
+      "games": 4,
+      "sha256": "0672844683743cc06d0be542087cc4561cae471d09ba4db9e531f6dcd3224758"
+    },
+    {
+      "filename": "2023_04.json",
+      "games": 88,
+      "sha256": "689a3d3cb4490eeae8a2dd18eb72ace4d20ef7be7dc0702034852a0df5ca4ce3"
+    },
+    {
+      "filename": "2023_05.json",
+      "games": 112,
+      "sha256": "ac5cf58bee18b550b2547bf0d61b24cbb00d21262032052b5e5a09fa66099803"
+    },
+    {
+      "filename": "2023_06.json",
+      "games": 22,
+      "sha256": "84d120eeaf66aefbbfac599a578a3fac27dc38dc95d2d74b91b05eba9bb0d4b0"
+    },
+    {
+      "filename": "2023_07.json",
+      "games": 1,
+      "sha256": "74e5307ad94af717ad5c7fe7ccb6a362e5d197099006ea48d03e02c753125b6b"
+    },
+    {
+      "filename": "2023_08.json",
+      "games": 6,
+      "sha256": "673542cb5484da4c7e56f8778f1757e2c130ddb8e25f03f8709ba4decfa8d19f"
+    },
+    {
+      "filename": "2023_09.json",
+      "games": 24,
+      "sha256": "1005d05a77618f6f10714c79a2a4a8bf4a651d4eebfcfe3039839e40e6ac98dc"
+    },
+    {
+      "filename": "2024_01.json",
+      "games": 1,
+      "sha256": "70b2a8eae1bbc81f9ac66a3c50fac30684b0fb5c68194ea6da1621c3bc90e138"
+    },
+    {
+      "filename": "2024_02.json",
+      "games": 20,
+      "sha256": "ff85fb0c584d7d8aba11b7df08d1e2ed70854da5886b2405da753a5c1ba13ffc"
+    },
+    {
+      "filename": "2024_06.json",
+      "games": 6,
+      "sha256": "e5a3c1cff0df47776b3cdd3be23dad4a5a0bd1cf54217f5f71047a23eca3cc43"
+    },
+    {
+      "filename": "2024_10.json",
+      "games": 1,
+      "sha256": "a47304f2e76f9fc182d9662360d1c80f1330ed44e497d428df1150795a6076f8"
+    },
+    {
+      "filename": "2024_11.json",
+      "games": 2,
+      "sha256": "7837458cda939f382f2f427bffaccf47bc111e5b8d0bd426d74c06668007ca80"
+    },
+    {
+      "filename": "2024_12.json",
+      "games": 2,
+      "sha256": "e978fcabd7e17ff7d2cecc5eec04b8eb3234605926636ae92161420faa899856"
+    },
+    {
+      "filename": "2025_04.json",
+      "games": 193,
+      "sha256": "e6166f161bbbe03b84992bdb9b1f341426bc1dd1983acf817ae9a69def5234f6"
+    },
+    {
+      "filename": "2025_05.json",
+      "games": 206,
+      "sha256": "6ebe33edd609ce76bb8859e15f9e8033a56be512526b4e92d4c2035f89fe0203"
+    },
+    {
+      "filename": "2025_07.json",
+      "games": 155,
+      "sha256": "43474140e370149bd69ae52b8c8b8e37a0292ca1211c2e48e58bfb088073bfbd"
+    },
+    {
+      "filename": "2025_08.json",
+      "games": 343,
+      "sha256": "8a6ea47261a6917196c03c2c5ffab2bc95822644a1ae3b58013fba06c373f28f"
+    },
+    {
+      "filename": "2025_09.json",
+      "games": 181,
+      "sha256": "a431c1d4ba45eb3b7cb9adc139807063512a77d018c0ad884b5f4fb289760327"
+    },
+    {
+      "filename": "2025_10.json",
+      "games": 158,
+      "sha256": "bab5eb54e7411d149ac671002239ce70bc6c9c0c271ffe8f3e6e18e051894604"
+    },
+    {
+      "filename": "2025_11.json",
+      "games": 46,
+      "sha256": "6d9d24dd61a7d0449f4ef80e0a477722091a3f5c47e42083ca71fa7c393f709f"
+    },
+    {
+      "filename": "2025_12.json",
+      "games": 2,
+      "sha256": "127fa015413056860990e26dadbc25ed918441e4fa83d17746dacf9a13b56901"
+    },
+    {
+      "filename": "2026_07.json",
+      "games": 298,
+      "sha256": "c1fae6d82bd86c1ebab2e14d7164ffcbf7ac26ca42f6f4fc64e2a94e05190f7b"
+    },
+    {
+      "filename": "2026_08.json",
+      "games": 146,
+      "sha256": "c44be53dba05638ff7a1c763c719e9715cf24d37def23658bd74821d90e7797a"
+    },
+    {
+      "filename": "2026_09.json",
+      "games": 236,
+      "sha256": "0c2baa9af0db6369d739c4f8fa4f994b06768588e34cfe9442507b82ffa7a5f4"
+    },
+    {
+      "filename": "2026_10.json",
+      "games": 172,
+      "sha256": "ecd99ca5895749f4a3dc02689e464b9257c20afef554d3e6d6c07bb7d70dbdc7"
+    },
+    {
+      "filename": "2026_11.json",
+      "games": 69,
+      "sha256": "f5106a79317f00bb3a40d7026d0e5f62852c907334d42d8a371604d51fed08f0"
+    },
+    {
+      "filename": "archive_2026_11.json",
+      "games": 202,
+      "sha256": "4f4a085ab49e09db3ca7782c4a6eb0cd7b3ca20e297a7b4b8a76a1442f5a43a1"
+    }
+  ],
+  "raw_deduplicated_games": 4603,
+  "raw_games_by_format": {
+    "bullet": 2911,
+    "blitz": 1044,
+    "rapid": 640,
+    "daily": 8
+  },
+  "eligibility_exclusions_by_reason": {
+    "non_bullet_or_rapid": 1052,
+    "nonstandard_rules": 1,
+    "unrated": 4
+  },
+  "last_raw_game_end_utc": "2026-11-25T06:59:25+00:00",
+  "training_end_utc_exclusive": "2026-08-01T00:00:00+00:00",
+  "test_start_utc_inclusive": "2026-11-19T00:00:00+00:00",
+  "earlier_pilot_games_excluded_from_test": {
+    "rapid": 1,
+    "bullet": 2
+  },
+  "prior_pilot_manifest_games": 389,
+  "prior_pilot_manifest_sha256": "79f1582a45816068654fbc561d74814a32076d5c8efe014c48e4f8d99703ef9e",
+  "cells": {
+    "train_bullet": {
+      "eligible_games_after_pilot_exclusion": 2687,
+      "game_cap": null,
+      "games_selected_for_replay": 2687,
+      "first_selected_game_end_utc": "2019-12-06T23:22:18+00:00",
+      "last_selected_game_end_utc": "2026-07-29T05:45:27+00:00",
+      "all_personal_turns_in_replayed_games": 90353,
+      "personal_turns_outside_move_window": 16763,
+      "eligible_personal_turns": 72620,
+      "eligible_personal_turns_not_sampled_due_to_cap": 42203,
+      "games_retained": 2600,
+      "games_without_eligible_personal_turns": 87,
+      "games_without_player_turn_in_window": 87,
+      "forced_personal_turns_in_move_window": 970,
+      "positions": 30417,
+      "substantial_mistakes": 4888,
+      "white_positions": 15099,
+      "pre_clock_missing": 0,
+      "opponent_pre_clock_missing": 0,
+      "player_elo_missing": 12,
+      "opponent_elo_missing": 27086,
+      "played_search_outscored_unrestricted": 738,
+      "first_retained_game_end_utc": "2019-12-06T23:22:18+00:00",
+      "last_retained_game_end_utc": "2026-07-29T05:45:27+00:00",
+      "retained_games_by_time_control_seconds": {
+        "120+1": 180,
+        "30+0": 379,
+        "60+0": 2041
+      },
+      "observed_player_elo_range": [
+        523,
+        1496
+      ]
+    },
+    "train_rapid": {
+      "eligible_games_after_pilot_exclusion": 127,
+      "game_cap": null,
+      "games_selected_for_replay": 127,
+      "first_selected_game_end_utc": "2020-08-07T14:43:51+00:00",
+      "last_selected_game_end_utc": "2026-07-29T04:51:27+00:00",
+      "all_personal_turns_in_replayed_games": 4263,
+      "personal_turns_outside_move_window": 976,
+      "eligible_personal_turns": 3248,
+      "eligible_personal_turns_not_sampled_due_to_cap": 1823,
+      "games_retained": 125,
+      "forced_personal_turns_in_move_window": 39,
+      "games_without_eligible_personal_turns": 2,
+      "games_without_player_turn_in_window": 2,
+      "positions": 1425,
+      "substantial_mistakes": 227,
+      "white_positions": 720,
+      "pre_clock_missing": 0,
+      "opponent_pre_clock_missing": 0,
+      "player_elo_missing": 12,
+      "opponent_elo_missing": 1238,
+      "played_search_outscored_unrestricted": 40,
+      "first_retained_game_end_utc": "2020-08-07T14:43:51+00:00",
+      "last_retained_game_end_utc": "2026-07-29T04:51:27+00:00",
+      "retained_games_by_time_control_seconds": {
+        "1800+0": 1,
+        "600+0": 110,
+        "600+5": 13,
+        "900+10": 1
+      },
+      "observed_player_elo_range": [
+        770,
+        1259
+      ]
+    },
+    "validation_bullet": {
+      "eligible_games_after_pilot_exclusion": 122,
+      "game_cap": null,
+      "games_selected_for_replay": 122,
+      "first_selected_game_end_utc": "2026-08-01T03:26:02+00:00",
+      "last_selected_game_end_utc": "2026-10-01T16:56:26+00:00",
+      "all_personal_turns_in_replayed_games": 3881,
+      "personal_turns_outside_move_window": 681,
+      "forced_personal_turns_in_move_window": 36,
+      "eligible_personal_turns": 3164,
+      "eligible_personal_turns_not_sampled_due_to_cap": 1761,
+      "games_retained": 119,
+      "games_without_eligible_personal_turns": 3,
+      "games_without_player_turn_in_window": 3,
+      "positions": 1403,
+      "substantial_mistakes": 225,
+      "white_positions": 703,
+      "pre_clock_missing": 0,
+      "opponent_pre_clock_missing": 0,
+      "player_elo_missing": 0,
+      "opponent_elo_missing": 1260,
+      "played_search_outscored_unrestricted": 28,
+      "first_retained_game_end_utc": "2026-08-01T03:26:02+00:00",
+      "last_retained_game_end_utc": "2026-10-01T16:56:26+00:00",
+      "retained_games_by_time_control_seconds": {
+        "120+1": 1,
+        "30+0": 46,
+        "60+0": 72
+      },
+      "observed_player_elo_range": [
+        1016,
+        1159
+      ]
+    },
+    "validation_rapid": {
+      "eligible_games_after_pilot_exclusion": 477,
+      "game_cap": null,
+      "games_selected_for_replay": 477,
+      "first_selected_game_end_utc": "2026-08-01T18:28:05+00:00",
+      "last_selected_game_end_utc": "2026-11-18T22:38:42+00:00",
+      "all_personal_turns_in_replayed_games": 16852,
+      "personal_turns_outside_move_window": 4060,
+      "eligible_personal_turns": 12630,
+      "eligible_personal_turns_not_sampled_due_to_cap": 7134,
+      "games_retained": 475,
+      "forced_personal_turns_in_move_window": 162,
+      "games_without_eligible_personal_turns": 2,
+      "games_without_player_turn_in_window": 2,
+      "positions": 5496,
+      "substantial_mistakes": 835,
+      "white_positions": 2729,
+      "pre_clock_missing": 0,
+      "opponent_pre_clock_missing": 0,
+      "player_elo_missing": 0,
+      "opponent_elo_missing": 5061,
+      "played_search_outscored_unrestricted": 179,
+      "first_retained_game_end_utc": "2026-08-01T18:28:05+00:00",
+      "last_retained_game_end_utc": "2026-11-18T22:38:42+00:00",
+      "retained_games_by_time_control_seconds": {
+        "600+0": 475
+      },
+      "observed_player_elo_range": [
+        1252,
+        1552
+      ]
+    },
+    "test_bullet": {
+      "eligible_games_after_pilot_exclusion": 98,
+      "game_cap": null,
+      "games_selected_for_replay": 98,
+      "first_selected_game_end_utc": "2026-11-19T15:23:39+00:00",
+      "last_selected_game_end_utc": "2026-11-19T22:55:38+00:00",
+      "all_personal_turns_in_replayed_games": 3423,
+      "personal_turns_outside_move_window": 602,
+      "forced_personal_turns_in_move_window": 20,
+      "eligible_personal_turns": 2801,
+      "eligible_personal_turns_not_sampled_due_to_cap": 1656,
+      "games_retained": 98,
+      "positions": 1145,
+      "substantial_mistakes": 190,
+      "white_positions": 579,
+      "pre_clock_missing": 0,
+      "opponent_pre_clock_missing": 0,
+      "player_elo_missing": 0,
+      "opponent_elo_missing": 1025,
+      "played_search_outscored_unrestricted": 30,
+      "first_retained_game_end_utc": "2026-11-19T15:23:39+00:00",
+      "last_retained_game_end_utc": "2026-11-19T22:55:38+00:00",
+      "retained_games_by_time_control_seconds": {
+        "30+0": 5,
+        "60+0": 93
+      },
+      "observed_player_elo_range": [
+        1086,
+        1196
+      ]
+    },
+    "test_rapid": {
+      "eligible_games_after_pilot_exclusion": 32,
+      "game_cap": null,
+      "games_selected_for_replay": 32,
+      "first_selected_game_end_utc": "2026-11-19T05:19:45+00:00",
+      "last_selected_game_end_utc": "2026-11-25T06:59:25+00:00",
+      "all_personal_turns_in_replayed_games": 1099,
+      "personal_turns_outside_move_window": 261,
+      "forced_personal_turns_in_move_window": 15,
+      "eligible_personal_turns": 823,
+      "eligible_personal_turns_not_sampled_due_to_cap": 455,
+      "games_retained": 32,
+      "positions": 368,
+      "substantial_mistakes": 56,
+      "white_positions": 184,
+      "pre_clock_missing": 0,
+      "opponent_pre_clock_missing": 0,
+      "player_elo_missing": 0,
+      "opponent_elo_missing": 356,
+      "played_search_outscored_unrestricted": 12,
+      "first_retained_game_end_utc": "2026-11-19T05:19:45+00:00",
+      "last_retained_game_end_utc": "2026-11-25T06:59:25+00:00",
+      "retained_games_by_time_control_seconds": {
+        "600+0": 32
+      },
+      "observed_player_elo_range": [
+        1481,
+        1553
+      ]
+    }
+  },
+  "position_sampling": {
+    "inclusive_fullmove_window": [
+      6,
+      45
+    ],
+    "excluded_legal_move_counts": [
+      0,
+      1
+    ],
+    "maximum_personal_turns_per_game": 12,
+    "order": "Evenly spaced across ordered eligible turns in each game"
+  },
+  "time_fields": {
+    "pre_clock_seconds": "Last post-move annotation by the same player, or base at first turn",
+    "opponent_pre_clock_seconds": "Last post-move annotation by the opponent, or base before their first turn",
+    "thinking_time_seconds": "Pre clock plus increment minus current post clock; audit only"
+  },
+  "engine": {
+    "name": "Stockfish 19",
+    "author": "the Stockfish developers (see AUTHORS file)",
+    "sha256": "8eed61129d1493c5d1f2fd9323f0c54c47ac49319911fbde18c6b9c87e8b13c5",
+    "bytes": 105458632,
+    "network": "nn-1a298aa575a0.nnue",
+    "release": "https://github.com/official-stockfish/Stockfish/releases/tag/sf_19",
+    "nodes_per_root_search": 25000,
+    "threads_per_search": 1,
+    "hash_mib_per_search": 32,
+    "python_chess": "1.11.2",
+    "label_loss_threshold": 0.1,
+    "score": "Native UCI Stockfish WDL from the mover's side at the pre-move root",
+    "formula": "max(0, (W_best + D_best / 2 - W_played - D_played / 2) / 1000)",
+    "comparison": "Unrestricted root versus played move forced at same root, same node budget"
+  },
+  "player_elo": "Last observed rating after a same-format rated standard game, strictly before the current game's start",
+  "opponent_elo": "Last observed rating after a same-format rated standard game against the user, strictly before the current game's start. Missing without such a game",
+  "selected_games_sha256": "7472f38e4f383440e4b65a9942c2285039b96d569140c2abaa41e01ed8bb008d",
+  "positions_sha256": "b7c5dbaceed4bb2ffa4b84ab180f561bf647f5535886484a3bc7f21d6b808315",
+  "positions": 40254,
+  "games": 3449
+}

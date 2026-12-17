@@ -1,0 +1,81 @@
+{
+  "protocol": "cs156-curriculum-006",
+  "number": 6,
+  "pair": 4,
+  "arm": "fixed",
+  "action": {
+    "theme": "fork",
+    "difficulty": "harder",
+    "deadline": 20
+  },
+  "status": "scored",
+  "practice_slots": {
+    "scheduled": 6,
+    "logged": 6,
+    "fully_completed": 6
+  },
+  "slot_seconds": 40,
+  "scores_by_deadline": {
+    "6": {
+      "pre": {
+        "n": 3,
+        "correct": 1,
+        "quality": 0.3333333333333333,
+        "accuracy": 0.3333333333333333,
+        "elapsed_censored_seconds": 4.37,
+        "statuses": {
+          "move": 3
+        }
+      },
+      "post": {
+        "n": 3,
+        "correct": 0,
+        "quality": 0.00033333333333333365,
+        "accuracy": 0.0,
+        "elapsed_censored_seconds": 4.539666666666667,
+        "statuses": {
+          "move": 2,
+          "timeout": 1
+        }
+      }
+    },
+    "20": {
+      "pre": {
+        "n": 3,
+        "correct": 2,
+        "quality": 0.6686666666666667,
+        "accuracy": 0.6666666666666666,
+        "elapsed_censored_seconds": 6.744666666666667,
+        "statuses": {
+          "move": 3
+        }
+      },
+      "post": {
+        "n": 3,
+        "correct": 3,
+        "quality": 1.0,
+        "accuracy": 1.0,
+        "elapsed_censored_seconds": 10.556,
+        "statuses": {
+          "move": 3
+        }
+      }
+    }
+  },
+  "engine": "Stockfish 19",
+  "engine_nodes": 250000,
+  "gains_by_deadline": {
+    "6": {
+      "quality": -0.33299999999999996,
+      "accuracy": -0.3333333333333333,
+      "elapsed_censored_seconds": 0.16966666666666708
+    },
+    "20": {
+      "quality": 0.33133333333333326,
+      "accuracy": 0.33333333333333337,
+      "elapsed_censored_seconds": 3.811333333333332
+    }
+  },
+  "mean_quality_change": -0.0008333333333333526,
+  "reward": -0.0008333333333333526
+}

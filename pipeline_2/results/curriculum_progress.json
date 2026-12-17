@@ -1,0 +1,36 @@
+{
+  "planned_blocks": 11,
+  "scored_blocks": 8,
+  "deviations": 2,
+  "completed_pairs": 4,
+  "adaptive_rewards": 4,
+  "rewards_required_to_fit": 4,
+  "additional_rewards_required_to_fit": 0,
+  "learned_decisions_issued": 0,
+  "learned_decisions_scored": 0,
+  "unscored_blocks": [
+    11
+  ],
+  "completed_adaptive_blocks": [
+    {
+      "block": 3,
+      "reward": 0.251,
+      "policy": "rule"
+    },
+    {
+      "block": 5,
+      "reward": 0.0,
+      "policy": "rule"
+    },
+    {
+      "block": 8,
+      "reward": 0.5,
+      "policy": "rule"
+    },
+    {
+      "block": 9,
+      "reward": 0.16666666666666663,
+      "policy": "rule"
+    }
+  ]
+}

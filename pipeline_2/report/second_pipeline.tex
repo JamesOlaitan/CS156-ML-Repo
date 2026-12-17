@@ -1,0 +1,380 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.84in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,array,xcolor,graphicx,caption,listings}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\definecolor{ink}{HTML}{172B2B}
+\definecolor{pine}{HTML}{255B52}
+\definecolor{rust}{HTML}{8D442C}
+\definecolor{paper}{HTML}{F6F7F2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.43em}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\headheight}{14pt}
+\hypersetup{colorlinks=true,linkcolor=pine,urlcolor=pine,citecolor=pine,
+ pdftitle={What Should I Practice After a Bullet or Rapid Chess Mistake},pdfauthor={James Olaitan}}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\color{pine} CS156 \enspace / \enspace Second Pipeline}
+\rhead{\small\color{pine} James Olaitan}
+\cfoot{\small\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false,skip=6pt}
+\lstset{language=Python,basicstyle=\ttfamily\small,keywordstyle=\color{pine},
+  commentstyle=\color{pine!80!black},stringstyle=\color{rust},breaklines=true,
+  columns=fullflexible,keepspaces=true,showstringspaces=false,backgroundcolor=\color{paper},
+  frame=single,rulecolor=\color{pine!20!white},captionpos=b,aboveskip=6pt,belowskip=6pt}
+\graphicspath{{../figures/}{../docs/diagram/}}
+\newcommand{\ap}{\operatorname{AP}}
+\newcommand{\pct}[1]{#1\%}
+\newcommand{\best}{a^{*}}
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{.07in}
+{\large\color{pine} CS156 \quad Second Pipeline \par}
+\vspace{.10in}
+{\color{ink}\fontsize{29}{33}\selectfont\bfseries What Should I Practice After\\ a Bullet or Rapid Chess Mistake?\par}
+\vspace{.10in}
+{\large James Olaitan \enspace $\cdot$ \enspace Fall 2026\par}
+\vspace{.10in}
+I discovered chess in high school and have played ever since. A common Bullet game gives each player one minute for all their moves. Three- or five-minute games are commonly called Blitz, and ten minutes per player is a common Rapid setting. I chose Bullet and Rapid because they give me very different amounts of time to think. \cite{timecontrols}
+
+In one Rapid game I had over nine minutes left and took a tenth of a second to capture a bishop. The bishop I moved had been protecting a pawn, and my opponent took it. I wanted to see whether a coach could anticipate a mistake like that and tell me what to practice.
+
+The coach estimates the chance I will make a mistake and the specific move I am most likely to choose. To label mistakes, I use Stockfish, a chess program that searches possible replies. It compares my move with the best move it found from the same board. A mistake could turn a likely win into a likely draw. The move model learns what people are likely to play.
+
+My Chess.com games run from December 2019 through November 2026. I train on older games, choose settings on a later group, and keep the newest games for the final test. This reflects how I would use the coach, learning from my past games before reviewing new ones.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.22\linewidth}
+                    >{\raggedright\arraybackslash}p{.30\linewidth}
+                    >{\raggedright\arraybackslash}p{.43\linewidth}@{}}
+\toprule
+Method & What I use it for & What I found \\
+\midrule
+Fully connected network & Estimate mistake risk from board summaries and clocks & Original validation winner. Test average precision (AP) was .357 in Bullet and .256 in Rapid. \\
+Boosted trees & See how well rules split the same inputs & Adding board details improved test ranking over a tree with only clock and game context. \\
+Convolutional network & Keep track of where pieces sit & Had the highest Rapid test average precision, .338, with substantial uncertainty. \\
+Maia-2 & Predict the moves I might choose & After adaptation, its top three included my move 74.4\% of the time in Bullet and 79.1\% in Rapid. \\
+Sequence model & Read recent moves and clock use & Adding ordered history lowered Bullet AP. The Rapid difference was uncertain. \\
+Graph network & Track which pieces attack or protect each other & The test left the ranking benefit of explicit links uncertain. \\
+Validation blend & Average dense, sequence and graph risks & Follow-up validation winner. Test probability error fell. The ranking gain was uncertain. \\
+Stockfish 19 & Label mistakes and explain moves & Deeper search agreed on 116 of 120 tactical labels. \\
+Contextual bandit\newline (Section~\ref{sec:practice-policy}) & Choose a drill, difficulty and deadline & Fitted on four adaptive rewards. A drill selected by the fitted policy is pending. \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+
+For the timing test, a script selected 24 existing Lichess puzzles and randomly assigned their clocks. I played the moves and scored them afterward with the puzzle answers and Stockfish. I got 9 of 12 right at 20 seconds and 4 of 12 at 6 seconds.
+\end{titlepage}
+
+\section{How I turn game records into training examples}
+I used the Chess.com API to download 4,603 of my public game records through November 25, 2026. There were 2,911 Bullet and 640 Rapid games. I focused on these two formats and selected rated games played under the standard rules. The replay covered 3,543 games that met the study's selection rules. For each game, the API gave me details such as the time limit and a move-by-move record, called a PGN, with comments showing how much time remained. \cite{chessapi,chesspgn}
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.98\linewidth]{workflow.png}
+\captionof{figure}{My game records supply training examples for two predictions. I use later games to test the predictions and new puzzle positions to test thinking time and practice.}\label{fig:workflow}
+\end{minipage}
+\end{center}
+
+I replayed both players' moves. Right before each of my turns, I saved the board and the time that was still on each clock. In the record, the clock next to a move is the time \emph{after} that move. I use the previous clock reading as the input and save the new one for checking how long I took. I also save the move I played and the board it left behind so I can label and explain the decision later.
+
+Ratings need similar care. If I am rated 1,200 and my opponent is rated 2,300, they are the clear favorite before either of us moves. A model predicting the match result could lean on those two numbers alone. That shortcut would tell me very little about whether my bishop should move. Chess.com also records ratings that can reflect the game's result. The three risk baselines use the board and clocks. Maia-2 needs skill estimates to predict human moves, so I give it each player's last available rating from a completed game in the same format before this one began.
+
+\begin{lstlisting}[caption={The clock read happens while the board still shows the current decision. The clock write happens only after the move is applied. Excerpt from \texttt{data\_pipeline.py}.}]
+mover = board.turn
+move = node.move
+post_clock = node.clock()
+pre_clock = clocks[mover]
+opponent_clock = clocks[not mover]
+# Save the pre-move board and clock for a retained decision.
+board.push(move)
+clocks[mover] = post_clock
+\end{lstlisting}
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.92\linewidth]{opening_move_labeled.pdf}
+\captionof{figure}{A square is named by its column and row, so e2 means column e, row 2. My bishop moves along the green arrow. The dashed line shows the pawn it had been protecting. The brown arrow shows where Black's knight can now capture.}\label{fig:opening-move}
+\end{minipage}
+\end{center}
+
+On move 11 in the opening example (pictured above), I was White. My bishop moved from e2 to f3 and took Black's bishop. The record writes this as \texttt{Bxf3}, where \texttt{B} means bishop and \texttt{x} means capture. Just before that move I had 544.0 seconds and my opponent had 554.7. Those clocks and the left-hand board go to the model. The right-hand board, my actual move and my new clock of 543.9 seconds are saved for labeling and analysis. I spent 0.1 seconds. When a game adds bonus seconds after a move, I include that bonus in this calculation.
+
+\subsection{Why I test on later games}
+I train on games completed before August 1, 2026, choose settings on games from August 1 to November 18, and test on games from November 19 onward. All dates are UTC. Choosing settings on the middle group keeps the newest games out of model development. I keep all turns from a game together because the board usually changes only a little from one turn to the next. A random split of turns could put almost the same board in both training and test.
+
+I consider my turns 6 through 45 when I had at least two legal moves to choose from. I keep them all if there are 12 or fewer. Otherwise I keep 12 spread from the first eligible turn to the last. In the bishop game, for example, there were 28 eligible turns. I kept moves 6, 8, 11, 13, 16, 18, 21, 23, 26, 28, 32 and 34. This lets me see different stages of play without giving long games extra weight just because they have more moves. Of the 3,543 games replayed, 3,449 supplied at least one retained turn, for 40,254 examples.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Bullet}&\multicolumn{3}{c}{Rapid}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Partition & Games & Turns & Mistakes & Games & Turns & Mistakes\\
+\midrule
+Train & 2,600 & 30,417 & 4,888 & 125 & 1,425 & 227\\
+Validation & 119 & 1,403 & 225 & 475 & 5,496 & 835\\
+Test & 98 & 1,145 & 190 & 32 & 368 & 56\\
+\bottomrule
+\end{tabular}
+\captionof{table}{Each turn is a retained move from one game. The Mistakes columns count turns whose played move cost at least 0.10 expected game points under Stockfish's comparison in Section~\ref{sec:mistake}.}\label{tab:dataset}
+\end{minipage}
+\end{center}
+
+\section{What counts as a substantial mistake}\label{sec:mistake}
+A mistake can give up a likely win or miss a move that could have saved a draw. I want the label to count both. I give a win one point, a draw half a point and a loss zero. Stockfish 19 estimates how often each would occur under strong play, on a scale whose three entries add to 1,000. Multiplying each outcome by its point value gives an expected score between zero and one. This is the engine's estimate for the board. My actual result also depends on what both players do afterward. \cite{stockfish,stockfishwdl}
+
+I start both engine searches from the board just before my turn. In the first, Stockfish can start with any legal move. In the second, it must start with the move I actually chose and can then look ahead normally. Each search looks through about 25,000 candidate positions, called nodes. I reuse the first result if it already starts with my move. If $a^*$ is the engine's preferred move, I calculate
+\[
+E(a)=\frac{W(a)+\tfrac12 D(a)}{1000},\qquad
+\Delta=\max\{0,E(a^*)-E(a_{\mathrm{played}})\},\qquad
+y=\mathbf{1}[\Delta\ge .10].
+\]
+On the bishop board, Stockfish prefers taking with the pawn from g2. Its estimate is 737 wins and 263 draws per 1,000, for an expected score of $(737+263/2)/1000=.8685$. My bishop capture gets 8 wins, 965 draws and 27 losses per 1,000, or $(8+965/2)/1000=.4905$. The shift is mostly from wins to draws. The bishop move costs $0.378$ expected points, so it gets a mistake label of 1. On 42 test turns, the search starting with my move found a higher score than the unrestricted search. I record zero loss in those cases.
+
+I use 0.10 because it is where Chess.com's published expected-points scale starts calling a move a mistake. My label also includes larger drops and uses Stockfish's win, draw and loss estimates. Chess.com accounts for the player's rating in its own calculation. I check whether the model results depend on that cutoff by repeating the comparison at 0.05 and 0.15. See Section~\ref{sec:threshold}. \cite{moveclass}
+
+\textbf{Checking the search budget.} With ten times the search budget, 250,000 nodes, Stockfish gave the same mistake label on 124 of 130 turns, with one turn chosen per test game. Its exact preferred move matched on 98. I also selected one turn per test game where the starting board showed a tactical warning such as an undefended piece under attack or a king under attack. The two budgets agreed on 116 of these 120 labels and on 96 of the recommended moves. The samples share 33 turns. The mistake label is more stable than the exact recommendation in these checks, so I search the two move explanations at 500,000 nodes.
+
+\section{Predicting mistakes from my own games}
+I chose a fully connected network and boosted trees so I could compare two ways of using the same 54 numbers. A tree can learn rules such as whether having little time left matters mainly on turns with many choices. A fully connected network combines several signals in each hidden unit and can learn interactions without committing to one cutoff. Both receive counts that describe the board. I added a convolutional network (CNN) to see what the models gain from keeping track of where pieces are.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth]{inputs_exploded.pdf}
+\captionof{figure}{The same board goes into two representations. The row shows three of the 54 values used by the fully connected network and the tree. The exploded drawing shows two of the CNN's 17 board maps. A blank square on a map has value zero. The CNN takes clock context alongside those maps.}\label{fig:inputs}
+\end{minipage}
+\end{center}
+
+The row includes the clocks, the number of legal choices and counts such as how many of my pieces are under attack. For the CNN I make one $8\times8$ map for each piece type on each side. The map for my bishops, for example, marks e2 with a 1. Twelve maps describe pieces, four record whether each side can still castle, a special move of the king and rook, and one marks a square involved in an immediate special pawn capture, called en passant. When I play Black, I flip the board from top to bottom and swap colors so my pawns move the same way in the model's view. The CNN also receives 11 values that describe the clocks and game context. The context-only tree uses those 11 values by themselves, which lets me test what board information adds. I learn the numerical scaling and the tree's bin boundaries on training turns.
+
+The dense net, tree and CNN each produce one real-valued score $z$ and convert it to a probability $p=1/(1+e^{-z})$. For recorded target $y$, binary cross-entropy charges $-\log p$ on mistakes and $-\log(1-p)$ on other turns. If $p=.25$ and a mistake happened, the probability was too low. The derivative with respect to $z$ is $p-y=-.75$, so increasing the logit locally improves the fit. This same error signal enters all three learners differently.
+
+\subsection{Fully connected network}
+\input{dense_walkthrough.tex}
+
+\subsection{Boosted trees using XGBoost's second-order rule}
+In class we built a predictor by adding trees. Here I start with the logit of the training mistake rate and fit a new tree to correct the errors left by the previous ones. The tree tries cutoffs in features such as time remaining. For example, it can ask whether the clock is below a boundary and send turns to either side. Within a proposed leaf, $G=\sum_i(p_i-y_i)$ is the total error in predicted mistake probability. If $G<0$, the model predicted too few mistakes in that leaf, so raising every logit there would reduce the loss locally. A positive $G$ calls for lowering them. $H=\sum_i p_i(1-p_i)$ tells me how quickly that slope changes as I move the logits. Along with the penalty $\lambda$, it sets the size of the correction. For a split cost $\gamma$, the leaf update and the estimated value of a split are \cite{xgboost}
+\[
+w^{*}=-\frac{G}{H+\lambda},
+\qquad
+\mathrm{gain}=\tfrac12\left(
+\frac{G_L^2}{H_L+\lambda}+\frac{G_R^2}{H_R+\lambda}
+-\frac{G^2}{H+\lambda}\right)-\gamma.
+\]
+For a hypothetical leaf with $G=-6$, $H=8$ and $\lambda=3$, the update is $+0.545$. Learning rate $.06$ would add $.033$ to each logit in that leaf if it remains unsplit. If the two child $(G,H)$ pairs were $(-8,4)$ and $(2,4)$, the gain is about $3.17$ at $\gamma=.05$. The children want corrections in different directions, so the extra split is worth its cost. My implementation scans train-only histograms, rejects children below the minimum count, and learns each tree with this rule. The selected pooled model used depth 3, a minimum of 319 turns per leaf (1\% of pooled training turns, rounded up), at most 32 bins per feature and 96 trees.
+
+\begin{lstlisting}[caption={Each boosting round recomputes the error and curvature at the updated probabilities. From \texttt{ManualXGBoost.rounds}.}]
+p = sigmoid(logits)
+gradients = p - labels
+curvature = p * (1 - p)
+tree = self.grow(bins, gradients, curvature, self.depth)
+logits += self.learning_rate * tree.predict(bins)
+\end{lstlisting}
+
+\subsection{Convolutional network for board geometry}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.87\linewidth]{attacker_geometry.pdf}
+\captionof{figure}{Black's bishop on f3 attacks g2, a square next to my king. The tabular feature retains the count of one attacked neighbor. The CNN can still see both squares and which piece attacks there.}\label{fig:geometry}
+\end{minipage}
+\end{center}
+\input{cnn_walkthrough.tex}
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth]{learning_curves.png}
+\captionof{figure}{Learning traces for the best validation configuration in each pooled family. The vertical line marks the saved checkpoint. The gap between the curves shows how fitting older boards can differ from ranking mistakes on later games. The CNN reaches its best validation AP at the final scheduled epoch. Test scores are reported after checkpoint selection.}\label{fig:learning}
+\end{minipage}
+\end{center}
+
+\input{sequence_model.tex}
+\input{graph_model.tex}
+
+\section{Transfer learning with Maia-2}
+Stockfish searches for strong moves. Maia-2 is a neural network trained on games played by people. I use it to tell me which moves a player around my skill level would actually consider. A \emph{checkpoint} is a saved set of trained weights. I start every Maia experiment from the same public Rapid checkpoint, including the experiments on my Bullet games. That way a difference between formats cannot come from starting with different versions of Maia. \cite{maia,maiacode}
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth]{maia_inputs.pdf}
+\captionof{figure}{How I use Maia-2. The saved model reads a board and both players' ratings. Its summary of the board goes into a separate mistake predictor and a system that adjusts Maia's original ranking of legal moves.}\label{fig:maia-inputs}
+\end{minipage}
+\end{center}
+
+As Figure~\ref{fig:maia-inputs} shows, Maia starts with 18 square maps and receives two prior ratings. The model uses those ratings in its attention layers, which decide which parts of the input to emphasize. It produces eight vectors of 1,024 numbers. I finish Maia's last block, normalize each vector, average them entry by entry, and normalize the resulting vector. What I keep is one 1,024-number summary of the board and ratings. The risk predictor combines that summary with my clocks and the turn number. My move model starts with Maia's original move scores from the same board summary and learns how to adjust those scores using the board and clock information.
+
+I first keep the pretrained board reader's weights frozen and train a new risk predictor and move adjustment for each format. Next I allow the last feed-forward block of the board reader to change. In the shared version, Bullet and Rapid update the same block, with their own risk and move outputs. In the separate version, each format updates its own copy. That tests whether both formats benefit from the same adapted board reader. The clock-only comparison gives the same risk predictors just the clocks and turn number. Comparing it with frozen Maia tests what the pretrained board and rating summary adds.
+
+\subsection{Two targets on one board}
+For a legal move $a$, let $m_\theta(a)$ be the logit from Maia's fixed policy layer applied to the current encoder, let $\tau$ be a positive learned temperature, and let $r_f(a)$ be a learned format-specific adjustment from the board and clock features. I restrict the denominator to the legal set $\mathcal{A}(s)$.
+\[
+q_f(a\mid s)=\frac{\exp\{m_\theta(a)/\tau+r_f(a)\}}
+{\sum_{b\in\mathcal{A}(s)} \exp\{m_\theta(b)/\tau+r_f(b)\}},
+\qquad
+\mathcal L=\mathrm{BCE}(p,y)+.30[-\log q_f(a_{\mathrm{played}}\mid s)].
+\]
+Temperature changes how much probability Maia places on its favorites. The learned adjustment uses 16 intermediate values to change the scores of individual moves. It can move a less favored option up the list. The adjustment starts at zero and the temperature starts at one, so training begins with Maia's released move probabilities. If the model assigns .80 to the move I played, the move loss is $-\log(.80)=.223$ before the .30 multiplier. If it assigns .02, the loss is $3.912$. The move target therefore teaches something on every turn, including turns labeled as ordinary moves.
+
+\begin{lstlisting}[caption={Illegal moves receive zero probability. The two terms compute negative log probability in stable logit form. From \texttt{maia\_transfer.py}.}]
+masked = logits.masked_fill(~legal, -torch.inf)
+chosen_logit = masked.gather(1, chosen[:, None]).squeeze(1)
+return torch.logsumexp(masked, dim=1) - chosen_logit
+\end{lstlisting}
+
+I implement the new prediction layers and choose which Maia weights can change. PyTorch computes the gradients and AdamW updates. When I have no earlier opponent rating in the same format, I substitute my own prior rating. This happens on 89.5\% of rows, so Maia usually receives the same rating for both sides. For 24 training turns where my earlier rating is missing, I use the training median for that format. Maia trained on Lichess Rapid games, where ratings use another scale. Its pretraining skipped the first five moves by each side and positions with 30 seconds or less showing after the recorded move. That leaves it with less direct exposure to the clock pressure I face in Bullet. My own Rapid skill also changed over time. The earlier ratings used in training span 770--1,259 and those in test span 1,481--1,553.
+
+\section{What transferred to later games}
+I want the coach to put mistakes near the top of a list I can review in a few minutes. If I flag only one obvious error, I could get perfect precision and miss most of my mistakes. If I flag every turn, I get full recall and have almost as much work as reviewing the whole game. Average precision (AP) rewards a ranking that finds more mistakes before it adds too many ordinary moves.
+
+I sort turns from highest to lowest predicted risk. As I go down the list, precision is the share of flagged turns that really were mistakes and recall is the share of all mistakes I have found. AP adds the precision values at the steps where recall increases, each weighted by the increase. For four distinct scores with labels $(1,0,1,0)$ in rank order, recall goes up by $1/2$ at the first and third turns. Precision at those steps is 1 and $2/3$, giving $\frac12(1)+\frac12(2/3)=.833$. A constant score gives AP equal to the observed mistake rate.
+
+I also care whether a displayed risk of 90\% means something. I use Brier score, the average of $(p-y)^2$, to measure that error. On a turn without a mistake, a 90\% prediction incurs a penalty of $.90^2=.81$, compared with $.60^2=.36$ for a 60\% prediction. Lower is better. I score the probabilities as the model produced them.
+
+For a model trained on both formats, I select settings on the average of Bullet and Rapid validation AP so that each format counts equally. For a model trained on one format, I select settings on that format's validation games and then check it on both test formats. I select the model for predicting my actual move separately, using the average validation negative log probability assigned to the move I played. In the original comparison, the fully connected network achieved the best validation risk AP, .2981, after 15 epochs. Among the Maia models, validation selected one shared board reader for risk and separate board readers for predicting my moves.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}p{.30\linewidth}rrrrr@{}}
+\toprule
+& Validation & \multicolumn{2}{c}{Bullet test} & \multicolumn{2}{c}{Rapid test}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Risk model & Mean AP & AP & Brier & AP & Brier\\
+\midrule
+Training prevalence & .156 & .166 & .138 & .152 & .129\\
+Context-only boosted trees & .207 & .221 & .135 & .173 & .127\\
+Pooled boosted trees & .255 & .324 & .126 & .290 & .122\\
+\textbf{Pooled fully connected} & \textbf{.298} & .357 & .125 & .256 & .124\\
+Pooled CNN & .234 & .266 & .134 & .338 & .125\\
+Maia context-only heads & .175 & .229 & .135 & .187 & .129\\
+Frozen Maia-2 & .287 & .343 & .129 & .262 & .125\\
+Fine-tuned shared Maia-2 & .287 & .341 & .129 & .266 & .125\\
+Fine-tuned separate Maia-2 & .285 & .336 & .131 & .262 & .125\\
+\bottomrule
+\end{tabular}
+\captionof{table}{Every risk row uses the same 1,145 Bullet and 368 Rapid test turns. The validation-selected model in this comparison is bold. The notebook gives all AP intervals, AUROC, log loss and the full transfer grid.}\label{tab:heldout}
+\end{center}
+
+\textbf{Board features add predictive information.} The pooled tree improves AP over the context-only tree by .104 in Bullet and .117 in Rapid. The 95\% intervals were $[.055,.167]$ and $[.048,.196]$. For each interval I draw whole games with replacement 4,000 times within each format. Each draw contains 98 Bullet games or 32 Rapid games. Both models are scored on the same draws. The selected fully connected network reaches .357 $[.282,.445]$ in Bullet and .256 $[.201,.345]$ in Rapid. The CNN has the highest Rapid test AP point estimate at .338. Its .048 gain over the tree has an interval of $[-.031,.122]$. The validation choice remains the fully connected model.
+
+\textbf{Frozen features help rank mistakes.} Relative to the context-only Maia heads, the frozen representation raises AP by .114 $[.046,.185]$ in Bullet and .075 $[-.036,.213]$ in Rapid. Frozen Maia and the selected fully connected network have similar AP. The paired difference intervals include zero in both formats. Sharing the fine-tuned block instead of training two copies raises AP by .005 in Bullet and .004 in Rapid, with both intervals spanning zero. The shared version updates 2.10 million encoder weights compared with 4.20 million for separate copies. These modest ranking differences matter less than what the move head can explain.
+
+\textbf{Good ranking can coexist with poor transfer of probabilities.} The Rapid-trained tree reaches .331 Bullet AP. The Rapid-trained fully connected network still reaches .252 Bullet AP, yet its Brier error jumps from .127 on Rapid to .377 on Bullet. Its mean predicted risk is .644 for Bullet against an observed rate of .166. On Rapid the corresponding values are .175 and .152. The median nominal clock base is 60 seconds in held-out Bullet and 600 in Rapid. A network trained on one clock regime can extrapolate far from the inputs that set its probability scale.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.89\linewidth]{rapid_to_bullet.png}
+\captionof{figure}{One network trained only on Rapid. The dashed line is the observed mistake rate and the solid line is the mean predicted probability. Their separation is much larger on Bullet.}\label{fig:transfer}
+\end{minipage}
+\end{center}
+
+\input{threshold_sensitivity.tex}
+
+\input{training_size.tex}
+\input{risk_extension_results.tex}
+
+\subsection{How often Maia finds the move I play}
+The top three guesses from the released Maia model contain my move on 71.62\% of Bullet positions and 79.08\% of Rapid positions. The personalized model with separate fine-tuned encoders moves those to 74.41\% and 79.08\%. A uniform legal ranking yields expected top-three accuracy of about 14\% in each format. Bullet improves by 2.79 percentage points with a paired game-bootstrap interval $[0.78,4.77]$. The Rapid difference is zero percentage points with interval $[-2.16,2.15]$. The personalized move log loss decreases from 1.814 to 1.702 in Bullet and remains near 1.520 in Rapid.
+
+Among the 190 actual Bullet mistakes, the personalized model's top three capture 57.9\%, up from 48.4\% before adapting Maia to my play. Among 56 Rapid mistakes the change is from 60.7\% to 62.5\%. I use those labels afterward to check how often the coach could have anticipated a mistake. When scoring a board I am about to play, the coach has the risk and move predictions only.
+
+\section{Which tactical situations deserve review}
+I wanted to know what kinds of positions I should review, so I tag boards before I move. An \emph{attacked loose piece} is one of my knights, bishops, rooks or queens that an opposing piece can attack and none of my other pieces protect. A \emph{pin to the king} means a piece blocks an attack on my king, so moving it out of the way would be illegal. A \emph{fork} is one piece attacking two targets at once. For the map I use a specific warning. If my opponent could move on this board, could their knight threaten my king and a rook or queen with the same move?
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth]{tactical_examples.pdf}
+\captionof{figure}{Three example boards showing the pre-move warnings. In the last panel, the solid arrow shows the knight's possible move. The dashed arrows show both threats from its landing square. The warning asks what Black could do from this position while White is deciding what to play.}\label{fig:tactical-examples}
+\end{minipage}
+\end{center}
+
+I also flag whether my king is already under attack, which is called being in check. I count a board in each group it fits. For every type of position and format, I compare the observed mistake rate with the model's average predicted risk.
+\[
+\widehat{m}_{f,T}=\frac{\sum_{i\in(f,T)}y_i}{n_{f,T}},
+\qquad
+\widehat{r}_{f,T}=\frac{\sum_{i\in(f,T)}p_i}{n_{f,T}}.
+\]
+For example, the Bullet loose-piece rate is $18/135=13.3\%$. The Rapid loose-piece rate is $3/48=6.3\%$. Subtracting those rates gives a 7.1-point gap with game-bootstrap interval $[-2.8,15.3]$. In both formats the loose-piece rate is below its own overall rate, so the gap alone gives no reason to call it my most frequent mistake. I defer interval comparisons below 30 turns or 10 games per format because a few results can dominate the estimate. Fork exposure had only 27 Bullet and 11 Rapid turns. It is worth inspecting examples without claiming a stable format difference.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth]{weakness_map.png}
+\captionof{figure}{The weakness map uses held-out games. Circles mark observed mistake rates, open diamonds mark mean predicted risk and crosses flag limited support. Horizontal lines are 95\% whole-game bootstrap intervals. The right panel shows Bullet minus Rapid where both groups meet the support threshold. Motifs overlap.}\label{fig:weakness}
+\end{minipage}
+\end{center}
+
+The overall Bullet minus Rapid difference is only 1.4 percentage points $[-3.1,5.9]$. Most held-out Bullet games were one minute and all were from November 19 UTC. Every held-out Rapid game was ten minutes and they span November 19--25. Paired model intervals compare predictions on identical games. The Bullet--Rapid gaps are observational and may reflect openings, dates, opponents, ratings or linked games in a play session in addition to the clock. I use the map to find patterns to inspect. My rated puzzle history adds an observational baseline. The test on fresh boards varies time directly.
+
+\section{Two game examples}
+The risk model helps me decide which turns to review. Maia helps me pick which possible move to look at. On these two boards, public and personalized Maia had the same three legal moves at the top of their lists. I ask Stockfish what would follow from each and also test the move I played. If the engine's first reply takes a piece I had been protecting, the coach checks which piece moved away. I search older training games for a similar example, giving priority to cases where the same type of piece stopped protecting the same type of target.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.85\linewidth]{chess_cases.png}
+\captionof{figure}{The boards show the position just before my turn, with my pieces at the bottom. Follow the green arrow for my move, then the brown arrow for Stockfish's reply. The circle marks the pawn whose defender moved away.}\label{fig:cases}
+\end{minipage}
+\end{center}
+
+\textbf{Rapid, Maia anticipated the bishop capture.} The risk network gave this board a 6.7\% chance of a substantial mistake. The personalized Maia model gave a 97.4\% chance to one specific move, the bishop capture from e2 to f3. The public model ranked it first too, at 94.9\%. I trained the risk and move predictions separately, so their scores can disagree. The blend also assigned low risk, 5.9\%. Maia identified a move worth checking. My bishop was the only piece protecting my pawn on c4. As soon as I moved it, the opponent's knight took the pawn. I could have captured the same bishop with my pawn from g2 and kept the bishop on e2. If the knight captured on c4 then, my bishop could take the knight back.
+
+At 500,000 search nodes, the engine gave the pawn capture an expected score of .902 on the zero-to-one scale. My bishop capture scored .398. The smaller search also marked my move as a substantial mistake. The coach found an older Rapid game where a bishop capture left another square unprotected. The drill asks me to name one thing a piece protects before I use it to take back an opponent's piece. \href{https://www.chess.com/game/live/187888491336}{Held-out Rapid game}. \href{https://www.chess.com/game/live/5884418300}{Older Rapid example}.
+
+\textbf{Bullet, Maia missed the queen move.} The dense network gave this board 42.0\% mistake risk and the blend gave it 40.4\%. I moved my queen from b7 to b8. Public Maia ranked that move 31st and personalized Maia ranked it 33rd. Both would have missed it in a three-move shortlist. By leaving b7, the queen stopped protecting the pawn on c6. White's knight took that pawn and attacked my queen on b8 and my rook on d8 at once. This is a fork. The best continuation Stockfish found started with moving the pawn to c5 and scored .506. My queen move scored zero. The risk model could still flag the board for review, and after seeing my move the coach could explain the fork. \href{https://www.chess.com/game/live/187561403378}{Held-out Bullet game}.
+
+\input{timed_results.tex}
+
+\clearpage
+\section{Conclusion}
+My game history helped the coach put mistakes higher on my review list. On later games, the dense network reached .307 average precision across Bullet and Rapid, compared with .159 for a constant score. Combining it with the sequence and graph models reduced Brier error from .1242 to .1214. The change in test ranking was uncertain.
+
+Maia helped me see which move I needed to review. When the risk model gave the Rapid board only 6.7\% mistake risk, personalized Maia put my bishop capture first. Stockfish showed the consequence. Moving the bishop left my pawn on c4 undefended, and taking with the pawn from g2 kept c4 protected.
+
+On the timed puzzles, I found the correct first move on 4 of 12 boards at 6 seconds and 9 of 12 at 20 seconds. Across four practice pairs, adaptive practice led fixed practice by .3845 in mean quality gain. About half that gap came from the third pair, where I started the adaptive block with a much lower score. My four adaptive rewards supplied the first bandit fit. The paired results so far describe the initial policy.
+
+The cue I took from the study is to name what my piece protects before I use it to recapture.
+
+\textbf{Repository and evidence.} The project includes the game records, model code, predictions and figure sources. The executed notebook traces the calculations and reproduces the comparisons. \href{https://github.com/JamesOlaitan/CS156-ML-Repo}{CS156 ML repository}.
+
+\begin{thebibliography}{10}\footnotesize
+\setlength{\itemsep}{0pt}
+\bibitem{timecontrols} Chess.com Help Center. \href{https://support.chess.com/en/articles/8705367-why-are-there-different-ratings-in-live-chess}{Live time controls and ratings}.
+\bibitem{moveclass} Chess.com Help Center. \href{https://support.chess.com/en/articles/8572705-how-are-moves-classified-what-is-a-blunder-or-brilliant-etc}{Expected points and move classifications}.
+\bibitem{chessapi} Chess.com. \href{https://www.chess.com/news/view/published-data-api}{Published Data API}.
+\bibitem{chesspgn} Chess.com. \href{https://support.chess.com/en/articles/8705305-how-do-i-get-a-pgn-of-my-game}{Game PGNs and clocks}.
+\bibitem{stockfish} Stockfish developers. \href{https://github.com/official-stockfish/Stockfish/releases/tag/sf_19}{Stockfish 19 release}.
+\bibitem{stockfishwdl} Stockfish developers. \href{https://official-stockfish.github.io/docs/stockfish-wiki/Useful-data.html}{Win, draw and loss calibration in self-play}.
+\bibitem{murphy} Kevin P. Murphy. \href{https://probml.github.io/pml-book/book1.html}{Probabilistic Machine Learning: An Introduction}, Chapters 13--14.
+\bibitem{xgboost} Tianqi Chen and Carlos Guestrin. \href{https://arxiv.org/abs/1603.02754}{XGBoost: A Scalable Tree Boosting System}, 2016.
+\bibitem{olah} Christopher Olah. \href{https://colah.github.io/posts/2014-07-Conv-Nets-Modular/}{Conv Nets: A Modular Perspective}, 2014.
+\bibitem{maia} Zhenwei Tang et al. \href{https://proceedings.neurips.cc/paper_files/paper/2024/hash/250190819ff1dda47cd23cecc0c5a69b-Abstract-Conference.html}{Maia-2: A Unified Model for Human-AI Alignment in Chess}, 2024.
+\bibitem{maiacode} University of Toronto CSSLab. \href{https://github.com/CSSLab/maia2}{Maia-2 implementation and released checkpoints}.
+\bibitem{puzzlehistory} Chess.com Help Center. \href{https://support.chess.com/en/articles/8618477-how-can-i-see-my-previous-puzzles-and-puzzle-rush-games}{How to view recent puzzles}.
+\bibitem{puzzlehelp} Chess.com Help Center. \href{https://support.chess.com/en/articles/8608686-how-do-puzzles-work-on-chess-com}{How rated puzzles display Target Time}.
+\bibitem{puzzlebenchmarks} Chess.com. \href{https://www.chess.com/blog/News/chess-com-dev-update-april-28-2017}{Target Time and Average Time}, April 28, 2017.
+\bibitem{lichess} Lichess. \href{https://database.lichess.org/#puzzles}{Open puzzle database and export format}, November 2026 release.
+\bibitem{gru} Kyunghyun Cho et al. \href{https://aclanthology.org/D14-1179/}{Learning Phrase Representations using RNN Encoder--Decoder for Statistical Machine Translation}, 2014.
+\bibitem{messagepassing} Justin Gilmer et al. \href{https://proceedings.mlr.press/v70/gilmer17a.html}{Neural Message Passing for Quantum Chemistry}, 2017.
+\bibitem{linucb} Lihong Li et al. \href{https://arxiv.org/abs/1003.0146}{A Contextual-Bandit Approach to Personalized News Article Recommendation}, 2010.
+\end{thebibliography}
+\end{document}

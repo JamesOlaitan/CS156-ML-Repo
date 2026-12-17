@@ -1,0 +1,31 @@
+{
+  "row_id": "187888491336:20",
+  "fen": "rn1q1rk1/pp2ppbp/3p2p1/2pPn3/2P1P3/2N2b2/PP2BPPP/R1BQR1K1 w - - 0 11",
+  "label": 1,
+  "protected_square": "c4",
+  "incoming_attackers": [
+    "e5"
+  ],
+  "incoming_protectors": [
+    "e2"
+  ],
+  "ply_input": "board before the move",
+  "channel_zero_indexed": 15,
+  "own_term": -0.5793198943138123,
+  "attack_term": -0.03380156308412552,
+  "protect_term": 0.39161771535873413,
+  "bias": -0.11462512612342834,
+  "first_layer_preactivation": -0.3361288607120514,
+  "first_layer_activation": 0.0,
+  "strongest_active_protection_channel": {
+    "channel_zero_indexed": 12,
+    "own_term": 0.12031368166208267,
+    "attack_term": 0.027441713958978653,
+    "protect_term": 0.07851578295230865,
+    "bias": -0.05125584825873375,
+    "first_layer_preactivation": 0.17501533031463623,
+    "first_layer_activation": 0.17501533031463623
+  },
+  "logit": -3.0849623680114746,
+  "probability": 0.043731823563575745
+}

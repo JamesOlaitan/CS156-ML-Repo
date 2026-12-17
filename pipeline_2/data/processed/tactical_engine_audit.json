@@ -1,0 +1,1629 @@
+{
+  "sample": "One salted row-ID hash selection per held-out game with a pre-move tactical warning",
+  "selection_rule": "Include a candidate if any weakness-map flag is true for the pre-move board",
+  "flag_descriptions": {
+    "loose_piece": "Attacked loose piece",
+    "absolute_pin": "Piece pinned to king",
+    "knight_fork": "Checking knight fork available",
+    "in_check": "King already in check"
+  },
+  "reference_nodes": 25000,
+  "audit_nodes": 250000,
+  "cells": {
+    "bullet": {
+      "games": 92,
+      "num_labels_agree": 90,
+      "num_best_moves_agree": 70,
+      "mistakes_at_reference_budget": 12,
+      "mistakes_at_deep_budget": 12,
+      "median_absolute_loss_difference": 0.0,
+      "eligible_test_turns": 310,
+      "overlap_with_unrestricted_audit": 29,
+      "label_transitions": {
+        "0 to 0": 79,
+        "0 to 1": 1,
+        "1 to 0": 1,
+        "1 to 1": 11
+      },
+      "selected_flag_counts": {
+        "loose_piece": 44,
+        "absolute_pin": 25,
+        "knight_fork": 9,
+        "in_check": 20
+      }
+    },
+    "rapid": {
+      "games": 28,
+      "num_labels_agree": 26,
+      "num_best_moves_agree": 26,
+      "mistakes_at_reference_budget": 4,
+      "mistakes_at_deep_budget": 2,
+      "median_absolute_loss_difference": 0.0,
+      "eligible_test_turns": 102,
+      "overlap_with_unrestricted_audit": 4,
+      "label_transitions": {
+        "0 to 0": 24,
+        "1 to 0": 2,
+        "1 to 1": 2
+      },
+      "selected_flag_counts": {
+        "loose_piece": 16,
+        "in_check": 7,
+        "absolute_pin": 6,
+        "knight_fork": 3
+      }
+    }
+  },
+  "selected_positions": [
+    {
+      "row_id": "187525349212:43",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f6d7",
+      "best_deep": "f6d7",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187525633546:10",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b1d2",
+      "best_deep": "b1d2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187526157424:78",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g2h2",
+      "best_deep": "g2h2",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187526636412:41",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c5c4",
+      "best_deep": "c5c4",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187526883412:20",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d1d2",
+      "best_deep": "d1d2",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187556401624:27",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c8e6",
+      "best_deep": "c8e6",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187556460120:78",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c2h7",
+      "best_deep": "c2h7",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187556545666:24",
+      "format": "bullet",
+      "loss_reference": 0.0045,
+      "loss_deep": 0.0005,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b1c3",
+      "best_deep": "b1c3",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187556639284:37",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e7d6",
+      "best_deep": "e7d6",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187559268740:33",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f8d8",
+      "best_deep": "f8d8",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187559369518:15",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b8a6",
+      "best_deep": "b8c6",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187559483724:38",
+      "format": "bullet",
+      "loss_reference": 0.999,
+      "loss_deep": 1.0,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "g3e5",
+      "best_deep": "g3e5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187559617054:34",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d4e5",
+      "best_deep": "d3a6",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187559762348:38",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e1g1",
+      "best_deep": "e1g1",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187559924502:67",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b6f2",
+      "best_deep": "b6f2",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187560079238:63",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e7c5",
+      "best_deep": "e7c5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187560258030:12",
+      "format": "bullet",
+      "loss_reference": 0.81,
+      "loss_deep": 0.9805,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "e1d2",
+      "best_deep": "e1d2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187560351528:32",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g1h1",
+      "best_deep": "g1h1",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187560528356:38",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c3d5",
+      "best_deep": "c3d5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187560700604:61",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d3c2",
+      "best_deep": "d3f5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187560847692:25",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g8g7",
+      "best_deep": "g8g7",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187561209460:18",
+      "format": "bullet",
+      "loss_reference": 0.112,
+      "loss_deep": 0.0855,
+      "label_reference": 1,
+      "label_deep": 0,
+      "best_reference": "b1c3",
+      "best_deep": "b1c3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187561253016:21",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e5d6",
+      "best_deep": "e5d6",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187561403378:45",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f6e4",
+      "best_deep": "f6h5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187561548830:45",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "a6a5",
+      "best_deep": "a8d8",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187561695524:52",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "h7h8",
+      "best_deep": "h7h8",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187561853530:60",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "h1g2",
+      "best_deep": "h1g2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187562008932:69",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d5c4",
+      "best_deep": "d5c4",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187562461864:35",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d7f6",
+      "best_deep": "d7f6",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187562604642:60",
+      "format": "bullet",
+      "loss_reference": 0.498,
+      "loss_deep": 0.501,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "e4f5",
+      "best_deep": "e4f5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187562772072:18",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0005,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b1d2",
+      "best_deep": "b1d2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187562927506:19",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g8e7",
+      "best_deep": "c8e6",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187563031748:48",
+      "format": "bullet",
+      "loss_reference": 0.506,
+      "loss_deep": 0.5,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "f2e2",
+      "best_deep": "f2e2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187563192720:66",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c1c2",
+      "best_deep": "c1c2",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187563351200:37",
+      "format": "bullet",
+      "loss_reference": 0.0295,
+      "loss_deep": 0.009,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "a4b3",
+      "best_deep": "a4b3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187563498032:87",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f6g6",
+      "best_deep": "f6g6",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187563655862:47",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "a8a2",
+      "best_deep": "a8a2",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187563797654:88",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "a6a5",
+      "best_deep": "g3g4",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187563953680:74",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e2d3",
+      "best_deep": "e2d3",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187564116074:25",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b4b2",
+      "best_deep": "b4b2",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187564271694:52",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f2e1",
+      "best_deep": "f2e1",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187564465838:10",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c4e2",
+      "best_deep": "c4d3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187564629718:15",
+      "format": "bullet",
+      "loss_reference": 0.685,
+      "loss_deep": 0.878,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "e6e5",
+      "best_deep": "e6e5",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187564768604:72",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f4g3",
+      "best_deep": "f4g3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187564914040:16",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f3d2",
+      "best_deep": "f3d2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187565065970:11",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d7c6",
+      "best_deep": "d7c6",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187565225398:51",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g4f6",
+      "best_deep": "h7h5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187565530740:50",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e1e3",
+      "best_deep": "a1a3",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187565653858:82",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b4b5",
+      "best_deep": "a3a4",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187565805678:44",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c1d1",
+      "best_deep": "h2h3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187565892848:33",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g6d6",
+      "best_deep": "g6d6",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187566008486:35",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f7f5",
+      "best_deep": "f7f5",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187566145018:62",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c2b2",
+      "best_deep": "c2b2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187566293114:37",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d6e5",
+      "best_deep": "d6e5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187566521940:21",
+      "format": "bullet",
+      "loss_reference": 0.037,
+      "loss_deep": 0.02,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e5d3",
+      "best_deep": "e5d3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187566610070:60",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c3c2",
+      "best_deep": "c3c2",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187566767840:57",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e2f4",
+      "best_deep": "e2f4",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187566899192:46",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d2e3",
+      "best_deep": "d2e3",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187567050960:44",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b3b1",
+      "best_deep": "b3b1",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187567190390:63",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e7e8",
+      "best_deep": "e7e8",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187567326712:42",
+      "format": "bullet",
+      "loss_reference": 0.0005,
+      "loss_deep": 0.0015,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f1d1",
+      "best_deep": "f1c1",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187567407720:49",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b1c1",
+      "best_deep": "b1c1",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187567548350:32",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c6c2",
+      "best_deep": "d2a5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187567625098:29",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d8e8",
+      "best_deep": "d8e7",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187567713518:48",
+      "format": "bullet",
+      "loss_reference": 0.6885,
+      "loss_deep": 0.807,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "d4e5",
+      "best_deep": "d4e5",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187567866652:41",
+      "format": "bullet",
+      "loss_reference": 0.5155,
+      "loss_deep": 0.9345,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "c7c6",
+      "best_deep": "d5d4",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187567991666:75",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f8e8",
+      "best_deep": "f8e8",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187568135926:22",
+      "format": "bullet",
+      "loss_reference": 0.0015,
+      "loss_deep": 0.002,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b3c3",
+      "best_deep": "b3c3",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187568291640:47",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c7c6",
+      "best_deep": "c7c6",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187568532086:80",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d2b4",
+      "best_deep": "d2b4",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187568687592:53",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e4c3",
+      "best_deep": "e4c3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187568816376:23",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b6e3",
+      "best_deep": "b6e3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187568853374:30",
+      "format": "bullet",
+      "loss_reference": 0.5265,
+      "loss_deep": 0.488,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "f2e1",
+      "best_deep": "f2e1",
+      "pre_move_tactical_flags": [
+        "absolute_pin",
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187568947710:21",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d7c6",
+      "best_deep": "d7c6",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187569038096:15",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f8e7",
+      "best_deep": "f8e7",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187569220938:46",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c1c3",
+      "best_deep": "c1c3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187569363982:25",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b4e7",
+      "best_deep": "b4c3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187569478952:50",
+      "format": "bullet",
+      "loss_reference": 0.999,
+      "loss_deep": 0.997,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "e1d2",
+      "best_deep": "e1d2",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187569616974:58",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "a1e1",
+      "best_deep": "a1e1",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187569763746:41",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c2a1",
+      "best_deep": "c6e5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187569908196:51",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g8g7",
+      "best_deep": "g8g7",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187570020478:24",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "h2g3",
+      "best_deep": "h2g3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187570173732:11",
+      "format": "bullet",
+      "loss_reference": 0.021,
+      "loss_deep": 0.074,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e8g8",
+      "best_deep": "e8g8",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187570323498:68",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d4d5",
+      "best_deep": "d3e4",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187583055736:18",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b1c3",
+      "best_deep": "e2d2",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187583143870:46",
+      "format": "bullet",
+      "loss_reference": 0.092,
+      "loss_deep": 0.1285,
+      "label_reference": 0,
+      "label_deep": 1,
+      "best_reference": "b1d1",
+      "best_deep": "b1d1",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187583263874:81",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f6f5",
+      "best_deep": "f6f5",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187583370100:31",
+      "format": "bullet",
+      "loss_reference": 0.0955,
+      "loss_deep": 0.09,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g8f8",
+      "best_deep": "g8f8",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187583436478:48",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f8c8",
+      "best_deep": "f8c8",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187583530226:22",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g5f4",
+      "best_deep": "g5f4",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187583638168:62",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d4d8",
+      "best_deep": "d4d8",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187583735584:37",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d7f6",
+      "best_deep": "d7f6",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187583828500:41",
+      "format": "bullet",
+      "loss_reference": 0.4085,
+      "loss_deep": 0.393,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "e8e1",
+      "best_deep": "e8e1",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187583904422:16",
+      "format": "bullet",
+      "loss_reference": 0.117,
+      "loss_deep": 0.127,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "b5d7",
+      "best_deep": "b5d3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187584000454:80",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g1f2",
+      "best_deep": "g1g2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187584103330:33",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e8d7",
+      "best_deep": "e8d7",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187584201078:46",
+      "format": "bullet",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e7c8",
+      "best_deep": "e7c8",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187584332944:48",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "h5f6",
+      "best_deep": "h5f6",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187584599870:37",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "a1b2",
+      "best_deep": "a1b2",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187679761888:31",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g8h8",
+      "best_deep": "g8h8",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187680036434:39",
+      "format": "rapid",
+      "loss_reference": 0.4855,
+      "loss_deep": 0.494,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "e4c3",
+      "best_deep": "e4c3",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187680914240:20",
+      "format": "rapid",
+      "loss_reference": 0.463,
+      "loss_deep": 0.4705,
+      "label_reference": 1,
+      "label_deep": 1,
+      "best_reference": "f4e3",
+      "best_deep": "f4g5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187733508058:88",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d5h5",
+      "best_deep": "d5h5",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187734096636:75",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "h4e7",
+      "best_deep": "h4e7",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187734583262:36",
+      "format": "rapid",
+      "loss_reference": 0.009,
+      "loss_deep": 0.0105,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "e2a2",
+      "best_deep": "e2a2",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187735393762:31",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c3e1",
+      "best_deep": "c3e1",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187735636552:47",
+      "format": "rapid",
+      "loss_reference": 0.2485,
+      "loss_deep": 0.09,
+      "label_reference": 1,
+      "label_deep": 0,
+      "best_reference": "c4c3",
+      "best_deep": "c4c3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187744038384:14",
+      "format": "rapid",
+      "loss_reference": 0.0495,
+      "loss_deep": 0.0425,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b1d2",
+      "best_deep": "b1d2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187794137950:39",
+      "format": "rapid",
+      "loss_reference": 0.123,
+      "loss_deep": 0.0965,
+      "label_reference": 1,
+      "label_deep": 0,
+      "best_reference": "e7d7",
+      "best_deep": "e7d7",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187794873784:72",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "f3e2",
+      "best_deep": "f3e2",
+      "pre_move_tactical_flags": [
+        "in_check"
+      ]
+    },
+    {
+      "row_id": "187795485834:12",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g1e2",
+      "best_deep": "b1c3",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187830447466:70",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d1a1",
+      "best_deep": "d1a1",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187887323758:80",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c6f6",
+      "best_deep": "c6f6",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187887991608:45",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "c5b4",
+      "best_deep": "c5b4",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187888491336:34",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b5f1",
+      "best_deep": "b5f1",
+      "pre_move_tactical_flags": [
+        "knight_fork"
+      ]
+    },
+    {
+      "row_id": "187889143542:60",
+      "format": "rapid",
+      "loss_reference": 0.017,
+      "loss_deep": 0.0235,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "a1a3",
+      "best_deep": "a1a3",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187964813104:11",
+      "format": "rapid",
+      "loss_reference": 0.001,
+      "loss_deep": 0.0085,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "b7c6",
+      "best_deep": "b7c6",
+      "pre_move_tactical_flags": [
+        "absolute_pin"
+      ]
+    },
+    {
+      "row_id": "187965169770:38",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "h2h5",
+      "best_deep": "h2h5",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187965836480:55",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "g8f8",
+      "best_deep": "g8f8",
+      "pre_move_tactical_flags": [
+        "loose_piece"
+      ]
+    },
+    {
+      "row_id": "187966399988:42",
+      "format": "rapid",
+      "loss_reference": 0.0,
+      "loss_deep": 0.0,
+      "label_reference": 0,
+      "label_deep": 0,
+      "best_reference": "d8a8",
+      "best_deep": "d8a8",
+      "pre_move_tactical_flags": [
+        "loose_piece",
+        "absolute_pin"
+      ]
+    }
+  ]
+}

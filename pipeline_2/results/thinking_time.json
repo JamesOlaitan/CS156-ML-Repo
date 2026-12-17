@@ -1,0 +1,119 @@
+{
+  "protocol": "cs156-thinking-v1",
+  "engine": "Stockfish 19",
+  "nodes": 250000,
+  "deadline": {
+    "6": {
+      "n": 12,
+      "status_counts": {
+        "timeout": 5,
+        "move": 7
+      },
+      "correct": 4,
+      "mean_quality_by_deadline": 0.3549583333333333,
+      "median_elapsed_seconds_on_submitted_moves": 4.571,
+      "mean_engine_loss_on_submitted_moves": 0.3915
+    },
+    "20": {
+      "n": 12,
+      "status_counts": {
+        "move": 12
+      },
+      "correct": 9,
+      "mean_quality_by_deadline": 0.7500833333333333,
+      "median_elapsed_seconds_on_submitted_moves": 10.852,
+      "mean_engine_loss_on_submitted_moves": 0.24991666666666668
+    }
+  },
+  "correctness": {
+    "pairs": 12,
+    "mean_difference_long_minus_short": 0.4166666666666667,
+    "favors_long": 7,
+    "favors_short": 2,
+    "tied": 3,
+    "two_sided_sharp_null_p": 0.1796875
+  },
+  "quality": {
+    "pairs": 12,
+    "mean_difference_long_minus_short": 0.395125,
+    "favors_long": 7,
+    "favors_short": 2,
+    "tied": 3,
+    "two_sided_sharp_null_p": 0.09765625
+  },
+  "themes": {
+    "hangingPiece": {
+      "20": {
+        "n": 4,
+        "correct": 4,
+        "timeouts": 0
+      },
+      "6": {
+        "n": 4,
+        "correct": 2,
+        "timeouts": 1
+      }
+    },
+    "pin": {
+      "20": {
+        "n": 4,
+        "correct": 2,
+        "timeouts": 0
+      },
+      "6": {
+        "n": 4,
+        "correct": 2,
+        "timeouts": 1
+      }
+    },
+    "fork": {
+      "6": {
+        "n": 4,
+        "correct": 0,
+        "timeouts": 3
+      },
+      "20": {
+        "n": 4,
+        "correct": 3,
+        "timeouts": 0
+      }
+    }
+  },
+  "response_model": {
+    "status": "fit",
+    "l2_penalty": 2.0,
+    "reference_theme": "fork",
+    "terms": [
+      "intercept",
+      "20_seconds",
+      "rating_per_100",
+      "hangingPiece",
+      "pin",
+      "20_seconds_x_hangingPiece",
+      "20_seconds_x_pin"
+    ],
+    "coef": [
+      -0.3679305002534574,
+      0.688038129711832,
+      0.2220374241127206,
+      0.4217034566045836,
+      0.041704151454151156,
+      0.45812789736712795,
+      -0.1191818008093027
+    ],
+    "common_rating_adjusted_accuracy": {
+      "fork": {
+        "6": 0.40624982060637077,
+        "20": 0.5754539834229966
+      },
+      "hangingPiece": {
+        "6": 0.5183504928077771,
+        "20": 0.7708310210779936
+      },
+      "pin": {
+        "6": 0.4195570238682731,
+        "20": 0.5595909004046513
+      }
+    }
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "protocol": "cs156-thinking-v1",
+  "seed": 1562701,
+  "parsed_prefix_sha256": "904e70e184a76416ab5b71b743b25ed5490c5291bef3ba09a9313bfad72713da",
+  "rows_scanned": 240000,
+  "personal_keys_checked": 395190,
+  "trials": [
+    {
+      "id": "T01",
+      "fen": "2n1r1k1/bpp3pp/p3Npb1/2q5/2p1PBP1/2P4P/PPQ2P2/3RR1K1 b - - 9 24",
+      "theme": "hangingPiece",
+      "rating": 1391,
+      "solution": "e8e6",
+      "line": [
+        "e8e6",
+        "d1d8",
+        "e6e8",
+        "d8e8",
+        "g6e8"
+      ],
+      "source_game": "muJNYYvc",
+      "pair": "hangingPiece-1325",
+      "seconds": 20,
+      "source_puzzle": "17Tks"
+    },
+    {
+      "id": "T02",
+      "fen": "1k1r3r/pp2qp2/2p4p/3p1bp1/3N2n1/1QP1P1P1/PP4P1/2K1R2R w - - 0 22",
+      "theme": "pin",
+      "rating": 1388,
+      "solution": "d4c6",
+      "line": [
+        "d4c6",
+        "b8a8",
+        "c6e7"
+      ],
+      "source_game": "dM8ZXmdW",
+      "pair": "pin-1325",
+      "seconds": 20,
+      "source_puzzle": "1E7IU"
+    },
+    {
+      "id": "T03",
+      "fen": "2kr2nr/ppp1bQpp/2q5/8/3P4/2P5/PP3KPP/RNB1R3 b - - 0 18",
+      "theme": "pin",
+      "rating": 1516,
+      "solution": "d8f8",
+      "line": [
+        "d8f8",
+        "f7f8",
+        "e7f8"
+      ],
+      "source_game": "4XVB2mMP",
+      "pair": "pin-1475",
+      "seconds": 20,
+      "source_puzzle": "1mZ5G"
+    },
+    {
+      "id": "T04",
+      "fen": "r5k1/ppp3pr/1bnp4/3N2Q1/3Pq3/4B2P/PP4P1/4R1K1 w - - 1 25",
+      "theme": "pin",
+      "rating": 1412,
+      "solution": "d5f6",
+      "line": [
+        "d5f6",
+        "g8h8",
+        "f6e4"
+      ],
+      "source_game": "StvmhejA",
+      "pair": "pin-1400",
+      "seconds": 20,
+      "source_puzzle": "13uaj"
+    },
+    {
+      "id": "T05",
+      "fen": "r2r2k1/1bq1n1pp/p4p2/1pnPp3/2p1P3/2P1BN2/2QRBPPP/3R2K1 w - - 1 19",
+      "theme": "fork",
+      "rating": 1314,
+      "solution": "d5d6",
+      "line": [
+        "d5d6",
+        "d8d6",
+        "d2d6"
+      ],
+      "source_game": "EY72s0hC",
+      "pair": "fork-1250",
+      "seconds": 6,
+      "source_puzzle": "0v9sZ"
+    },
+    {
+      "id": "T06",
+      "fen": "3rr1k1/pb3p1p/2n2bp1/1pp1p3/4P3/1NPq1NP1/P1Q2PBP/R3R1K1 w - - 8 19",
+      "theme": "fork",
+      "rating": 1314,
+      "solution": "c2d3",
+      "line": [
+        "c2d3",
+        "d8d3",
+        "b3c5",
+        "d3c3",
+        "c5b7"
+      ],
+      "source_game": "xEbaAF7b",
+      "pair": "fork-1250",
+      "seconds": 20,
+      "source_puzzle": "0HCFZ"
+    },
+    {
+      "id": "T07",
+      "fen": "r1b1k2r/pp4pp/1q2pp2/n7/2BPN3/2P1P2P/PP3PPR/1R1QK3 b kq - 0 14",
+      "theme": "hangingPiece",
+      "rating": 1490,
+      "solution": "a5c4",
+      "line": [
+        "a5c4",
+        "d1a4",
+        "b6c6",
+        "a4c6",
+        "b7c6"
+      ],
+      "source_game": "02YV2FIh",
+      "pair": "hangingPiece-1475",
+      "seconds": 6,
+      "source_puzzle": "04KwW"
+    },
+    {
+      "id": "T08",
+      "fen": "r4rk1/pp4p1/n1n2b1p/2pq3P/B2p4/P2P1N2/1PPQ1P2/1K1R3R w - - 0 24",
+      "theme": "pin",
+      "rating": 1282,
+      "solution": "a4b3",
+      "line": [
+        "a4b3",
+        "d5b3",
+        "c2b3"
+      ],
+      "source_game": "rLFO19Oi",
+      "pair": "pin-1250",
+      "seconds": 6,
+      "source_puzzle": "0ucNj"
+    },
+    {
+      "id": "T09",
+      "fen": "rn1q1r2/4p1bk/2p1b1pp/4N3/1nNP4/4P1BP/1PQ2PP1/1K1R3R w - - 0 21",
+      "theme": "fork",
+      "rating": 1501,
+      "solution": "c2g6",
+      "line": [
+        "c2g6",
+        "h7h8",
+        "g6e6"
+      ],
+      "source_game": "2CSkiKOr",
+      "pair": "fork-1475",
+      "seconds": 20,
+      "source_puzzle": "0xHbE"
+    },
+    {
+      "id": "T10",
+      "fen": "r4rk1/5pp1/p1Np1q1p/1p3b2/7P/1P1QB3/2P2PP1/2KR4 w - - 4 20",
+      "theme": "fork",
+      "rating": 1342,
+      "solution": "d3f5",
+      "line": [
+        "d3f5",
+        "f6f5",
+        "c6e7",
+        "g8h7",
+        "e7f5"
+      ],
+      "source_game": "9L3MMgU6",
+      "pair": "fork-1325",
+      "seconds": 6,
+      "source_puzzle": "0uLRl"
+    },
+    {
+      "id": "T11",
+      "fen": "r4rk1/1pp2qpp/p2pb3/3N2b1/4P3/1P1P1NpP/1PP3P1/R2QR1K1 w - - 6 21",
+      "theme": "hangingPiece",
+      "rating": 1301,
+      "solution": "f3g5",
+      "line": [
+        "f3g5",
+        "f7f2",
+        "g1h1",
+        "e6d5",
+        "e4d5"
+      ],
+      "source_game": "wal9metN",
+      "pair": "hangingPiece-1250",
+      "seconds": 20,
+      "source_puzzle": "1B17B"
+    },
+    {
+      "id": "T12",
+      "fen": "1k2r3/ppp4p/2n2p2/5q2/2p5/5NP1/PP1N2K1/2q1R2R w - - 0 24",
+      "theme": "hangingPiece",
+      "rating": 1455,
+      "solution": "e1e8",
+      "line": [
+        "e1e8",
+        "f5c8",
+        "e8c8",
+        "b8c8",
+        "h1c1"
+      ],
+      "source_game": "b1eTxJE7",
+      "pair": "hangingPiece-1400",
+      "seconds": 6,
+      "source_puzzle": "1zPgD"
+    },
+    {
+      "id": "T13",
+      "fen": "2brr1k1/3q1p1p/p1p3p1/2R1b1N1/PP1pN3/7P/5PP1/1Q1R2K1 w - - 6 29",
+      "theme": "fork",
+      "rating": 1418,
+      "solution": "c5e5",
+      "line": [
+        "c5e5",
+        "e8e5",
+        "e4f6",
+        "g8g7",
+        "f6d7"
+      ],
+      "source_game": "TRjACH0K",
+      "pair": "fork-1400",
+      "seconds": 6,
+      "source_puzzle": "1lXYn"
+    },
+    {
+      "id": "T14",
+      "fen": "r3kb1r/p5pp/2pq1p2/4N1Qn/4P3/2N5/PP1P2PP/n1BK1R2 w kq - 0 15",
+      "theme": "hangingPiece",
+      "rating": 1300,
+      "solution": "g5h5",
+      "line": [
+        "g5h5",
+        "g7g6",
+        "e5g6",
+        "h7g6",
+        "h5h8"
+      ],
+      "source_game": "bNdx9n0p",
+      "pair": "hangingPiece-1250",
+      "seconds": 6,
+      "source_puzzle": "1jNkd"
+    },
+    {
+      "id": "T15",
+      "fen": "r1b1kr2/ppp2pQp/8/4p3/7P/8/1qP1BPP1/2RKR3 w q - 0 16",
+      "theme": "fork",
+      "rating": 1418,
+      "solution": "e2b5",
+      "line": [
+        "e2b5",
+        "b2b5",
+        "e1e5",
+        "b5e5",
+        "g7e5"
+      ],
+      "source_game": "t6afNLt0",
+      "pair": "fork-1400",
+      "seconds": 20,
+      "source_puzzle": "0WPJ5"
+    },
+    {
+      "id": "T16",
+      "fen": "r5k1/2qn1pbp/1pp3p1/3N3r/1P1B4/P3P1P1/2Q2P1P/R4RK1 b - - 0 21",
+      "theme": "hangingPiece",
+      "rating": 1490,
+      "solution": "h5d5",
+      "line": [
+        "h5d5",
+        "d4g7",
+        "g8g7"
+      ],
+      "source_game": "rS096NvJ",
+      "pair": "hangingPiece-1475",
+      "seconds": 20,
+      "source_puzzle": "0Z9ds"
+    },
+    {
+      "id": "T17",
+      "fen": "r2kqr2/2p2R2/1pn1p1Q1/3p3p/3P4/P1P4P/6P1/R6K w - - 1 27",
+      "theme": "pin",
+      "rating": 1412,
+      "solution": "g6f6",
+      "line": [
+        "g6f6",
+        "d8c8",
+        "f7f8"
+      ],
+      "source_game": "OCjlhgQZ",
+      "pair": "pin-1400",
+      "seconds": 6,
+      "source_puzzle": "2B7op"
+    },
+    {
+      "id": "T18",
+      "fen": "4rbk1/3Nr3/p6p/2p2Pp1/6P1/1q2B2Q/1P1R1K1P/8 w - - 5 35",
+      "theme": "fork",
+      "rating": 1342,
+      "solution": "d7f6",
+      "line": [
+        "d7f6",
+        "g8h8",
+        "f6e8"
+      ],
+      "source_game": "T0XPK30h",
+      "pair": "fork-1325",
+      "seconds": 20,
+      "source_puzzle": "0tcAz"
+    },
+    {
+      "id": "T19",
+      "fen": "3r2k1/1bp2rpp/pp6/4pN2/2q1p1Q1/2NnP1P1/PP2RP1P/5RK1 w - - 2 25",
+      "theme": "pin",
+      "rating": 1388,
+      "solution": "f5h6",
+      "line": [
+        "f5h6",
+        "g8f8",
+        "h6f7"
+      ],
+      "source_game": "ZhNeLOeR",
+      "pair": "pin-1325",
+      "seconds": 6,
+      "source_puzzle": "0OqgJ"
+    },
+    {
+      "id": "T20",
+      "fen": "1rr3k1/5ppp/8/1pp1n3/5b2/P4BP1/5Q1P/R5K1 w - - 0 27",
+      "theme": "hangingPiece",
+      "rating": 1455,
+      "solution": "g3f4",
+      "line": [
+        "g3f4",
+        "e5f3",
+        "f2f3"
+      ],
+      "source_game": "Zmbemy4v",
+      "pair": "hangingPiece-1400",
+      "seconds": 20,
+      "source_puzzle": "0jRm8"
+    },
+    {
+      "id": "T21",
+      "fen": "r1b3k1/pp3pbp/2p3p1/8/4r3/P5P1/1PP2P1P/R1BR2K1 w - - 0 16",
+      "theme": "pin",
+      "rating": 1282,
+      "solution": "d1d8",
+      "line": [
+        "d1d8",
+        "g7f8",
+        "c1h6",
+        "c8d7",
+        "d8a8"
+      ],
+      "source_game": "oIIqs2g8",
+      "pair": "pin-1250",
+      "seconds": 20,
+      "source_puzzle": "1ESyM"
+    },
+    {
+      "id": "T22",
+      "fen": "r1b4Q/pp2kBp1/2p4p/r3N3/5P2/4P1qP/PP4P1/2R2RK1 b - - 0 25",
+      "theme": "pin",
+      "rating": 1516,
+      "solution": "c8h3",
+      "line": [
+        "c8h3",
+        "h8g7",
+        "g3g7"
+      ],
+      "source_game": "Z9tRqLir",
+      "pair": "pin-1475",
+      "seconds": 6,
+      "source_puzzle": "0kC1V"
+    },
+    {
+      "id": "T23",
+      "fen": "r4rk1/1b2ppb1/p4P2/2qP2Q1/P1pNP3/8/2B3P1/R4RK1 b - - 0 32",
+      "theme": "hangingPiece",
+      "rating": 1390,
+      "solution": "c5d4",
+      "line": [
+        "c5d4",
+        "g1h2",
+        "e7f6"
+      ],
+      "source_game": "cTNu6B6o",
+      "pair": "hangingPiece-1325",
+      "seconds": 6,
+      "source_puzzle": "23yWs"
+    },
+    {
+      "id": "T24",
+      "fen": "2r3k1/1R4p1/5q1p/4p3/3bQ3/3P1N1P/r2B1PP1/6K1 w - - 5 36",
+      "theme": "fork",
+      "rating": 1501,
+      "solution": "e4d5",
+      "line": [
+        "e4d5",
+        "g8h7",
+        "d5a2"
+      ],
+      "source_game": "R44EIZSp",
+      "pair": "fork-1475",
+      "seconds": 6,
+      "source_puzzle": "0Gng6"
+    }
+  ]
+}

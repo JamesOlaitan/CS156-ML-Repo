@@ -1,5 +1,12 @@
 # CS156 — Machine Learning
 
+## Can my chess decisions tell me what to practice?
+
+This study compares my Bullet and Rapid games, predicts substantial mistakes, and uses Maia-2 and Stockfish to explain likely moves with concrete board examples.
+
+- [Second Pipeline project](pipeline_2/README.md)
+- [Run Pipeline 2 in Colab](https://colab.research.google.com/github/JamesOlaitan/CS156-ML-Repo/blob/main/pipeline_2/notebooks/second_pipeline.ipynb) · [Executed chess notebook](pipeline_2/notebooks/second_pipeline.ipynb)
+
 ## Can descriptions predict my enjoyment beyond genres?
 
 This study compares genre labels with IMDb descriptions for predicting my liking of movies and series. It uses 204 rated titles and compares manual logistic regression, linear SVM, Complement Naive Bayes and a decision tree.

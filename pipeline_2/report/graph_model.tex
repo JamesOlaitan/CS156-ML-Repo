@@ -1,0 +1,28 @@
+\subsection{Graph neural network for attacks and protection}
+The CNN keeps the square of every piece. To see whether I could give the model a more direct description of board relationships, I also represent each occupied square as a node with the piece type, its side and its location. When a piece's movement pattern reaches another occupied square, I draw a directed link. A link to an opponent's piece is an attack. A link to a piece on the same side is protection. The rules account for pieces that block a line. They describe the geometry of the board, so a pinned piece can still have links even when moving it would expose its king. \cite{messagepassing}
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.97\linewidth]{graph_rapid_messages.pdf}
+\captionof{figure}{The graph before my bishop capture. The pawn on c4 receives two kinds of information, one from the opponent's knight that attacks it and another from my bishop that protects it.}\label{fig:graph-messages}
+\end{minipage}
+\end{center}
+
+In Figure~\ref{fig:graph-messages}, the white pawn on c4 can read the black knight on e5 and the white bishop on e2 in one update. I first turn each piece's inputs into 16 numbers, its vector $h_i$. For piece $i$, I average the vectors of its attackers and the vectors of its protectors separately. I use a zero vector when there are no links of a particular type. The next vector is
+\[
+h'_i=\operatorname{ReLU}\left(h_iW_s+\operatorname{mean}_{j\to i,\,\mathrm{attack}}(h_j)W_a
++\operatorname{mean}_{j\to i,\,\mathrm{protect}}(h_j)W_p+b\right).
+\]
+The first term carries information about the pawn itself. The two link types each have their own weight matrix, so a defender's signal can affect the pawn differently from an attacker's signal. In one of the 16 channels on the c4 pawn, the fitted model gets $+.1203$ from the pawn, $+.0274$ from the attacking knight, $+.0785$ from the protecting bishop and $-.0513$ from the bias. The sum is .1750 and passes through the rectifier.
+
+\begin{lstlisting}[caption={I multiply the attack and protection matrices by the piece vectors to average incoming messages. The weight matrices then learn how each type of message contributes. Adapted from \texttt{graph\_model.py}.}]
+own = hidden @ self_weight
+attacked = (attack @ hidden) @ attack_weight
+defended = (protect @ hidden) @ protect_weight
+updated = torch.relu(own + attacked + defended + bias)
+\end{lstlisting}
+
+I take the mean and maximum of each channel over my pieces and my opponent's pieces separately. These 64 values summarize typical and strong responses on each side. I join them with the same 54 inputs used by the dense network. A 24-unit layer combines those values and the output layer turns them into one score, which the sigmoid converts to risk. On this board the fitted graph model gives a score of $-3.085$, or 4.4\% risk. The message example explains one operation inside the model. The mistake prediction depends on the whole board.
+
+One round of messages reached .295 validation AP. Two rounds reached .289, so I kept one. In a control with the same number of parameters, I gave each piece an average of all other teammates and all opposing pieces, including the same location features. The control tests whether the model benefits from sending messages along actual chess links.

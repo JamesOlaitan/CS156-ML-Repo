@@ -1,0 +1,18 @@
+\subsection{How much training history helps mistake prediction}
+I vary training size to ask how much of my archive the risk model needs. I fit the pooled fully connected model and the pooled boosted tree on 10, 25, 50, 75, and 100\% of the 2,725 training games. I draw smaller subsets six times. Each draw keeps approximately the same mix of formats and historical periods by sampling within five chronological blocks per format. I add whole games, so the 50\% subset in one draw includes every game in its 25\% subset. Each selected game contributes all its retained decisions, up to 12 per game.
+
+I fix the model architectures, optimizer seed, and training rules. The tree keeps the same rule for minimum leaf size, with the resulting count scaling with the number of fitting turns. Each fit learns preprocessing from its own training subset and chooses when to stop using the same 594 validation games. I report test results on the same 130 games. The validation sample is available at every training size. The experiment changes the games used to fit the parameters. I average Bullet and Rapid AP so that each format counts equally, then average the results across training draws. At 100\% every draw has the same data, so I fit each model once.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth]{training_size.png}
+\captionof{figure}{Test average precision as the number of fitting games grows. The shaded bands show the lowest and highest scores across six draws of the training games. The full-size point has one fit. The panels use the same vertical scale.}\label{fig:training-size}
+\end{minipage}
+\end{center}
+
+With 273 fitting games (10\%), the fully connected model reaches .247 mean test AP and the tree reaches .261. A constant score gives .159. At 1,363 games (50\%, about 15,952 turns), the tree already reaches .293 of its eventual .307 mean AP. The dense network goes from .273 at 50\% to .284 at 75\% and .307 at full size. Both learn useful rankings on this test from far fewer than the full archive. The tree gets closer to its full-size score earlier.
+
+The last quarter adds 681 games, including 650 Bullet and 31 Rapid. Mean AP rises by .022 for the dense network and .011 for the tree. To measure how sensitive those differences are to the test games, I repeat the full-minus-75\% comparison on 4,000 paired resamples of whole games. The resulting 95\% intervals are $[-.005,.053]$ and $[-.005,.022]$. These intervals describe test-game uncertainty with the fits held fixed. The shaded bands in Figure~\ref{fig:training-size} show variation from a different source, which games went into training. Mean Brier error improves by about .0012 for the dense network and .0004 for the tree over the same step.
+
+The largest late gain is in Bullet for the dense model. Its AP rises by .041 $[.008,.074]$ from 75\% to 100\%. The corresponding Rapid change is .004 $[-.039,.059]$. For my Bullet and Rapid games in this period, a few hundred training games already contain a signal the risk model can learn, given the fixed validation sample. The smaller gains for the tree support diminishing returns over the sizes I tested. The network's Bullet result gives a reason to keep the full fitting set. These curves describe the chosen models and training schedules, including more optimizer batches per epoch at larger dense-network sizes. They leave open how additional games would affect accuracy on later sessions.

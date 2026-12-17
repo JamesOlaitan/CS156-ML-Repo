@@ -1,0 +1,32 @@
+The CNN receives the $8\times8\times17$ board array. At each square it reads the same $3\times3$ patch across all 17 planes, with zeros beyond the edges. Each filter has its own weight for each of the nine offsets and each plane. Reusing a filter lets it register the same arrangement anywhere on the board. For one filter $k$, the response before the rectifier is the bias plus the weighted sum
+\[
+u_{r,c,k}=b_k+\sum_{i,j=-1}^{1}\sum_d
+K_{i,j,d,k}\,X_{r+i,c+j,d}.
+\]
+Here $r,c$ locate the center square, $i,j$ pick an offset from it and $d$ selects a board plane. I use the same Rapid bishop turn as for the fully connected network. In filter 4's patch centered on e2, five entries are one. They mark my queen on d1, rook on e1, bishop on e2, pawn on f2 and the opposing bishop on f3. These five weights and the bias give the following rounded sum.
+\[
+a^{(1)}_{\mathrm{e2},4}=
+[.105945+.408642-.115378+.364594-.126358+.109334]_+=.746779.
+\]
+
+The first eight filters yield an $8\times8\times8$ array after rectification. The next layer takes patches of that array, so it can combine nearby responses into a pattern spanning up to five squares across. In second-layer filter 4 at e2, the value above contributes $.193234(.746779)=.144304$. The other 71 terms sum to .412711 and the bias is $-.103723$, giving .453291 after rectification. I then average each $2\times2$ block. The entry for filter 4 covering e1, f1, e2 and f2 is
+\[
+g=\frac{.722387+.398960+.453291+0}{4}=.393659.
+\]
+The pooling keeps the rough location of a response and reduces the board to 128 values. I flatten them and add the 11 context inputs, scaled using training data. The 139 inputs feed a 24-unit rectified layer, followed by a single score and sigmoid. For unit 14, our pooled entry enters with weight $-.243035$. Grouping the other terms gives the rest of this trace. \cite{olah}
+\[
+\begin{aligned}
+h_{14}&=[-.243035(.393659)+.234590+.084000]_+=.222917,\\
+z&=-.665420(.222917)-.532995-1.617515=-2.298844,\\
+p&=(1+e^{-z})^{-1}=.091219.
+\end{aligned}
+\]
+
+For $y=1$, the one-turn loss sends $p-y=-.908781$ back from the output. Passing it through the active dense units gives a derivative of $-.461207$ with respect to $g$. Since $g$ averages four squares, they each receive $-.461207/4=-.115302$. At e2, filter 4 in the second layer was active, so its center coefficient sends $.193234(-.115302)=-.022280$ back to the first layer at that square. Summing the other paths through the second layer adds $-.452031$. Thus the error signal to first-layer filter 4 at e2 is $-.474312$.
+
+Consider that filter's shared center coefficient for my bishop plane, the weight $-.115378$ in the first sum. The gradient scans all 64 possible patch centers and sums the bishop bit times the error at each one. Only c1 and e2 have a bishop on this plane. The filter's response on c1 was zero after rectification, so the derivative before its rectifier is zero. The derivative for this weight is $1(0)+1(-.474312)=-.474312$. A shared weight adds up the feedback from every square where the filter used it.
+
+\begin{lstlisting}[caption={Rows of \texttt{patches} represent patch centers across the batch. Transposing the patch matrix adds the contributions for each shared weight. From \texttt{cross\_correlate\_backward} in \texttt{manual\_models.py}.}]
+flat_delta = delta.reshape(-1, filters)
+kernel_grad = (patches.T @ flat_delta).reshape(kernels.shape)
+\end{lstlisting}
