@@ -1,0 +1,30 @@
+{
+  "seed": 1561216,
+  "eligible_by_group": {
+    "bullet_win": 903,
+    "bullet_loss": 844,
+    "rapid_win": 211,
+    "rapid_loss": 202
+  },
+  "exclude": [
+    "149621891317",
+    "172037106276",
+    "172363261062",
+    "187559924502",
+    "187561403378",
+    "187888491336",
+    "189258573984",
+    "189259932020",
+    "189770687526",
+    "5227098857",
+    "5884418300",
+    "78419397331"
+  ],
+  "raw_sha256": "7472f38e4f383440e4b65a9942c2285039b96d569140c2abaa41e01ed8bb008d",
+  "table_sha256": "b7c5dbaceed4bb2ffa4b84ab180f561bf647f5535886484a3bc7f21d6b808315",
+  "selection": "3 seeded games per format, result and within-group quintile of sampled pre-study personal loss",
+  "error_threshold": 0.1,
+  "error_nodes": 25000,
+  "great_threshold": 0.25,
+  "great_nodes": 125000
+}

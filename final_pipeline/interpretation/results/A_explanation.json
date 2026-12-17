@@ -1,0 +1,113 @@
+{
+  "model": "A",
+  "row_id": "4sJHG",
+  "uci": "h5g4",
+  "surrogate": "h5g4",
+  "legal": 34,
+  "tied": 1,
+  "matched": 1,
+  "top_tie_credit": 1.0,
+  "uniform": 0.029411764705882353,
+  "spearman": 0.32129842625994304,
+  "fen": "2k2r2/p4q2/1p6/1P1pB1pp/P1pPn1N1/2P1P2P/6Q1/5RK1 b - - 1 33",
+  "features": {
+    "move": "h5g4",
+    "capture": 1,
+    "victim": 3.0,
+    "mover": 1.0,
+    "square_distance": 1,
+    "gives_check": 0,
+    "captured_guard": 0,
+    "castle": 0,
+    "promotion": 0,
+    "attacked": 0,
+    "defended": 1,
+    "danger": 1,
+    "supported": 0,
+    "sole": 0,
+    "opens": 0,
+    "fork": 0,
+    "targets": 1,
+    "king_distance": 3,
+    "rank": 4,
+    "victim_in_reach": 1.0
+  },
+  "teacher_log": 1.7773884043969697,
+  "tree_log": 0.996634235771552,
+  "teacher_move_path": [
+    {
+      "feature": "capture",
+      "value": 1.0,
+      "threshold": 0.5,
+      "branch": ">",
+      "parent": -0.6528719398680976,
+      "child": 0.7897643322647084,
+      "delta": 1.4426362721328059
+    },
+    {
+      "feature": "victim",
+      "value": 3.0,
+      "threshold": 4.0,
+      "branch": "<=",
+      "parent": 0.7897643322647084,
+      "child": 0.6814024169597902,
+      "delta": -0.10836191530491823
+    },
+    {
+      "feature": "square_distance",
+      "value": 1.0,
+      "threshold": 3.5,
+      "branch": "<=",
+      "parent": 0.6814024169597902,
+      "child": 0.7641230758591819,
+      "delta": 0.08272065889939173
+    },
+    {
+      "feature": "victim",
+      "value": 3.0,
+      "threshold": 2.0,
+      "branch": ">",
+      "parent": 0.7641230758591819,
+      "child": 0.996634235771552,
+      "delta": 0.23251115991237004
+    }
+  ],
+  "surrogate_move_path": [
+    {
+      "feature": "capture",
+      "value": 1.0,
+      "threshold": 0.5,
+      "branch": ">",
+      "parent": -0.6528719398680976,
+      "child": 0.7897643322647084,
+      "delta": 1.4426362721328059
+    },
+    {
+      "feature": "victim",
+      "value": 3.0,
+      "threshold": 4.0,
+      "branch": "<=",
+      "parent": 0.7897643322647084,
+      "child": 0.6814024169597902,
+      "delta": -0.10836191530491823
+    },
+    {
+      "feature": "square_distance",
+      "value": 1.0,
+      "threshold": 3.5,
+      "branch": "<=",
+      "parent": 0.6814024169597902,
+      "child": 0.7641230758591819,
+      "delta": 0.08272065889939173
+    },
+    {
+      "feature": "victim",
+      "value": 3.0,
+      "threshold": 2.0,
+      "branch": ">",
+      "parent": 0.7641230758591819,
+      "child": 0.996634235771552,
+      "delta": 0.23251115991237004
+    }
+  ]
+}

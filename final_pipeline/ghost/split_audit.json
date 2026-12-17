@@ -1,0 +1,61 @@
+{
+  "input_sha256": "b7c5dbaceed4bb2ffa4b84ab180f561bf647f5535886484a3bc7f21d6b808315",
+  "reserved_ids_found": [
+    "149621891317",
+    "172037106276",
+    "172363261062",
+    "187559924502",
+    "187561403378",
+    "187888491336",
+    "5227098857",
+    "5884418300",
+    "78419397331"
+  ],
+  "removed_demo_turns": 108,
+  "splits": {
+    "train": {
+      "first_start": "2019-12-06T23:20:23+00:00",
+      "last_end": "2026-07-29T05:45:27+00:00",
+      "input_rows": 31842,
+      "removed_as_seen": 0,
+      "kept_turns": {
+        "bullet": 30381,
+        "rapid": 1401
+      },
+      "kept_games": {
+        "bullet": 2597,
+        "rapid": 123
+      }
+    },
+    "validation": {
+      "first_start": "2026-08-01T03:24:40+00:00",
+      "last_end": "2026-11-18T22:38:42+00:00",
+      "input_rows": 6899,
+      "removed_as_seen": 55,
+      "kept_turns": {
+        "bullet": 1371,
+        "rapid": 5461
+      },
+      "kept_games": {
+        "bullet": 118,
+        "rapid": 475
+      }
+    },
+    "test": {
+      "first_start": "2026-11-19T05:11:20+00:00",
+      "last_end": "2026-11-25T06:59:25+00:00",
+      "input_rows": 1513,
+      "removed_as_seen": 33,
+      "kept_turns": {
+        "bullet": 1097,
+        "rapid": 347
+      },
+      "kept_games": {
+        "bullet": 96,
+        "rapid": 31
+      }
+    }
+  },
+  "raw_game_count": 3543,
+  "rating_source_times_verified": true
+}

@@ -1,0 +1,567 @@
+{
+  "check": {
+    "comparable": 271,
+    "alternative_0.01": {
+      "n": 224,
+      "games": 63,
+      "submitted_replies": 219,
+      "gave_up_tenth": 16,
+      "actual_reply_mean": 1.3100456621004566,
+      "longer_reply": 169,
+      "played_better_on_clock": 77,
+      "worse_chess_better_clock": 17,
+      "reply_diff": {
+        "mean": 0.1043445631533483,
+        "ci95": [
+          0.06893782183705237,
+          0.13707730521637665
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.004521435001759018,
+        "ci95": [
+          -0.01286685443571289,
+          0.004064511905440979
+        ]
+      },
+      "score_diff": {
+        "mean": -0.03590178571428571,
+        "ci95": [
+          -0.0566112599497277,
+          -0.019589721691176464
+        ]
+      }
+    },
+    "both_0.01": {
+      "n": 194,
+      "games": 55,
+      "submitted_replies": 189,
+      "gave_up_tenth": 0,
+      "actual_reply_mean": 1.2534391534391536,
+      "longer_reply": 143,
+      "played_better_on_clock": 62,
+      "worse_chess_better_clock": 2,
+      "reply_diff": {
+        "mean": 0.09112662412902164,
+        "ci95": [
+          0.05188992235891873,
+          0.12733730260578577
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.0067544441191848955,
+        "ci95": [
+          -0.015784686707722026,
+          0.0031728736348709094
+        ]
+      },
+      "score_diff": {
+        "mean": 0.00012886597938144257,
+        "ci95": [
+          -3.442068713450294e-05,
+          0.0003461588541666647
+        ]
+      }
+    },
+    "late_0.01": {
+      "n": 73,
+      "games": 29,
+      "submitted_replies": 69,
+      "gave_up_tenth": 2,
+      "actual_reply_mean": 1.0666666666666667,
+      "longer_reply": 64,
+      "played_better_on_clock": 13,
+      "worse_chess_better_clock": 1,
+      "reply_diff": {
+        "mean": 0.187864225157771,
+        "ci95": [
+          0.13002328204531058,
+          0.23828476711761834
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.01472700015196708,
+        "ci95": [
+          -0.028780613327357315,
+          -0.0033738684559838973
+        ]
+      },
+      "score_diff": {
+        "mean": -0.020410958904109596,
+        "ci95": [
+          -0.059066574297629494,
+          0.0005425696086157071
+        ]
+      }
+    },
+    "alternative_0.02": {
+      "n": 232,
+      "games": 63,
+      "submitted_replies": 227,
+      "gave_up_tenth": 17,
+      "actual_reply_mean": 1.3048458149779736,
+      "longer_reply": 173,
+      "played_better_on_clock": 81,
+      "worse_chess_better_clock": 19,
+      "reply_diff": {
+        "mean": 0.10287276615131982,
+        "ci95": [
+          0.06767585495118066,
+          0.13527917297894626
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.004431692161697581,
+        "ci95": [
+          -0.01245027515149324,
+          0.0038836911881869433
+        ]
+      },
+      "score_diff": {
+        "mean": -0.038709051724137924,
+        "ci95": [
+          -0.06069796232680637,
+          -0.0215997131265604
+        ]
+      }
+    },
+    "both_0.02": {
+      "n": 205,
+      "games": 58,
+      "submitted_replies": 200,
+      "gave_up_tenth": 0,
+      "actual_reply_mean": 1.261,
+      "longer_reply": 151,
+      "played_better_on_clock": 67,
+      "worse_chess_better_clock": 5,
+      "reply_diff": {
+        "mean": 0.09337599744574537,
+        "ci95": [
+          0.05626301720508321,
+          0.12885932426148114
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.006095624442065605,
+        "ci95": [
+          -0.015050258600887864,
+          0.0033112583376598043
+        ]
+      },
+      "score_diff": {
+        "mean": 0.00021219512195121913,
+        "ci95": [
+          -0.0002928652597402593,
+          0.000748745504775059
+        ]
+      }
+    },
+    "late_0.02": {
+      "n": 74,
+      "games": 29,
+      "submitted_replies": 70,
+      "gave_up_tenth": 2,
+      "actual_reply_mean": 1.0614285714285714,
+      "longer_reply": 64,
+      "played_better_on_clock": 14,
+      "worse_chess_better_clock": 1,
+      "reply_diff": {
+        "mean": 0.18393833700021867,
+        "ci95": [
+          0.12651850024044828,
+          0.23429296208118794
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.014492904232819421,
+        "ci95": [
+          -0.028516886308468513,
+          -0.0032791847825604597
+        ]
+      },
+      "score_diff": {
+        "mean": -0.019939189189189195,
+        "ci95": [
+          -0.05689464285714286,
+          0.0005425696086157071
+        ]
+      }
+    },
+    "alternative_0.05": {
+      "n": 236,
+      "games": 63,
+      "submitted_replies": 231,
+      "gave_up_tenth": 18,
+      "actual_reply_mean": 1.2991341991341991,
+      "longer_reply": 177,
+      "played_better_on_clock": 83,
+      "worse_chess_better_clock": 19,
+      "reply_diff": {
+        "mean": 0.10443926821096777,
+        "ci95": [
+          0.06980881279703356,
+          0.13598676797211692
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.0038171874939104044,
+        "ci95": [
+          -0.011925583237313964,
+          0.00433650796049402
+        ]
+      },
+      "score_diff": {
+        "mean": -0.03823940677966101,
+        "ci95": [
+          -0.05998059092241548,
+          -0.021414213406292744
+        ]
+      }
+    },
+    "both_0.05": {
+      "n": 212,
+      "games": 60,
+      "submitted_replies": 207,
+      "gave_up_tenth": 0,
+      "actual_reply_mean": 1.2507246376811594,
+      "longer_reply": 157,
+      "played_better_on_clock": 70,
+      "worse_chess_better_clock": 6,
+      "reply_diff": {
+        "mean": 0.09457322001970302,
+        "ci95": [
+          0.058563188064681325,
+          0.1276588724735921
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.005416036554091296,
+        "ci95": [
+          -0.014069623135161895,
+          0.003928618220288653
+        ]
+      },
+      "score_diff": {
+        "mean": -9.669811320754759e-05,
+        "ci95": [
+          -0.0008085707252478613,
+          0.0005400265700483076
+        ]
+      }
+    },
+    "late_0.05": {
+      "n": 75,
+      "games": 29,
+      "submitted_replies": 71,
+      "gave_up_tenth": 2,
+      "actual_reply_mean": 1.064788732394366,
+      "longer_reply": 65,
+      "played_better_on_clock": 14,
+      "worse_chess_better_clock": 1,
+      "reply_diff": {
+        "mean": 0.1860237592783544,
+        "ci95": [
+          0.12896992619989867,
+          0.23595671327609527
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.01429966550971516,
+        "ci95": [
+          -0.02802743176967233,
+          -0.0031950009913798154
+        ]
+      },
+      "score_diff": {
+        "mean": -0.019600000000000006,
+        "ci95": [
+          -0.05610640273876405,
+          0.0006666666666666628
+        ]
+      }
+    }
+  },
+  "threat": {
+    "comparable": 269,
+    "alternative_0.01": {
+      "n": 186,
+      "games": 74,
+      "submitted_replies": 183,
+      "gave_up_tenth": 30,
+      "actual_reply_mean": 1.7054644808743167,
+      "longer_reply": 137,
+      "played_better_on_clock": 40,
+      "worse_chess_better_clock": 15,
+      "reply_diff": {
+        "mean": 0.06741873287225111,
+        "ci95": [
+          0.03350505719257173,
+          0.10389087517591662
+        ]
+      },
+      "flag_diff": {
+        "mean": 0.0002378398285335615,
+        "ci95": [
+          -0.0035948016270740293,
+          0.0044677705615023475
+        ]
+      },
+      "score_diff": {
+        "mean": -0.07313172043010752,
+        "ci95": [
+          -0.10383151108957797,
+          -0.04555169759335858
+        ]
+      }
+    },
+    "both_0.01": {
+      "n": 130,
+      "games": 63,
+      "submitted_replies": 127,
+      "gave_up_tenth": 0,
+      "actual_reply_mean": 1.6724409448818895,
+      "longer_reply": 95,
+      "played_better_on_clock": 27,
+      "worse_chess_better_clock": 2,
+      "reply_diff": {
+        "mean": 0.04778162562413373,
+        "ci95": [
+          0.011143843164095292,
+          0.08923626720789973
+        ]
+      },
+      "flag_diff": {
+        "mean": 0.0010563218539948124,
+        "ci95": [
+          -0.003805527807947534,
+          0.00615530191776181
+        ]
+      },
+      "score_diff": {
+        "mean": -8.46153846153855e-05,
+        "ci95": [
+          -0.0004286129568106319,
+          0.0002593402777777783
+        ]
+      }
+    },
+    "late_0.01": {
+      "n": 29,
+      "games": 20,
+      "submitted_replies": 28,
+      "gave_up_tenth": 1,
+      "actual_reply_mean": 1.0392857142857141,
+      "longer_reply": 19,
+      "played_better_on_clock": 4,
+      "worse_chess_better_clock": 1,
+      "reply_diff": {
+        "mean": 0.052338213842551974,
+        "ci95": [
+          0.008045433038833327,
+          0.11532247516140198
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.007746255301493399,
+        "ci95": [
+          -0.013053747863103704,
+          -0.0012519871891072763
+        ]
+      },
+      "score_diff": {
+        "mean": -0.03486206896551724,
+        "ci95": [
+          -0.1308695652173913,
+          0.0
+        ]
+      }
+    },
+    "alternative_0.02": {
+      "n": 197,
+      "games": 75,
+      "submitted_replies": 194,
+      "gave_up_tenth": 33,
+      "actual_reply_mean": 1.6778350515463918,
+      "longer_reply": 144,
+      "played_better_on_clock": 43,
+      "worse_chess_better_clock": 17,
+      "reply_diff": {
+        "mean": 0.0667510598257773,
+        "ci95": [
+          0.03277615654446461,
+          0.10061121566754698
+        ]
+      },
+      "flag_diff": {
+        "mean": 0.00010473910146766752,
+        "ci95": [
+          -0.0034639249895513724,
+          0.003912666054743676
+        ]
+      },
+      "score_diff": {
+        "mean": -0.075,
+        "ci95": [
+          -0.10578965461821045,
+          -0.046265774853801185
+        ]
+      }
+    },
+    "both_0.02": {
+      "n": 144,
+      "games": 69,
+      "submitted_replies": 141,
+      "gave_up_tenth": 0,
+      "actual_reply_mean": 1.653900709219858,
+      "longer_reply": 105,
+      "played_better_on_clock": 30,
+      "worse_chess_better_clock": 4,
+      "reply_diff": {
+        "mean": 0.048386957763025214,
+        "ci95": [
+          0.011479615515652516,
+          0.0875454487246227
+        ]
+      },
+      "flag_diff": {
+        "mean": 0.001147009788919459,
+        "ci95": [
+          -0.0033667675792097185,
+          0.005787097468475325
+        ]
+      },
+      "score_diff": {
+        "mean": -0.0004236111111111112,
+        "ci95": [
+          -0.0011832384658664661,
+          0.00027246619337390225
+        ]
+      }
+    },
+    "late_0.02": {
+      "n": 29,
+      "games": 20,
+      "submitted_replies": 28,
+      "gave_up_tenth": 1,
+      "actual_reply_mean": 1.0392857142857141,
+      "longer_reply": 19,
+      "played_better_on_clock": 4,
+      "worse_chess_better_clock": 1,
+      "reply_diff": {
+        "mean": 0.052338213842551974,
+        "ci95": [
+          0.008045433038833327,
+          0.11532247516140198
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.007746255301493399,
+        "ci95": [
+          -0.013053747863103704,
+          -0.0012519871891072763
+        ]
+      },
+      "score_diff": {
+        "mean": -0.03486206896551724,
+        "ci95": [
+          -0.1308695652173913,
+          0.0
+        ]
+      }
+    },
+    "alternative_0.05": {
+      "n": 225,
+      "games": 80,
+      "submitted_replies": 222,
+      "gave_up_tenth": 40,
+      "actual_reply_mean": 1.6153153153153155,
+      "longer_reply": 165,
+      "played_better_on_clock": 47,
+      "worse_chess_better_clock": 19,
+      "reply_diff": {
+        "mean": 0.07230169921521587,
+        "ci95": [
+          0.042875379050151666,
+          0.10319524718795717
+        ]
+      },
+      "flag_diff": {
+        "mean": -1.4218598049337498e-05,
+        "ci95": [
+          -0.0031352559921107286,
+          0.003303687346250677
+        ]
+      },
+      "score_diff": {
+        "mean": -0.07511555555555556,
+        "ci95": [
+          -0.10315710031347958,
+          -0.04928256569040809
+        ]
+      }
+    },
+    "both_0.05": {
+      "n": 179,
+      "games": 77,
+      "submitted_replies": 176,
+      "gave_up_tenth": 0,
+      "actual_reply_mean": 1.5784090909090907,
+      "longer_reply": 132,
+      "played_better_on_clock": 37,
+      "worse_chess_better_clock": 9,
+      "reply_diff": {
+        "mean": 0.06294350428421625,
+        "ci95": [
+          0.029056140934805987,
+          0.09550201753141246
+        ]
+      },
+      "flag_diff": {
+        "mean": 0.000854284387010395,
+        "ci95": [
+          -0.0028974907677597125,
+          0.00476122622548961
+        ]
+      },
+      "score_diff": {
+        "mean": -0.0008491620111731839,
+        "ci95": [
+          -0.002751387534756075,
+          0.0010695144799140251
+        ]
+      }
+    },
+    "late_0.05": {
+      "n": 29,
+      "games": 20,
+      "submitted_replies": 28,
+      "gave_up_tenth": 1,
+      "actual_reply_mean": 1.0392857142857141,
+      "longer_reply": 19,
+      "played_better_on_clock": 4,
+      "worse_chess_better_clock": 1,
+      "reply_diff": {
+        "mean": 0.052338213842551974,
+        "ci95": [
+          0.008045433038833327,
+          0.11532247516140198
+        ]
+      },
+      "flag_diff": {
+        "mean": -0.007746255301493399,
+        "ci95": [
+          -0.013053747863103704,
+          -0.0012519871891072763
+        ]
+      },
+      "score_diff": {
+        "mean": -0.03486206896551724,
+        "ci95": [
+          -0.1308695652173913,
+          0.0
+        ]
+      }
+    }
+  },
+  "terminal_alternatives_removed": 0
+}

@@ -1,0 +1,87 @@
+{
+  "spearman": -0.5,
+  "spearman_bootstrap_interval": [
+    -0.9486832980505138,
+    0.816496580927726
+  ],
+  "defined_rho_draws": 9683,
+  "best_human": [
+    "fork",
+    "clearance"
+  ],
+  "best_ghost": [
+    "defender"
+  ],
+  "taught_minus_pin_gain": -0.04231250000000003,
+  "taught_minus_pin_interval": [
+    -0.49935416666666665,
+    0.3575432291666666
+  ],
+  "protocol": "e10ae0608f2022428ddbff8c358701f2f2382b72e8307e91e7ec2cd4fa83b260",
+  "players": 1,
+  "assessments": 90,
+  "lessons": 16,
+  "retention_hours": 15.273100608057446,
+  "intervening_practice": "yes",
+  "time_limit_seconds": 20,
+  "timeouts": 14,
+  "interrupted": 0,
+  "ghost_rank_sha256": "ecbfb36b82854ad8c16ba0152125f177ec660a886bc451186913137e15a4ee79",
+  "nodes": 25000,
+  "stockfish_sha256": "8eed61129d1493c5d1f2fd9323f0c54c47ac49319911fbde18c6b9c87e8b13c5",
+  "bootstrap_draws": 10000,
+  "seed": 1561216,
+  "sensitivity": {
+    "leave_one_board_out": {
+      "n": 72,
+      "defined": 72,
+      "rho_min": -0.8333333333333334,
+      "rho_max": -0.05555555555555555,
+      "best_human_changes": 24,
+      "best_ghost_changes": 1
+    },
+    "leave_one_triplet_out": {
+      "n": 24,
+      "defined": 24,
+      "rho_min": -0.8333333333333334,
+      "rho_max": 0.5,
+      "best_human_changes": 14,
+      "best_ghost_changes": 1
+    },
+    "without_timeouts": {
+      "triplets": 13,
+      "spearman": 0.0,
+      "best_human": [
+        "clearance"
+      ],
+      "best_ghost": [
+        "fork",
+        "clearance",
+        "kingside"
+      ]
+    },
+    "uninterrupted": {
+      "triplets": 24,
+      "spearman": -0.5,
+      "best_human": [
+        "fork",
+        "clearance"
+      ],
+      "best_ghost": [
+        "defender"
+      ]
+    },
+    "uninterrupted_answered": {
+      "triplets": 13,
+      "spearman": 0.0,
+      "best_human": [
+        "clearance"
+      ],
+      "best_ghost": [
+        "fork",
+        "clearance",
+        "kingside"
+      ]
+    }
+  }
+}

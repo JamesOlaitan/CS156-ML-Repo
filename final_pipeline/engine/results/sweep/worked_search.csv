@@ -1,0 +1,9 @@
+model,effect,row_id,fen,direct,direct_san,searched,searched_san,direct_loss,searched_loss,best,change
+A,help,184912194330:35,rnb1r1k1/1p2pp1p/p2p2p1/q1p4P/2B2BP1/1PN1PQ2/1bP2P2/3KR1NR b - - 0 18,a5c3,Qxc3,b2c3,Bxc3,0.537,0.0,b2c3,0.537
+A,harm,185491009816:17,rn1q1rk1/pp3pbp/2pp1np1/4p1B1/3PP1b1/2N2NP1/PPP2PBP/R2Q1RK1 b - - 0 9,g4f3,Bxf3,g7h6,Bh6,0.044,0.516,b8d7,-0.47200000000000003
+B,help,187235928008:56,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,e5f6,Qf6,d5f6,Nf6+,1.0,0.0,d5f6,1.0
+B,harm,173548850336:15,r1bqkb1r/1p3ppp/p1n2n2/2pp4/P2P4/1BP2N2/1P3PPP/RNBQK2R b KQkq - 0 8,c6e7,Ne7,c6b4,Nb4,0.1615,0.528,c8g4,-0.36650000000000005
+supervised,help,187235928008:56,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,d5c7,Nc7,e5e6,Qe6,1.0,0.0615,d5f6,0.9385
+supervised,harm,172526022544:31,r1b1k2r/1p1p1ppp/p1n1p3/4b3/2PN4/2PB4/Pq1QK1PP/RN3R2 b kq - 3 16,b2d2,Qxd2+,b2a1,Qxa1,0.0,0.4965,c6d4,-0.4965
+anchored,help,187235928008:56,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,e5f6,Qf6,e5c7,Qc7,1.0,0.507,d5f6,0.493
+anchored,harm,174545371782:51,3q1rk1/1b2bp2/pn2p1p1/1p4p1/3PP1N1/5PPN/P2Q2BP/2R4K b - - 7 26,b6c4,Nc4,f7f5,f5,0.0,0.426,b6c4,-0.426

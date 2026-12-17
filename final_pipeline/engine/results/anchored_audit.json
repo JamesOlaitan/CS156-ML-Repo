@@ -1,0 +1,28 @@
+{
+  "arm": "anchored",
+  "rounds": 24,
+  "positions": 147456,
+  "distinct_positions": 144427,
+  "simulations": 58982400,
+  "inherited": 30193032,
+  "new_inputs": 58269951,
+  "updates": 2304,
+  "reasons": {
+    "CHECKMATE": 719,
+    "THREEFOLD": 17,
+    "FIFTY_MOVES": 97,
+    "INSUFFICIENT_MATERIAL": 24,
+    "CUT": 3,
+    "STALEMATE": 3
+  },
+  "ended": 863,
+  "completed": 860,
+  "live": 64,
+  "decisive": 719,
+  "white_wins": 407,
+  "black_wins": 312,
+  "unresolved_positions": 7852,
+  "resolved_positions": 139604,
+  "seconds": 1826.5778573772404,
+  "learning_seconds": 70.28855979116634
+}

@@ -1,0 +1,467 @@
+row_id,game_id,format,theme,loss,missed,conceded,better_line,played_line
+122451258501:47,122451258501,bullet,clearance,1.0,True,False,e4g4 g1e1 e8e1 h1h2,e1e3 g4g7
+128595177829:76,128595177829,rapid,kingside,1.0,True,False,g5e5 h8g8 a1g1 f2g4,a1g1 f3h3
+138391242891:46,138391242891,bullet,fork,0.1855,False,True,d4d1 a6c4,c4a3 a6e2 f1e1 e2f3
+139658454349:51,139658454349,bullet,kingside,1.0,True,False,h1h3 g1g2 e8e1 f1e1,h1e4 e1e4 e8e4 g1g2
+139658473463:52,139658473463,bullet,defender,1.0,True,False,a5h5 g6h5 g3h5 f7f5,a5d2 h5g3
+139740658289:49,139740658289,bullet,fork,0.9675,False,True,h7h6 a2c4,e7c7 f4e6 g7h8 e6c7
+140380257229:57,140380257229,bullet,fork,0.9995,True,False,f6f2 e2d1 f2g1 e4e1,f8e8 g1g4
+140380852651:27,140380852651,bullet,fork,0.591,False,True,a8e8 c2c4,a8c8 a4b6 d7d8 b6c8
+140502661633:21,140502661633,bullet,fork,0.4855,True,False,d5d4 e3f3 d4c3 d2c3,e8g8 d2d4
+140502664109:20,140502664109,bullet,defender,0.485,True,False,c3d5 f6d5 f3d5 a8b8,b2b4 f8e8 e1g1 c6e7
+140503255701:38,140503255701,bullet,defender,0.5755,False,True,b5a7 c6c7,e2f3 f8a3 a2a3 b6c4
+140504452363:27,140504452363,bullet,clearance,0.46,True,False,d5c4 d3c3 d7d4 g5f6,c6d4 g5f6
+140505059613:35,140505059613,bullet,kingside,0.3635,True,False,b7g2 g1g2 c7c6 g2g1,f6d5 c4d6
+140574653191:58,140574653191,bullet,fork,1.0,False,True,d2c3 f6g4 h2h1 h8h6,e2e5 f6g4 h2h1 g4e5
+140713257519:47,140713257519,rapid,clearance,0.5165,False,True,e8e5 b4h4,d6b4 b3f7 g8f7 b1b4
+140713857269:23,140713857269,rapid,fork,0.328,False,True,b4c3 b2c3,a6b5 e5f7 d8e7 f7h8
+140715058967:51,140715058967,rapid,kingside,0.9995,False,True,f7e6 b1b3,f7g8 f3d5 g8h7 d5f7
+140795352262:47,140795352262,rapid,kingside,1.0,True,False,b6f2 g2h1 f2h2,h7h6 d1f1 f8d8 a1e1
+141009058933:49,141009058933,bullet,kingside,1.0,False,True,f8f7 h1h2 d7f8 f4f5,f8e8 g1g7 g8h8 h1h7
+141217874749:33,141217874749,bullet,kingside,0.5385,False,True,f7f6 c2d3 e7g6 e5f6,c4a3 c2h7 g8h7 f3g5
+141843641187:29,141843641187,rapid,clearance,0.532,False,True,a7b6 h2h3,e7d6 e5c6 a7b6 f4d6
+141951638831:63,141951638831,bullet,kingside,0.4955,False,True,e7e5 d4b4,e7c7 d4h8 f8e7 f1e1
+142453211187:19,142453211187,bullet,defender,0.5485,False,True,f8e8 c1f4 d7f8 e2d3,f6e4 c3e4 d5e4 e2e4
+142645815653:41,142645815653,bullet,clearance,0.441,False,True,f4f3 f1f3,c6e5 g3f4 g5f4 h2f4
+142645815653:41,142645815653,bullet,defender,0.441,False,True,f4f3 f1f3,c6e5 g3f4 g5f4 h2f4
+147018090602:15,147018090602,rapid,fork,0.5135,False,True,e5f3 d4f3,g8e7 d4b5 c7b8 b5d6
+147018090602:19,147018090602,rapid,clearance,0.9675,True,False,e5d3 e2d3 d6f4 d4e2,e8g8 b5d6 e5g6 f4g3
+147416613597:77,147416613597,bullet,defender,1.0,True,False,c3b3 b4c5 b3a3 c5b6,a6b5 b4c3
+147416613597:77,147416613597,bullet,fork,1.0,True,False,c3b3 b4c5 b3a3 c5b6,a6b5 b4c3
+147648203827:65,147648203827,bullet,kingside,1.0,True,False,d3e4 g2g1 e4g4 g1h2,d3f5 f2f5 e6f5 c3c4
+147649403147:29,147649403147,bullet,defender,0.571,True,False,d8d4 b1c3 d4e5 g2d2,c8d7 b1c3
+147656000225:26,147656000225,bullet,fork,0.49,False,True,f1d1 c6b4 d5f3 d8c7,d5c4 c6a5 b3a4 a5c4
+147921200637:66,147921200637,bullet,fork,1.0,False,True,d1d5 g6e4 e2e4 e8e4,c7b7 d5f4 g2h2 f4e2
+147921200637:72,147921200637,bullet,defender,0.564,True,False,d7e8 g8h7 e8e4 f6g6,f2f3 f6b2
+147921200637:72,147921200637,bullet,fork,0.564,True,False,d7e8 g8h7 e8e4 f6g6,f2f3 f6b2
+147921200637:72,147921200637,bullet,kingside,0.564,True,False,d7e8 g8h7 e8e4 f6g6,f2f3 f6b2
+148194209535:42,148194209535,bullet,defender,0.144,False,True,c3e2 f6g4 e2f4 b8c6,a2f7 d8d2 a1d1 c7c3
+148606702351:43,148606702351,bullet,fork,1.0,True,False,f4h3 g1g2 h3g5 f1g1,f4g6 c1c3 c6a4 f1c1
+148691304055:25,148691304055,bullet,fork,0.489,False,True,g8e7 c1d2,g8f6 e4e5 d6c7 e5f6
+148777702391:41,148777702391,bullet,fork,0.4875,True,False,c4e3 f5d3 e3f1 a1f1,c4d2 f1d1
+148777702391:49,148777702391,bullet,kingside,0.5,True,False,d6h2 g1f1 h2g2,g7g6 h5f6 g8h8 f5c2
+148777709969:55,148777709969,bullet,kingside,0.486,False,True,f5d7 g2f1,d3b2 d2c3 f7f6 d7f6
+148778909225:52,148778909225,bullet,fork,0.449,True,False,f2f4 e5c4 f4g5 e8f7,e3e4 g5e4 d2f4 e8f7
+149178504095:47,149178504095,bullet,defender,1.0,False,True,f7f6 e5e6,c7e5 e1e5 f7f6 e5e6
+149178506959:63,149178506959,bullet,pin,0.496,False,True,g6f7 g2g4 d5f4 d3c2,g6f6 a5d8 g7g6 d8e7
+149178506959:69,149178506959,bullet,clearance,0.3485,True,False,e6e5 d4e5 e7e5 e1h1,d5c7 h3h4
+149178508647:24,149178508647,bullet,kingside,0.5235,False,True,e3d4 b7f3 g2g3 f3e2,c2d1 d4f3 g2f3 c7h2
+149210907715:36,149210907715,bullet,defender,0.49,False,True,b3e3 h6h5,e1d1 c8h3 f1h3 h6h3
+149213905591:24,149213905591,bullet,defender,0.877,False,True,g5e3 a7e3 d2e3 g6h6,f3h4 g6g5 d2g5 f6g5
+149295505301:15,149295505301,bullet,fork,0.4935,False,True,g8f6 c1g5 h7h6 g5h4,d8b6 c3a4 b6a5 a4c5
+149295505301:19,149295505301,bullet,fork,1.0,False,True,d5d4 c3a4,e8g8 c3a4 c5e3 a4b6
+149295505301:37,149295505301,bullet,fork,0.4835,False,True,h7h6 h2h3,c5e7 c3d5 e7d8 d5f6
+149296103161:38,149296103161,bullet,kingside,0.5855,False,True,g2f1 c6e5,e3d4 e8e2 c3e2 g4f3
+149297305001:17,149297305001,bullet,pin,0.3525,False,True,c5d4 f1b5,c5c6 f1b5 e8f8 b5c6
+149297307721:61,149297307721,bullet,fork,0.4985,False,True,c8b8 d5b4 b8d8 b4a2,g8g7 d5e7 c8c5 e7f5
+149297903633:31,149297903633,bullet,fork,0.487,False,True,a6a5 b2c1,e7d6 e4e5 f6d5 e5d6
+149390308651:30,149390308651,bullet,kingside,0.927,False,True,g2g3 e8g8 d4d5 c6e5,a2a3 d6h2 g1f1 h2h1
+149391509119:42,149391509119,bullet,clearance,0.995,False,True,b6c8 a7b7,b3b5 e8f7 b6c8 f8c8
+149450907015:67,149450907015,bullet,kingside,0.4995,False,True,f8f5 e7g7 g8f8 g2g4,c2e3 e7g7 g8h8 g7h7
+149452702489:34,149452702489,bullet,fork,0.481,False,True,c3d5 c6e5,d1b3 c6a5 b3a4 a5c4
+149452704257:39,149452704257,bullet,clearance,1.0,True,False,f6e4 c2e4 f8f5 e4f5,c7c6 f5h3
+149452704797:45,149452704797,bullet,kingside,1.0,False,True,c5c7 f1f2 f8c5 a1d1,c5f5 f1h3 g6h4 h3h4
+149557692183:25,149557692183,bullet,fork,0.499,False,True,b8c6 f6e7,g7f6 e4f6 g8g7 f6d7
+149557694691:61,149557694691,bullet,kingside,1.0,False,True,f7f6 d2f4 b6c7 e2e4,g8g7 e2e5 f7f6 e5e7
+149558295655:66,149558295655,bullet,defender,0.4995,True,False,e3c1 a3c1 d1c1 d5d4,d1c1 a3c1 g1f1 c1e3
+149558893211:43,149558893211,bullet,clearance,1.0,True,False,e3e1 a1e1 e8e1 f2e1,c5a6 e1e3 e8e3 f2e3
+149559496547:26,149559496547,bullet,defender,0.704,False,True,c5d6 c7d6 e3e4 a7a6,f3e5 d6e5 d4e5 d7e5
+149560090093:37,149560090093,bullet,clearance,0.325,True,False,d4b3 a2b3 d8d3 d1e2,b4c3 b2c3
+149560093131:80,149560093131,bullet,defender,0.497,True,False,f2d2 d4d2 d1d2 e8c8,d1f1 e8e1 f2d2 d4d2
+149560095317:27,149560095317,bullet,pin,0.505,True,False,c7g3 d2g5 f8f2 g5h4,d5e4 d2g5
+149560095317:35,149560095317,bullet,kingside,1.0,False,True,g3d3 e2d3,c6d4 d3g3 g8h8 g3e5
+149560690797:61,149560690797,bullet,defender,1.0,False,True,d7c8 d2d3 e5d3 g5d2,e5f3 d2d3 d7c6 g2f3
+149592493783:50,149592493783,bullet,clearance,0.107,True,False,d4d8 c8d8 d1d8 g8h7,f2g3 d8d4
+149592493783:50,149592493783,bullet,defender,0.107,True,False,d4d8 c8d8 d1d8 g8h7,f2g3 d8d4
+149592493783:50,149592493783,bullet,kingside,0.107,True,False,d4d8 c8d8 d1d8 g8h7,f2g3 d8d4
+149592497845:11,149592497845,bullet,defender,0.4525,False,True,e6d7 c3d5,a8b8 b7c6 e6d7 c6d5
+149593090535:30,149593090535,bullet,fork,0.502,True,False,c3b5 d6d8 b5c7 d8c7,g2g3 g4e5
+149593690837:24,149593690837,bullet,kingside,0.445,False,True,e1e8 d8e8,d1a4 g4f3 d2f3 d4f3
+149593690837:44,149593690837,bullet,kingside,0.502,True,False,b3b8 d7e8 b8e8 e4e8,f7d5 e4g4
+149593693303:27,149593693303,bullet,fork,0.4725,True,False,f5g3 h1h2 g3f1 d1f1,g7f8 b2b3
+149593693303:27,149593693303,bullet,kingside,0.4725,True,False,f5g3 h1h2 g3f1 d1f1,g7f8 b2b3
+149595491713:43,149595491713,bullet,kingside,1.0,False,True,e5f5 f3f5 g6f5 a1e1,e2d4 f3f7 g8h8 f7h7
+149596691757:27,149596691757,bullet,fork,1.0,True,True,d8b6 g1h2 b6c6 e1e7,d8c7 c6e7 g8h8 e7f5
+149619490355:39,149619490355,bullet,clearance,0.883,False,True,e7d6 b2c2,d7e5 b2e5 c7e5 a1e5
+149619490355:39,149619490355,bullet,defender,0.883,False,True,e7d6 b2c2,d7e5 b2e5 c7e5 a1e5
+149620094407:18,149620094407,bullet,fork,0.3475,False,True,c3d5 f6d5,d4d5 c6a5 b3a2 a5c4
+149621293979:53,149621293979,bullet,fork,0.9995,True,False,c2e1 g2f2 e1f3 f2f3,e7a3 f3f2
+149621293979:53,149621293979,bullet,kingside,0.9995,True,False,c2e1 g2f2 e1f3 f2f3,e7a3 f3f2
+149621893279:70,149621893279,bullet,kingside,1.0,True,False,d5h5 h7g8 e1e8 b4f8,d5b5 b4e1
+150141490321:19,150141490321,bullet,clearance,0.436,False,True,g8f6 e4e5,g8e7 a2a3 b4a3 a1a3
+150142090009:51,150142090009,bullet,fork,0.7785,False,True,b5b4 a3b2,c6e5 a3d6 e5c6 d6b8
+150220095069:24,150220095069,bullet,clearance,0.558,False,True,c1b2 e5g6,d2f3 e5f3 d1f3 f6c3
+150220690913:22,150220690913,bullet,fork,0.484,False,True,c3e4 f5e4,f3e5 e4d2 b3c2 d2f1
+150220690913:24,150220690913,bullet,fork,0.4725,False,True,c3e4 f5e4,f2f3 e4d2 b3d1 d2f1
+150308893175:60,150308893175,bullet,kingside,1.0,True,False,d4f5 h6h7 e6e7 a7e7,d4c6 a7a1
+150308893175:88,150308893175,bullet,clearance,1.0,False,True,e2f3 h5h4,e2d3 e3e2 d3c4 f3e4
+150308894481:41,150308894481,bullet,fork,0.494,False,True,d8a8 f2f4,e7c5 d4c6 e5d6 c6d8
+150393490259:40,150393490259,bullet,clearance,0.433,False,True,b2c2 c7c6,d4c5 f6g4 f3g4 g7b2
+150393491303:28,150393491303,bullet,fork,0.507,False,True,d1c2 e7d6,d3e2 e4c3 d1c2 c3e2
+151072093897:32,151072093897,bullet,defender,0.476,True,False,d3g6 h7g6 e1e7 f8e8,a1c1 e7d8
+151072691901:75,151072691901,bullet,clearance,0.499,True,False,d5f6 e4f4 c6h1 h2h3,c6b5 d4b5
+151072691901:81,151072691901,bullet,fork,0.496,False,True,d5f6 d7c7 a7a6 h1d1,e8b8 d4c6 a7b7 c6b8
+151072694307:59,151072694307,bullet,clearance,1.0,True,False,b7c7 c3c7 a7c7 a2b4,b7b6 c7c8 b6d8 c8d8
+151072694307:59,151072694307,bullet,defender,1.0,True,False,b7c7 c3c7 a7c7 a2b4,b7b6 c7c8 b6d8 c8d8
+151072694307:59,151072694307,bullet,kingside,1.0,False,True,b7c7 c3c7 a7c7 a2b4,b7b6 c7c8 b6d8 c8d8
+151072695587:41,151072695587,bullet,defender,1.0,False,True,g5a5 c1f4 e6f7 f4d6,g5h6 c1h6 g8h6 f7h8
+151225094513:30,151225094513,bullet,fork,0.503,True,False,e4f6 g8g7 f6g4 f7f6,h2h3 g4f5
+151228091591:21,151228091591,bullet,clearance,0.1355,False,True,f6d5 c3d4 c8b7 a2a3,f6d7 f3d4 c5d4 g2c6
+152102879693:27,152102879693,bullet,fork,0.487,False,True,d8c8 g5f4,f8e8 e5c6 d8c7 c6b8
+152102881359:43,152102881359,bullet,fork,0.925,False,True,c6d4 a1e1,e7c5 c7b7 a8b8 b7c6
+152149080031:15,152149080031,bullet,defender,0.4785,False,True,b8d7 d2d4,b8c6 e5c6 b7c6 b5c6
+152149083139:24,152149083139,bullet,defender,0.5675,False,True,d2g5 h7h6,b2b4 c5e4 c3e4 f6e4
+152149679855:18,152149679855,bullet,defender,0.4545,True,False,c3d5 e6d5 c4d5 c7c6,d1b3 d5c3
+152149681995:54,152149681995,bullet,kingside,1.0,False,True,e4c3 g8h7 g5g6 f7g6,e4d6 c4c1 e5e1 c1e1
+152216278669:26,152216278669,bullet,clearance,1.0,False,True,b5e8 f6e8 h2h3 e7h4,e5g3 e7d6 b5e8 d6g3
+152216881779:39,152216881779,bullet,fork,0.473,True,False,e4c3 d1c2 c3e2 c2e2,d8f6 b1c1
+152217479123:32,152217479123,bullet,fork,0.3365,False,True,d4e5 c6e5 f3e5 d6e5,e2g3 e5e4 d3b5 e4f3
+152433482671:21,152433482671,bullet,defender,0.446,False,True,b8c6 f3g4,e7f6 c3d5 e6d5 f3d5
+152531278657:41,152531278657,bullet,kingside,0.9905,False,True,f7e6 e3f2 f6e4 e2h5,f6d7 f1f7 g8f7 e2h5
+152551082581:23,152551082581,bullet,fork,0.44,True,False,c6e5 d3e2 e5f3 e2f3,c8d7 e4e5
+152566078433:28,152566078433,bullet,clearance,0.9555,False,True,f4e5 h8h7 e5f6 e7e8,f1h1 f8g7 h1h8 d8h8
+152567278819:24,152567278819,bullet,clearance,0.372,False,True,b5c6 b7c6 e1c1 c6c5,e1c1 c6b4 e5g4 c8c3
+152567281555:44,152567281555,bullet,defender,1.0,True,True,d1d8 h8h5 d8e8 a8e8,g7g6 e8g6 d1d8 g6e4
+152890598581:27,152890598581,bullet,fork,0.1115,True,False,d8a5 c1d2 a5c5 c2c5,e7c5 c2c5
+153254799251:61,153254799251,bullet,clearance,0.1245,False,True,g5e7 e4b7 c8b8 b7a6,g5f4 f3f4 e5f4 f1f4
+153606996995:20,153606996995,bullet,defender,0.2675,True,False,b5c6 b7c6 f3c6 f6d7,b5a4 e8g8 a4c6 b7c6
+153737803225:54,153737803225,bullet,clearance,0.453,False,True,c1e1 f5e6 e1e6 f7e6,g3e5 e7g5 f3g5 e8e5
+153737803225:54,153737803225,bullet,defender,0.453,False,True,c1e1 f5e6 e1e6 f7e6,g3e5 e7g5 f3g5 e8e5
+153755197027:73,153755197027,bullet,kingside,0.4955,False,True,e7e8 h5d1,e7f7 f4g4 e5g4 h5g4
+153755198313:43,153755198313,bullet,clearance,1.0,True,False,d2f3 g2f3 d8d1 g1g2,d2c4 d1d8
+153755198313:43,153755198313,bullet,kingside,1.0,True,False,d2f3 g2f3 d8d1 g1g2,d2c4 d1d8
+153847597343:60,153847597343,bullet,pin,1.0,False,True,d5f5 f8e7 f5d5 d3d2,d5d4 f8c5 g1f1 c5d4
+153847599079:22,153847599079,bullet,defender,0.403,False,True,e2d1 b8b7,e2d3 d8d3 f1d3 f5d3
+153848797633:34,153848797633,bullet,defender,0.5085,True,False,g5h7 h8h7 f5h7 e7f6,f6e7 d8e7
+154445800567:81,154445800567,bullet,defender,0.247,True,False,h4d4 g1f1 d4e5 c4d5,h4e1 e5e1 d8b8 e1e7
+154445800567:81,154445800567,bullet,fork,0.247,True,False,h4d4 g1f1 d4e5 c4d5,h4e1 e5e1 d8b8 e1e7
+154446397167:30,154446397167,bullet,defender,0.311,True,False,f4c7 b8c7 a6a7 b5b7,a6b5 c6b5 a4c5 b8c8
+154462597147:70,154462597147,bullet,defender,0.206,False,True,c1d1 b2a3,h5f4 b2c1 f1e2 c1c4
+154462597147:70,154462597147,bullet,kingside,0.206,False,True,c1d1 b2a3,h5f4 b2c1 f1e2 c1c4
+154518998597:30,154518998597,bullet,clearance,0.511,True,False,e2d4 e5d4 e1e4 e7f5,a1c1 e4b7 g3h4 f8e8
+154519598183:17,154519598183,bullet,fork,0.509,True,False,d8a5 e1f1 a5c5 a2a3,e8g8 a2a3
+154519604551:14,154519604551,bullet,fork,0.397,False,True,f7h5 e5d3,f7b3 e5d3 e1f1 d3c1
+154519604551:26,154519604551,bullet,fork,0.481,False,True,e3e4 f5d4,c3e4 e5d3 e1d1 d3c1
+154520802973:75,154520802973,bullet,kingside,1.0,False,True,d1g1,d8g8 e7h4 h6g7 e3e7
+154528605149:52,154528605149,bullet,defender,0.523,False,True,e1e8 a8e8,g5e4 e8e4 e1e4 g6e4
+154529197861:33,154529197861,bullet,clearance,0.173,False,True,e7f5 d4f5 e6f5 g3f2,b7c6 f4f5 g6f5 g3b8
+154529200033:18,154529200033,bullet,defender,0.5165,False,True,f1e2 f8b4,b2d4 g4f3 g2f3 d8d4
+155163996515:24,155163996515,bullet,fork,0.4685,False,True,g1h3 g7g5,e2b5 d8a5 c2d2 a5b5
+155231799775:45,155231799775,bullet,clearance,0.9895,True,False,a3a1 e1a1 a8a1 f3e1,a3b4 a1b1 b4c5 e1c1
+155231799775:45,155231799775,bullet,defender,0.9895,True,False,a3a1 e1a1 a8a1 f3e1,a3b4 a1b1 b4c5 e1c1
+156178599445:22,156178599445,bullet,clearance,0.2385,False,True,d4c5 b6c5 e1g1 d7f6,f3e5 c5d4 e3d4 b6d4
+156178599445:22,156178599445,bullet,defender,0.2385,False,True,d4c5 b6c5 e1g1 d7f6,f3e5 c5d4 e3d4 b6d4
+156178600601:32,156178600601,bullet,kingside,0.5105,False,True,f3d2 a7a5 b4c3 h6g4,b4a3 e4f3 f1d1 d8d1
+156179200757:16,156179200757,bullet,clearance,0.445,False,True,c4c5 f6d7,e1g1 d5c4 a1c1 d8d4
+156179200757:52,156179200757,bullet,defender,1.0,True,False,c1e1 d2e1 c6d5 e1a5,c6e8 e1e8 f1d1 d2a5
+156555223701:28,156555223701,bullet,kingside,0.5045,False,True,d2f1 f8e8 f3d4 g4e2,f3d4 c7h2 g1f1 h2h1
+156555822299:31,156555822299,bullet,clearance,0.1365,True,False,f5d3 d1d3 g6d3 a2a3,f5e6 e1f1
+156555822299:31,156555822299,bullet,defender,0.1365,True,False,f5d3 d1d3 g6d3 a2a3,f5e6 e1f1
+157126052161:52,157126052161,bullet,fork,0.7705,False,True,d1e1 d5c3 a4b3 d8d5,f3e5 d5c3 a4c2 c3d1
+158597247283:25,158597247283,bullet,fork,0.5435,False,True,f6f3 e5f3 b8c6 f1e1,f6b6 f3f7 g8h8 f7e8
+158597247283:25,158597247283,bullet,kingside,0.5435,False,True,f6f3 e5f3 b8c6 f1e1,f6b6 f3f7 g8h8 f7e8
+158597848971:17,158597848971,bullet,clearance,0.1635,True,False,d7d5 e4d5 d8d5 d4d5,d7d6 a2a4
+158597848971:63,158597848971,bullet,kingside,1.0,False,True,d2e1,d2d4 d6f8 g8f8 c7c8
+171343857520:31,171343857520,bullet,clearance,0.508,True,False,d5f6 e2b5 e6b3 b5d7,e6h6 c1b1
+171344037024:38,171344037024,bullet,defender,0.9995,True,False,e5d7 d5d7 d3e4 a6a5,c3c4 d7e5 f4e5 b5c4
+171345218666:14,171345218666,bullet,defender,0.4395,True,False,b5c6 d7c6 f3e5 f8c5,f1e1 f8c5
+171345218666:54,171345218666,bullet,defender,0.392,False,True,b4a5 d6b8 c6c3 d8d5,c6a6 a5b4 a3b4 d6b4
+171404296070:72,171404296070,bullet,defender,1.0,True,False,h3h7 f7e8 e5e6 e8f8,h3h4 f2e2
+171404296070:72,171404296070,bullet,kingside,1.0,True,False,h3h7 f7e8 e5e6 e8f8,h3h4 f2e2
+171436008476:37,171436008476,bullet,defender,1.0,False,True,g4g7 c2c3 h3g4 h5h4,c6b4 h5f7 e7d8 f7f8
+171436008476:37,171436008476,bullet,fork,1.0,False,True,g4g7 c2c3 h3g4 h5h4,c6b4 h5f7 e7d8 f7f8
+171436383846:34,171436383846,bullet,clearance,0.6205,True,False,d2f3 g5g3 c2f2 g3f2,h2h1 g5e5
+171436559844:25,171436559844,bullet,clearance,0.502,True,False,c6b4 a3b4 c8c2 c1c2,g7g6 c2b1
+171442950202:48,171442950202,bullet,kingside,0.4345,True,False,e4f5 b8f8 g2g4 h5h4,g2g4 h5g6
+171448980862:29,171448980862,bullet,fork,0.509,True,False,f5e3 d1d2 e3f1 a1f1,f5h6 g2g4
+171450619614:27,171450619614,bullet,defender,0.4905,False,True,f5d3 f1d1,a7a6 d4f5 d7f5 b3b7
+171720434918:20,171720434918,bullet,fork,1.0,False,True,c4d5 f6g4 e3d2 e7c5,b1c3 d5d4 e3d2 d4c3
+172067746070:38,172067746070,bullet,defender,0.1295,True,False,d3e4 d5e4 c3e4 b8a6,f3d4 e4d3 e2d3 d8f6
+172082238284:50,172082238284,bullet,kingside,0.419,False,True,e1e8 d7e8,d3c2 g7d4 g1h1 e8e1
+172223383226:42,172223383226,bullet,fork,0.519,True,False,f5g5 d8c8 g5g3 c8b8,f1g1 a6e2
+172223411626:25,172223411626,bullet,defender,0.169,False,True,c8b7 e4d6 c4c3 b2c3,c4c3 b2c3 d4c3 d2c3
+177931672215:22,177931672215,bullet,clearance,0.4855,False,True,f3e1 g4e2,f3g5 e7d5 h3g4 d8g5
+177931672751:26,177931672751,bullet,clearance,0.31,False,True,f1e1 d8d6 e2f1 e6g4,d1b3 e6b3 a2b3 e8e2
+177931672751:30,177931672751,bullet,clearance,0.487,False,True,b7b4 a5c6,b7a6 e6c8 a6b5 e8e2
+178385871749:18,178385871749,bullet,defender,0.3525,False,True,c1d2 c4d3,d3c4 g7c3 b2c3 b7e4
+178501671531:69,178501671531,bullet,defender,1.0,True,False,h4e1 d3f1 e1e3 g1h1,h4h3 d3g6 h3g2 g6g2
+178501671531:69,178501671531,bullet,kingside,1.0,True,False,h4e1 d3f1 e1e3 g1h1,h4h3 d3g6 h3g2 g6g2
+178542472055:61,178542472055,bullet,fork,0.5895,False,True,f8f2 a5c3,f8f5 g6e7 g8h7 e7f5
+178838271757:53,178838271757,bullet,fork,0.5045,False,True,b6b5 e3e4,a7c6 e5c6 e7d6 c6d8
+178990071759:42,178990071759,bullet,clearance,0.5005,True,False,f2f3 e4f3 f1f3 e8e4,b3a4 g7g5
+179010471847:19,179010471847,bullet,defender,0.291,True,False,c6d4 f3d4 b6d4 d1c2,d5c4 d2c4
+179262471509:10,179262471509,bullet,pin,0.3705,False,True,d4d3 e6e5,d4c3 f8b4 f4c1 b4c3
+179363271181:23,179363271181,bullet,clearance,0.472,True,False,e5f3 g2f3 e7e1 g1g2,e7b4 e1e4 b4b6 b1c3
+179363271181:23,179363271181,bullet,kingside,0.472,True,False,e5f3 g2f3 e7e1 g1g2,e7b4 e1e4 b4b6 b1c3
+179573271615:55,179573271615,bullet,fork,1.0,False,True,c6e8 e5d3 d8b8 e1d2,c7b8 e5c6 b8b6 c6d8
+179574471535:24,179574471535,bullet,defender,1.0,False,True,c2d2 b8d7 f3d4 f5e6,c1b2 f5c2 e3e4 c2b3
+179616471301:39,179616471301,bullet,fork,0.508,True,False,f6g5 d2b3 g5g3 f2g3,e8f8 d2e4
+179616471301:57,179616471301,bullet,fork,0.458,False,True,c8c7 f2f4,g8f8 d6d7 e7e8 d7b7
+37700963475:20,37700963475,bullet,clearance,0.816,True,False,d4e5 c6e5 b2e5 d6e5,b3c3 c6d4
+4276252299:17,4276252299,bullet,pin,0.5155,False,True,d8g5 h2h4 g5g2 e1c1,c8d7 b5c6 d8g5 c6d7
+4276252299:27,4276252299,bullet,defender,1.0,False,True,e5g3 h2g3 e8d8 b5c3,e8c8 b5a7 c6a7 g3e5
+43090271595:43,43090271595,bullet,defender,0.4755,False,True,d7b5 a1d1,c8c7 f4c7 d8c7 b5c7
+43090810705:22,43090810705,bullet,fork,0.477,False,True,c3e2 f5g4,c3e4 d5e4 d3e2 e4f3
+43091402713:24,43091402713,bullet,clearance,0.497,False,True,g3g4 f6h7,h1h2 h4g3 h2g2 h8h2
+43091402713:24,43091402713,bullet,kingside,0.497,False,True,g3g4 f6h7,h1h2 h4g3 h2g2 h8h2
+43520396905:20,43520396905,bullet,defender,0.3635,True,False,c4d5 e6d5 c3d5 e7d6,d1d3 d7b6 c4d5 e6d5
+43521112343:53,43521112343,bullet,fork,0.523,False,True,d5a8 h3f2,a6c5 b2b4 a5a4 b4c5
+43521112343:81,43521112343,bullet,clearance,0.498,False,True,e5e4 h4h5 g8g7 f3g5,d7e7 e2e5 e7e5 e1e5
+43522168613:68,43522168613,bullet,fork,1.0,False,True,f1f4 a2a3 f4d4 a3a4,h2h3 a2g2 g1h1 g2g3
+43522168613:68,43522168613,bullet,kingside,1.0,False,True,f1f4 a2a3 f4d4 a3a4,h2h3 a2g2 g1h1 g2g3
+43522821391:51,43522821391,bullet,clearance,0.2515,False,True,e6e5 a2b2,d6d5 e4d5 b7d5 g2d5
+43879508145:42,43879508145,bullet,kingside,0.8635,False,True,e2f3 e3g2,g3f1 e3g2 g1g2 d7h3
+43879526407:28,43879526407,bullet,fork,0.692,False,True,d1b3 d5b6 f2f3 e4f3,b2b4 d5c3 d1c2 c3b1
+43880065333:14,43880065333,bullet,fork,0.7285,False,True,a4b4 c3d5 b4c4 f7f5,b2c3 b4c3 c1d2 c3a1
+44154901709:67,44154901709,bullet,defender,0.502,True,False,h5h4 g3h3 h6f4 e5e8,h6g7 e5c5 g7f6 g3h3
+44154901709:67,44154901709,bullet,kingside,0.502,True,False,h5h4 g3h3 h6f4 e5e8,h6g7 e5c5 g7f6 g3h3
+45942037527:50,45942037527,bullet,fork,0.4995,False,True,f1a1 g7g5 a1a8 g8g7,e3e4 d5f4 g2g3 f4d3
+45942076791:77,45942076791,bullet,kingside,0.483,False,True,g5h4 a8a7,h6g6 h4g5 d5d4 f3h4
+4598994460:37,4598994460,bullet,clearance,0.2995,True,False,e2g3 f1e1 g3e4 f3d2,e2c3 f1e1
+4815415742:20,4815415742,bullet,defender,0.4715,False,True,e1e4 f6g6,c1b2 g4f3 g2f3 f6f3
+4815415742:24,4815415742,bullet,defender,0.472,False,True,e3e4 f6g6,e3c5 d6c5 f3e5 b6d5
+5047969535:21,5047969535,bullet,defender,0.1765,False,True,d8e7 h2h4,f6e5 g4e6 d8e7 e6d5
+5097108835:18,5097108835,bullet,defender,0.4685,False,True,d1e1 g8e7,e4e5 c6f3 g2f3 d6e5
+5097177733:25,5097177733,bullet,pin,0.8725,False,True,f6d5 b2b4,c5b6 e2f4 d3f5 f4e6
+5097212771:54,5097212771,bullet,kingside,1.0,False,True,e4c4 f7e8 c4c3 h5h4,c6a7 c8c1 e4e1 c1e1
+5098814040:22,5098814040,bullet,fork,0.501,False,True,b5d3 e7c6,b5c6 d4c2 e1d1 c2a1
+5098818391:37,5098818391,bullet,clearance,1.0,True,False,f8g8 g1g8 b8g8 d2d3,f6g7 g1g7 h8g7 d2d3
+5105665206:14,5105665206,bullet,fork,0.525,True,False,e5f7 d6e6 f7h8 e6g8,e5c6 d6c6
+5108231297:15,5108231297,bullet,clearance,0.558,False,True,d5e7 b1c3 f8g7 c1g5,d5f6 e5f6 f8e7 f6e7
+5116393038:25,5116393038,bullet,defender,0.334,False,True,g7g6 h2h3,g4f3 d1f3 g7g6 f3d5
+5121133200:26,5121133200,bullet,defender,0.4785,False,True,g4f5 c6d4,e4f5 g6f5 g4f5 e7f5
+5143276611:18,5143276611,bullet,defender,1.0,False,True,d3e4 f8e7 c3e2 f7f6,c1g5 e4g5 f3g5 d8g5
+5147964188:34,5147964188,bullet,fork,0.999,False,True,b1d2 b8c6 b7b5 a7a5,h2h3 d8d1 g1h2 d1c1
+51641993485:68,51641993485,bullet,kingside,1.0,False,True,d2e1 a8d5 g5d5 f6f3,b5e5 f6f2 g1h1 f2f1
+5185169772:43,5185169772,bullet,fork,1.0,False,True,f7e6 f1f5,a3a4 e6f7 g8f8 f7e8q
+5185169772:43,5185169772,bullet,kingside,1.0,False,True,f7e6 f1f5,a3a4 e6f7 g8f8 f7e8q
+5227159095:16,5227159095,bullet,defender,0.6165,False,True,a2a3 g8f6,b5c7 c8c7 f4c7 d8c7
+5238017671:54,5238017671,bullet,defender,1.0,False,True,c3a4 b6b5,g6d3 b2c1 d3f1 c1c3
+5238017671:54,5238017671,bullet,fork,1.0,False,True,c3a4 b6b5,g6d3 b2c1 d3f1 c1c3
+5238034217:36,5238034217,bullet,clearance,0.9035,True,False,e4e5 f6d7 d3h7 g8h8,c2c3 d4c3 d2c3 f6d7
+5240900045:10,5240900045,bullet,defender,0.9985,False,True,a2a4 g8f6 f3e5 f8c5,c5c6 a6b5 b1c3 b5c6
+5240936626:54,5240936626,bullet,defender,0.997,True,False,c7e7 g7f6 e7h7 h3f1,c7b7 e7b7
+5240936626:54,5240936626,bullet,kingside,0.997,True,False,c7e7 g7f6 e7h7 h3f1,c7b7 e7b7
+5246321643:28,5246321643,bullet,kingside,1.0,False,True,f1e2 h5f7 e1h1 b7b5,d1e2 h5h1 f3g1 g4e2
+5250154327:29,5250154327,bullet,fork,0.4165,True,False,b4c2 e1d1 c2d4 d1c1,d8d4 c4e6
+5250170591:28,5250170591,bullet,fork,0.5165,False,True,c1f4 b8b2,f1d1 f4e2 g1f1 e2c1
+5250295849:17,5250295849,bullet,clearance,0.5005,True,False,d5e4 f3e4 c6e4 g1f3,g8f6 e4e5 c6a4 b3b7
+5250295849:17,5250295849,bullet,defender,0.5005,True,False,d5e4 f3e4 c6e4 g1f3,g8f6 e4e5 c6a4 b3b7
+5250307000:35,5250307000,bullet,defender,0.987,True,False,c5c3 d1d2 c3a1 d2d1,h1h2 d4c5
+5250307000:35,5250307000,bullet,fork,0.987,True,False,c5c3 d1d2 c3a1 d2d1,h1h2 d4c5
+5264556347:49,5264556347,bullet,fork,0.833,False,True,g8g7 f4f5,e7f6 e5f7 h8g7 f7d6
+5264756364:16,5264756364,bullet,fork,0.552,True,False,d1a4 c8d7 a4b4 a7a5,d1e2 c8f5
+5269565704:26,5269565704,bullet,defender,0.501,True,False,f3a8 c7d6 a1a7 c3e2,f3c3 c7d6
+5490724100:56,5490724100,bullet,kingside,0.497,True,False,g5d5 c7f7 e1e8 g6f8,e1e8 g8f7 e8d8 c7c6
+5490741945:32,5490741945,bullet,defender,0.505,False,True,b1a1 a6c4,d2f3 a2e2 e1e2 a6c4
+5595368117:27,5595368117,bullet,kingside,0.228,False,True,c6b4 f1c1,g7g5 f3f6 f8g8 f6g6
+5595403934:45,5595403934,bullet,pin,0.554,True,False,e6g4 e2f2 g4f3 f2f3,a8a7 g4g3
+5595403934:49,5595403934,bullet,pin,0.5055,True,False,e6g4 e2f2 g4f3 f2f3,d7d2 f3d2 e6g4 e2e3
+5595427205:31,5595427205,bullet,clearance,0.1555,True,False,d4d3 e2d3 f6b2 a1b1,b5c4 e2c4
+5595427205:53,5595427205,bullet,clearance,0.504,True,False,c5f2 g1h1 a5d5 c6d5,c5d6 d5a5
+5601293848:16,5601293848,bullet,fork,0.6975,True,False,d1a4 d8d7 a4c4 f7f6,d1d3 c4d6 c3c4 g8f6
+5606846967:41,5606846967,bullet,fork,1.0,True,False,d4f3 h2h3 f3d2 e3c5,d4e2 d2e2 f7f6 e2a2
+5607007854:51,5607007854,bullet,kingside,0.456,False,True,h8g8 c4c7,g2h2 c4c8 e7d8 c8d8
+5609823273:11,5609823273,bullet,defender,0.4645,False,True,d7d5 c2c3,c5c4 d3c4 b5c4 b3c4
+5609839475:53,5609839475,bullet,kingside,0.499,False,True,f8d8 g6e4,f7g6 f2f8 g8f8 g4g6
+5614535531:45,5614535531,bullet,kingside,0.5025,True,True,d8b6 g1f1 f4g3 h2g3,g8f7 c2h7 f7e8 d1d8
+5614551929:12,5614551929,bullet,clearance,0.7875,False,True,g2g3 b8c6,c1g5 f6g5 f3g5 d8g5
+5614551929:12,5614551929,bullet,defender,0.7875,False,True,g2g3 b8c6,c1g5 f6g5 f3g5 d8g5
+5614752586:52,5614752586,bullet,pin,1.0,True,False,d4e5 c7d7 e5d6 d7e8,c3b5 c4b5 d4e5 b5e8
+5616032878:57,5616032878,bullet,clearance,0.552,False,True,f5e4 f3g2 e4g2 g1g2,g7g5 f4g5 h6g5 e3g5
+5616032878:57,5616032878,bullet,defender,0.552,False,True,f5e4 f3g2 e4g2 g1g2,g7g5 f4g5 h6g5 e3g5
+5616032878:61,5616032878,bullet,kingside,0.4625,False,True,f5e4 e2h5 c7d7 g5h6,h6g5 e4f5 h7g7 e2b2
+5616278108:30,5616278108,bullet,defender,0.9995,True,False,f3d4 f6d4 e2d4 e6e5,e2g3 d4f3 g2f3 d7a4
+5616286979:10,5616286979,bullet,fork,0.1385,False,True,f3e3 e6e5 f4e2 g8f6,d2d3 d7e5 f3e2 e5c4
+5616286979:20,5616286979,bullet,clearance,0.261,False,True,b1c3 c7c5,b2b4 f6e4 d3e4 g7a1
+5616368315:14,5616368315,bullet,defender,0.1795,False,True,d2d4 b8c6 b1c3 f8e7,d2d3 f6a1 c2c3 a1a2
+5616517809:21,5616517809,bullet,clearance,0.239,False,True,d8c7 c1e3,c6c5 e4e5 f6d5 d3h7
+5616596530:10,5616596530,bullet,defender,0.997,True,False,g5e6 f7e6 c4e6 b8a6,g5f7 e6f7 c4f7 e8f7
+5616655649:51,5616655649,bullet,kingside,1.0,True,False,b8b1 e2f1 b1f1 g1f1,b8b2 d7d6 b2c2 e2f1
+5616683875:12,5616683875,bullet,clearance,0.1205,False,True,f3g3 h7h6,f3g4 f6g4 h2h3 d8g5
+5616683875:12,5616683875,bullet,defender,0.1205,False,True,f3g3 h7h6,f3g4 f6g4 h2h3 d8g5
+5621812949:32,5621812949,bullet,clearance,0.1535,True,False,f2f5 g6f5 f1f5 a6b8,f1e1 f5d7
+5621812949:32,5621812949,bullet,defender,0.1535,True,False,f2f5 g6f5 f1f5 a6b8,f1e1 f5d7
+5621828217:35,5621828217,bullet,kingside,0.4915,True,False,g4f2 h1b1 f2d3 f4e3,d4c6 f4g4
+5621949554:43,5621949554,rapid,pin,0.5345,True,False,f8e8 e1d2 e8e5 b2e5,b5c4 e1d2
+5622032508:46,5622032508,bullet,defender,0.516,True,False,g1g7 f7e8 g7h7 d7f8,e5g7 a8c8
+5622032508:46,5622032508,bullet,kingside,0.516,True,False,g1g7 f7e8 g7h7 d7f8,e5g7 a8c8
+5625583001:23,5625583001,bullet,clearance,0.1645,True,False,f6e4 d3e4 e7g5 f3g5,e8g8 b1d2
+5633448104:51,5633448104,bullet,kingside,0.7245,True,False,f6g6 g1h1 g6c6 h1g1,c7d7 c3e5 f6g6 g1h1
+5633448104:67,5633448104,bullet,clearance,1.0,True,False,e5e4 d5d4 e4d3 c2d3,f5f6 c2c8 f6d8 c8d8
+5633448104:67,5633448104,bullet,kingside,1.0,False,True,e5e4 d5d4 e4d3 c2d3,f5f6 c2c8 f6d8 c8d8
+5633563535:43,5633563535,bullet,pin,0.495,True,False,f6g5 c1b1 g5d2 c2d4,d8b6 d3d4
+5633577062:17,5633577062,bullet,fork,0.9995,False,True,e5d4 c3d5,c8e6 d4d5 c6d4 d5e6
+5633636058:80,5633636058,bullet,kingside,0.428,False,True,e5e6 d3b2,h4g5 d3e5 g5f4 e5d3
+5635868583:17,5635868583,bullet,pin,1.0,False,True,f6e4 g5e7 d8a5 f3d2,h7h6 g5h6 f6e8 h6g7
+5637125745:34,5637125745,rapid,fork,1.0,True,False,b5c4 g8h8 c4a2 f5f4,f2f3 c8e6
+5637286713:33,5637286713,bullet,fork,0.48,True,False,b4c2 e1f1 c2a1 d2a5,b7c6 d2b4
+5637312626:32,5637312626,bullet,kingside,0.5025,False,True,c4e5 d7f5,a3a4 d5g2 g1g2 d7g4
+5637465058:32,5637465058,rapid,kingside,0.929,False,True,g1h1 d8g5,b1d2 d8g5 g1h1 g5g2
+5637632334:30,5637632334,bullet,pin,0.5045,True,False,f3d1 c6d4 c4d5 f8f6,c4d5 f8f3
+5637669944:45,5637669944,bullet,clearance,0.496,False,True,d7d5 e4d5,g7g5 d4f6 e7f6 b2f6
+5637669944:45,5637669944,bullet,defender,0.496,False,True,d7d5 e4d5,g7g5 d4f6 e7f6 b2f6
+5637669944:45,5637669944,bullet,kingside,0.496,False,True,d7d5 e4d5,g7g5 d4f6 e7f6 b2f6
+5637689701:25,5637689701,bullet,defender,0.1875,False,True,a6a5 c1g5 a8b8 d1d3,c6d4 f3d4 e5d4 d1d4
+5637817336:40,5637817336,rapid,clearance,0.5175,False,True,e4f6 g7f6,d3d4 e5f3 g2f3 f6d4
+5638028716:15,5638028716,bullet,defender,0.4965,False,True,f6g4 d2f1 c8d7 h2h3,f6e4 d2e4 d5e4 d3e4
+5638051343:24,5638051343,bullet,clearance,0.108,False,True,b1a3 e6e5 a3c4 f8e8,e3d3 d6h2 g1h2 d8d3
+5638133480:30,5638133480,bullet,clearance,0.912,True,False,b1c3 c2a1 f1a1 b7b6,a1a2 c2e3 b2b3 e3f1
+5638208474:27,5638208474,bullet,defender,0.1985,False,True,b8d7 e3c5 d7c5 f3d2,b7f3 e2f3 c5e3 f3a8
+5638224407:15,5638224407,bullet,clearance,0.29,False,True,g8f6 e1g1 f8e7 b2b4,e6e5 a2a4 b5a4 a1a4
+5638305476:13,5638305476,bullet,defender,0.5025,False,True,g8f6 d5b3 h7h6 g5f3,c8e6 g5e6 f7e6 d5e6
+5638357814:54,5638357814,bullet,kingside,1.0,False,True,c7h7,h3f4 h1g1 f2f3 g1f1
+5638390080:18,5638390080,bullet,fork,0.1175,True,False,d5f6 e8e7 f6d7 c6d4,g2f3 e8c8 c2c3 f8g7
+5638828929:47,5638828929,bullet,defender,0.4515,False,True,d8d5 d1c2,e7d5 e1e8 f8e8 b2g7
+5638828929:47,5638828929,bullet,kingside,0.4515,False,True,d8d5 d1c2,e7d5 e1e8 f8e8 b2g7
+5638870590:28,5638870590,bullet,kingside,1.0,False,True,e2d2 b8c6 h6f8 d3c2,f1e1 c5f2 g1h1 d3e2
+5638870590:30,5638870590,bullet,fork,1.0,False,True,c4f7 e8f7 e2d2 b8c6,e2d2 c5f2 g1f1 f2e1
+5638870590:30,5638870590,bullet,kingside,1.0,False,True,c4f7 e8f7 e2d2 b8c6,e2d2 c5f2 g1f1 f2e1
+5639035207:32,5639035207,bullet,clearance,1.0,True,False,d4e6 f7e6 e3c5 b6d8,e5c5 b6c5 d4e6 c5e3
+5639109611:35,5639109611,bullet,clearance,0.5015,False,True,d8d4 f5f2,g7g6 f5f6 d8f6 f1f6
+5639109611:35,5639109611,bullet,defender,0.5015,False,True,d8d4 f5f2,g7g6 f5f6 d8f6 f1f6
+5639117275:10,5639117275,bullet,defender,0.2585,False,True,e1g1 b8c6,a2a3 b4c3 f3c3 b7e4
+5639125527:18,5639125527,bullet,pin,0.6305,False,True,c3c5 f6g4,c1e3 c5b4 e3d4 b4c3
+5639135746:73,5639135746,bullet,defender,0.7315,False,True,a7d7 d2c2,f8e8 e1e8 d8e8 d5g8
+5639146064:40,5639146064,bullet,fork,0.645,False,True,d2f3 h4g3 a3a6 h7h6,a3a1 f8f2 g1h1 f2d2
+5639829573:28,5639829573,bullet,defender,0.2695,True,False,c3b5 d6b5 b1b5 b7a8,d3d4 b5b4 c3a2 d6f5
+5639829573:40,5639829573,bullet,pin,0.4985,False,True,b1b4 d5e6,b5d4 f6d4 b1d1 d4f2
+5639847368:59,5639847368,bullet,kingside,0.4725,False,True,f7f5 d3b5,f7f6 d3h7 g8h8 h7g6
+5640287253:25,5640287253,bullet,defender,0.9995,False,True,d8d7 d4g7 f8g7 d3e4,e4d2 b4b7 d2f1 b7a8
+5642245277:25,5642245277,bullet,clearance,0.225,False,True,d6d5 e1g1,b5b4 c3b4 c5b4 d2b4
+5642245277:25,5642245277,bullet,defender,0.225,False,True,d6d5 e1g1,b5b4 c3b4 c5b4 d2b4
+5642277359:30,5642277359,bullet,kingside,0.5005,False,True,e2f1 d4f3,f2f3 g4h2 b1d2 d4f3
+5642413224:13,5642413224,bullet,fork,1.0,False,True,d7d5 c1g5,d7d6 e5f7 d8d7 f7h8
+5642413224:25,5642413224,bullet,fork,1.0,False,True,e4f3 f6e7 e8e7 f1e1,e7f6 f3e4 e8d8 e4a8
+5642420402:43,5642420402,bullet,clearance,0.885,False,True,h7h6 e4e5,d5e4 d3d8 e8d8 d1d8
+5642453473:22,5642453473,bullet,defender,0.211,False,True,c1e3 f8d6,c1g5 c6d4 f3d4 d8d4
+5869964604:37,5869964604,bullet,defender,0.223,False,True,d7c5 e6e7,d8e8 c3d5 b7d5 b3d5
+5870050857:41,5870050857,bullet,fork,0.491,True,False,e5d3 c1b1 d3e1 b1e1,f6e4 e1e4
+5876178501:59,5876178501,bullet,fork,1.0,False,True,c7c1,c7d7 e4f6 g8g7 f6d7
+5876189371:18,5876189371,bullet,clearance,0.5145,False,True,d2e4 f5e4,f1d3 e4f2 e1f2 f5d3
+5876200932:56,5876200932,bullet,defender,1.0,True,False,c8c7 e7f6 f4d6 f6f5,c8h8 g7h8 f4d2 e7d7
+5877838213:53,5877838213,bullet,kingside,0.496,False,True,d6f6 h4f6,g7f6 h4h6 f8g8 h6h7
+5877927316:66,5877927316,bullet,kingside,0.995,False,True,h4e4 d5e4,g2h2 f8f2 g3f2 e4g2
+5878122398:25,5878122398,bullet,clearance,0.5105,False,True,c6e5 f3e5,d6e5 f3e5 b5b4 g2c6
+5883598826:72,5883598826,bullet,defender,1.0,True,False,e6c6 b7b8 c5b5 d7a7,f4e2 d7d5
+5883695612:13,5883695612,bullet,clearance,0.4245,False,True,g8f6 c1b2 d7d5 c4d5,b7b5 c4b5 a6b5 f1b5
+5883695612:13,5883695612,bullet,defender,0.4245,False,True,g8f6 c1b2 d7d5 c4d5,b7b5 c4b5 a6b5 f1b5
+5883695612:37,5883695612,bullet,fork,0.998,False,True,d5d4 f2f4,g4g5 f2f4 g5h6 f4e5
+5883732846:22,5883732846,bullet,fork,0.4715,False,True,a2a3 c6e7,d2b3 c6b4 c2d2 b4d3
+5883732846:38,5883732846,bullet,defender,0.446,False,True,e7e8 f8e8 g1f1 f4d3,e7f7 f8f7 g5f7 g8f7
+5884319325:33,5884319325,rapid,defender,0.496,True,False,d6h2 g1h2 f5f2 e1f1,d6a3 b2a3
+5884319325:33,5884319325,rapid,kingside,0.496,True,False,d6h2 g1h2 f5f2 e1f1,d6a3 b2a3
+5884584328:43,5884584328,rapid,defender,0.4515,False,True,c2c1 f1c1,g7g6 c1c2 g6c2 f3f6
+5885085378:47,5885085378,bullet,defender,1.0,False,True,e7f5 g2g4,b5e2 c2e2 a6e2 e1e2
+5885123539:68,5885123539,bullet,defender,1.0,False,True,f8a8 d7c6 a8f8 d5d4,e5c4 a8f8 c4e5 f8f2
+5895159809:28,5895159809,bullet,defender,1.0,True,False,d2e4 d5e4 g5e4 b8d7,h1f1 e4g5
+5895330496:46,5895330496,bullet,fork,0.994,False,True,h7c7 c6b5 f4f1 c5d3,e3e4 c5d3 c1b1 d3f4
+5895605005:54,5895605005,bullet,fork,1.0,False,True,d4b4 f6f5 g6f5 d7c7,f3f4 b4c3 b2c1 c3d4
+5895621518:31,5895621518,bullet,pin,0.4875,True,False,e7g5 e2h5 g5d2 d1d2,c6b4 g5g6
+5895710425:49,5895710425,bullet,kingside,0.5,False,True,f8g7 a1d1 e4f2 g1f2,e4f2 h3h6 g8g7 h6h8
+5895777998:51,5895777998,bullet,defender,1.0,False,True,e8a4 c1b1 b8a8 b2b4,b4b3 a4e8 b8e8 b2b3
+5895860091:30,5895860091,bullet,fork,0.7355,False,True,e1g1 e5d3,f2f4 e5d3 e1f1 d3b2
+5895906816:47,5895906816,bullet,clearance,0.503,False,True,f5f4 e3f4,a8b7 f2f4 g5f4 f1f4
+5895951038:47,5895951038,bullet,defender,0.489,False,True,c3d5 f6h4,a8e8 e7e8 c3e4 e8f8
+5895951038:47,5895951038,bullet,pin,0.489,False,True,c3d5 f6h4,a8e8 e7e8 c3e4 e8f8
+5903820259:21,5903820259,bullet,defender,0.5025,False,True,f6g4 e3f4,d8c7 e5f6 e7f6 e3c5
+5903834532:42,5903834532,bullet,fork,0.5,True,False,e3e5 h8g8 e5d6 d8d6,e3e2 h6f7 e2e5 f7e5
+5903834532:42,5903834532,bullet,pin,0.5,True,False,e3e5 h8g8 e5d6 d8d6,e3e2 h6f7 e2e5 f7e5
+5903848996:10,5903848996,bullet,defender,0.851,True,False,d1d8 e8d8 g5f7 d8e8,g5e4 d8d1
+5904040895:21,5904040895,bullet,defender,0.46,False,True,f8e7 d3d4 d8b8 d1b3,c5c4 d3c4 b5c4 d2c4
+5904712652:34,5904712652,bullet,fork,0.183,True,False,b3a4 e8f8 a4a6 c7c3,f3e5 a6b7 f2f3 f6d7
+5904764149:24,5904764149,bullet,defender,0.5005,False,True,h2h3 g4f3,d1c2 h4h3 g2g1 g4f3
+5904764149:24,5904764149,bullet,kingside,0.5005,False,True,h2h3 g4f3,d1c2 h4h3 g2g1 g4f3
+5910391143:26,5910391143,bullet,defender,0.3725,True,False,g5e4 d5e4 d3e4 d8e7,d3e4 d8g5
+5910391143:32,5910391143,bullet,fork,0.573,True,False,f2f4 g5h6 f4e5 h6e3,g2g3 g5e7
+5910409005:19,5910409005,bullet,clearance,0.498,False,True,d7d6 b1c3,f8e8 d5d6 e7d6 c4f7
+5910409005:19,5910409005,bullet,pin,0.498,False,True,d7d6 b1c3,f8e8 d5d6 e7d6 c4f7
+5910489028:43,5910489028,bullet,defender,0.9795,False,True,f7g6 g2g4 h5g4 h3g4,e8h8 g6h8 g7h8 b3f7
+5910489028:51,5910489028,bullet,kingside,0.57,False,True,f7g6 d4e5,g7h7 b3f7 h5h4 g6f8
+5919936153:17,5919936153,bullet,defender,0.486,False,True,f6e4 a1d1,e6d7 d5f6 g7f6 g5f6
+5920169072:23,5920169072,bullet,clearance,0.998,False,True,b8d7 c2c4,e7f8 e4f6 d8f6 e2e8
+5920169072:23,5920169072,bullet,defender,0.998,False,True,b8d7 c2c4,e7f8 e4f6 d8f6 e2e8
+5920169072:23,5920169072,bullet,kingside,0.998,False,True,b8d7 c2c4,e7f8 e4f6 d8f6 e2e8
+5920257571:53,5920257571,bullet,kingside,0.5,False,True,c7b6 g1h2 f6g5 f5e5,f6g5 f5g5 g8h8 g5f6
+5920410429:30,5920410429,bullet,defender,0.5065,False,True,c1c8 d7c8,c1c7 c8c7 g3c7 d8c7
+5925311019:62,5925311019,bullet,fork,0.1525,True,False,d7f6 g8f8 f6e8 f8e8,d2c3 e8d8
+5925311019:62,5925311019,bullet,kingside,0.1525,True,False,d7f6 g8f8 f6e8 f8e8,d2c3 e8d8
+5925352981:45,5925352981,bullet,defender,0.765,False,True,a5c6 f3d5,a8e8 e1e8 f8e8 f3f5
+5932981658:35,5932981658,bullet,clearance,1.0,False,True,f8b8 f3d1 e7c5 d1c2,a8a1 b1a1 b2a1r f1a1
+5932981658:35,5932981658,bullet,defender,1.0,False,True,f8b8 f3d1 e7c5 d1c2,a8a1 b1a1 b2a1r f1a1
+5934236416:24,5934236416,bullet,fork,0.393,False,True,d2c1 f7f6,d2d1 e4c3 d1e1 c3e2
+5934287392:34,5934287392,bullet,fork,0.6125,False,True,c1e1 a7a5 h2h3 g4h6,c1d1 g4e3 d1e1 e3f1
+5935958296:72,5935958296,bullet,defender,0.499,True,False,e5f5 f6f5 f1f5 g7g6,g5f3 f5g6
+5935991723:14,5935991723,bullet,fork,0.531,False,True,f3d2 g7g6,d1c2 e5e4 d3e2 e4f3
+5935991723:18,5935991723,bullet,defender,0.509,False,True,b1d2 f8g7,g3e5 d7e5 f3e5 e7e5
+5943016515:20,5943016515,bullet,fork,0.292,False,True,a1c1 g4f5,e1g1 c6b4 c2b1 b4d3
+5943016515:26,5943016515,bullet,pin,0.5205,True,False,d3f5 g5g4 f5d7 d8d7,d3g6 h7g6
+5943088861:30,5943088861,bullet,defender,0.32,False,True,b2b4 f6e6,f3e1 f6f2 h1f1 f2g3
+5943101879:21,5943101879,bullet,kingside,0.2755,False,True,f8b4 d8d2 b8a6 f2f4,f8e7 d8h8 b8a6 e5e6
+5943134654:49,5943134654,bullet,fork,1.0,False,True,d8g5 a4a5,a8c8 g5f7 d8h4 f7h8
+5943231128:36,5943231128,bullet,clearance,0.5075,True,False,e1a1 a3a1 h1a1 c8c7,c2d3 c8c3 d3e2 a3a6
+5951750609:38,5951750609,bullet,clearance,0.997,True,False,e2c4 f6d5 e1e7 a8e8,e2e7 a8e8
+5951750609:38,5951750609,bullet,kingside,0.997,True,False,e2c4 f6d5 e1e7 a8e8,e2e7 a8e8
+5951905271:39,5951905271,bullet,kingside,0.771,False,True,f6d8 d1e2,d7b7 f1f6 g7f6 d1g4
+5952025076:66,5952025076,bullet,fork,1.0,False,True,g2g4 f5g7,f1g3 f5g3 e2f3 g3e4
+5952049204:20,5952049204,bullet,fork,0.4985,False,True,d3b5 e5e4,e1c1 e5e4 d3b5 e4f3
+5952157943:22,5952157943,bullet,defender,1.0,True,False,g3f2 g4f2 e1f2 d8f6,e1e2 f2g3 h2g3 d8c7
+5952157943:36,5952157943,bullet,fork,1.0,False,True,d3f5 e6f5,e3f2 d8d4 f2e2 d4d3
+5952157943:36,5952157943,bullet,kingside,1.0,False,True,d3f5 e6f5,e3f2 d8d4 f2e2 d4d3
+5952157943:52,5952157943,bullet,kingside,0.627,False,True,f5f6 e7d6,f3f2 e5g4 h2g1 h3h2
+5952229126:24,5952229126,bullet,defender,0.3355,True,False,d2e4 d5e4 d3e4 a6c7,f2f3 e4g3
+5952257425:60,5952257425,bullet,clearance,0.4125,False,True,b3b4 d7e7,e4e5 c6c5 d2e4 c5d4
+5954232285:43,5954232285,bullet,defender,0.552,False,True,d7e5 d5e7,d7b6 d5e7 d8e7 c6b6
+5954257441:12,5954257441,bullet,clearance,0.538,False,True,d2e4 f5e4,f1d3 e4c3 d1b3 f5d3
+5954295658:88,5954295658,bullet,clearance,1.0,False,True,g1h2 b8b7 f2c2 e8e7,g1f1 e8f8 f2f8 b8f8
+66967305355:74,66967305355,bullet,fork,0.9085,True,False,c4d6 c8b8 d6e8 c5c4,c4e5 e8e5 f2e2 e5e4
+66967839895:13,66967839895,bullet,kingside,0.987,False,True,g8h6 h2h4,e7e6 d1f3 g7f6 e5f6
+70358569417:27,70358569417,bullet,defender,0.4925,False,True,f6d5 e4d5,f8e8 d5f6 d8f6 d4f6
+70358569417:27,70358569417,bullet,kingside,0.4925,False,True,f6d5 e4d5,f8e8 d5f6 d8f6 d4f6
+70359237189:35,70359237189,bullet,fork,0.4275,True,False,g4e3 f1g1 e3d1 b3d1,g4h6 g2g4
+70359856323:46,70359856323,bullet,fork,0.9995,True,False,d5c6 b7c5 c6d7 c5d7,d5e6 d7d1
+70359856323:46,70359856323,bullet,pin,0.9995,True,False,d5c6 b7c5 c6d7 c5d7,d5e6 d7d1
+70360855835:27,70360855835,bullet,defender,0.497,False,True,a7a5 f4g5,c6c5 c3d5 b7d5 b3d5
+70361580377:24,70361580377,bullet,clearance,0.1515,False,True,f3a8 b8d7 a8g2 d8b8,b2b4 b8d7 f3a8 d8a8
+70389081963:19,70389081963,bullet,clearance,0.486,False,True,c6d5 e4d5 b8d7 e1c1,h7h6 d5c6 b8c6 c4f7
+70389081963:19,70389081963,bullet,pin,0.486,False,True,c6d5 e4d5 b8d7 e1c1,h7h6 d5c6 b8c6 c4f7
+70397809449:47,70397809449,bullet,clearance,0.513,True,False,c6c5 d4c5 c8c5 c2b3,e6c7 d2a5 d8d7 f1d2
+70398081481:52,70398081481,bullet,kingside,0.9915,True,False,b1b8 g8f7 b8b7 f7f8,e2c2 e4c2 b1b8 g8f7
+70450868723:18,70450868723,bullet,defender,0.227,True,False,f3e5 c6e5 d4e5 f6d7,d3c2 e5d4 f3d4 c8g4
+70450953861:26,70450953861,bullet,fork,0.2385,False,True,c3a2 f6d5,a4b5 a6b4 d3e2 b4c2
+70450971027:39,70450971027,bullet,kingside,1.0,True,False,d4f3 h3f3 d5f3 g2f3,d5f7 f3a8
+70451036641:38,70451036641,bullet,fork,1.0,True,False,d4e6 d8e7 e6f8 g8f8,d1e3 d5e3
+70451036641:62,70451036641,bullet,pin,1.0,True,False,c2b3 f6f5 b3d5 c6d5,c2e4 d5e5 g2g4 a6d3
+70451598197:20,70451598197,bullet,clearance,0.923,False,True,b1d2 e5f3 d2f3 g8f6,b4b5 e5f3 g2f3 c7h2
+70451598197:20,70451598197,bullet,kingside,0.923,False,True,b1d2 e5f3 d2f3 g8f6,b4b5 e5f3 g2f3 c7h2
+70452148799:48,70452148799,bullet,kingside,0.922,False,True,e1e8 b8e8 h2h4 e8e1,c3d5 e8e1 f2f1 e1f1
+74380340617:67,74380340617,rapid,clearance,1.0,False,True,e3g1,e3e1 f7f1 g8h8 f1e1
+74385206019:26,74385206019,rapid,clearance,0.7115,False,True,e2d1 c6c5,a2a3 c3e2 g1h1 b4d2
+74385796639:47,74385796639,rapid,clearance,0.5305,False,True,f8d8 f3e5,a5b5 b4d6 c7d6 a3d6
+74385796639:47,74385796639,rapid,defender,0.5305,False,True,f8d8 f3e5,a5b5 b4d6 c7d6 a3d6
+75156248171:60,75156248171,bullet,defender,0.4635,False,True,g1f1 d3b3,e1c3 d3d1 c3e1 d1a1
+75156248171:60,75156248171,bullet,fork,0.4635,False,True,g1f1 d3b3,e1c3 d3d1 c3e1 d1a1
+75156288287:38,75156288287,bullet,kingside,0.489,False,True,a3a4 b2e5,b1b2 c8c1 b3d1 c1d1
+75157367739:26,75157367739,rapid,fork,0.31,False,True,c1d1 e5d4,b3d5 e4c3 d5d8 c3e2
+75894631509:40,75894631509,bullet,pin,1.0,False,True,c1f4 h8h2,d3g3 e8g8 c1f4 g8g3
+75895964755:35,75895964755,bullet,defender,1.0,True,False,f8g6 d3g6 g7g6 f2f4,g7h8 g6h6 h8g8 a1b1
+75985335387:83,75985335387,bullet,clearance,0.4965,True,False,d4d3 d1d3 f2b6 d3c3,e6d6 a3a4 b5a4 b6a4
+76974158623:23,76974158623,bullet,clearance,0.3575,True,False,d5d4 b4b5 c6g2 g1g2,a7a6 c3e2 d8e7 f4e5
+76974782101:22,76974782101,bullet,fork,0.385,True,False,d1a4 f6d7 a4b4 d6d5,d1b3 c7c5 b3a4 d8d7
+77199187863:31,77199187863,bullet,kingside,0.1155,False,True,f7e8 f4f5,f8h8 g4e6 f7f8 e6d6
+77200321269:61,77200321269,bullet,clearance,1.0,True,False,f6h5 h4h5 f7f5 h5h6,c8d7 h5f6 f7f6 h4f6
+77200321269:61,77200321269,bullet,kingside,1.0,False,True,f6h5 h4h5 f7f5 h5h6,c8d7 h5f6 f7f6 h4f6
+77794417155:23,77794417155,bullet,fork,0.8915,True,False,c6b4 c2b1 b4d3 b1d3,f8e8 d3h7
+78417863717:25,78417863717,bullet,clearance,0.3215,False,True,c6e5 e1e5,f8e8 e5c6 b7c6 e1e6
+78418464057:40,78418464057,bullet,clearance,0.502,False,True,b8d8 e8d8,f2e3 d8b8 b1b8 e8b8
+78418464057:40,78418464057,bullet,defender,0.502,False,True,b8d8 e8d8,f2e3 d8b8 b1b8 e8b8
+78418964993:11,78418964993,bullet,defender,0.9845,False,True,c6e5 b1d2,f8b4 d4c6 b7c6 c3b4
+80144413099:59,80144413099,bullet,clearance,0.5015,True,False,f4f3 d2f3 f8f3 d3c4,h3f5 d5f5
+80145003453:25,80145003453,bullet,fork,0.145,False,True,d8c6 d3d4 f6e4 d2c1,b7c6 f3e5 d7b7 e5c6
+80145079069:41,80145079069,bullet,fork,0.574,True,False,c6a5 c4d3 a5b3 d3b3,b7b5 c4c5 f6e4 c5d5
+80145649257:20,80145649257,bullet,fork,0.489,True,False,d1a4 b8d7 a4c4 e8g8,b2b3 c4f1 g1f1 e8g8
+89222501887:42,89222501887,bullet,fork,1.0,False,True,d3h7,c2d1 f3e1 g2g1 e1d3
+89222980331:41,89222980331,bullet,fork,0.483,True,False,f5e3 d1d3 e3f1 a1f1,a5c3 d1c1
+89223663563:28,89223663563,bullet,defender,0.481,True,False,c6e6 g8h8 e6f5 e7b4,c6b5 d8c7
+89224830041:17,89224830041,bullet,fork,0.503,False,True,b8a6 e1d2,c8e6 d5c7 e8d7 c7a8
+89225339383:40,89225339383,bullet,clearance,0.2605,False,True,h3g5 c6e7,h3f4 c6e7 f1g2 c7c3

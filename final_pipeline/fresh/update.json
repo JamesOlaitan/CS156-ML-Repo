@@ -1,0 +1,26 @@
+{
+  "extension": {
+    "bullet": {
+      "epoch": 6,
+      "train_turns": 186,
+      "validation_turns": 44,
+      "validation_original": 1.8679361667653376,
+      "validation_updated": 1.86487319405106,
+      "validation_preferred": "updated"
+    },
+    "rapid": {
+      "epoch": 2,
+      "train_turns": 492,
+      "validation_turns": 119,
+      "validation_original": 1.4306993328373363,
+      "validation_updated": 1.428606007555343,
+      "validation_preferred": "updated"
+    }
+  },
+  "original_sha256": "29fa72edd6addfabe2c9ee4682a907505e995d491d1f7e89cd8dde3eb94dfca3",
+  "updated_sha256": "0b69da34c2e0f23d8e48e8c2244623c64afc24f5152031c337f14e8cbcd7ba81",
+  "seed": 156,
+  "active_ratings": "observed earlier same-format games",
+  "clocks": "frozen source transforms",
+  "train_filter": "exclude earlier sampled boards"
+}

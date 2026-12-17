@@ -1,5 +1,13 @@
 # CS156 — Machine Learning
 
+## Beating My Ghost
+
+I built two chess engines, compared them with two transformers and asked whether the lessons that improve a model of my play also help me. I turned the games into music to see which ones I’d want to hear again.
+
+- [Final Pipeline and run guide](final_pipeline/README.md)
+- [Run Pipeline 3 in Colab](https://colab.research.google.com/github/JamesOlaitan/CS156-ML-Repo/blob/main/final_pipeline/Beating_My_Ghost.ipynb) · [Notebook](final_pipeline/Beating_My_Ghost.ipynb)
+- [Explore a recorded tree search](final_pipeline/Explore.html), [replay the matches](final_pipeline/Arena.html) and [hear a game](final_pipeline/music/Replay.html) after downloading the HTML files
+
 ## Can my chess decisions tell me what to practice?
 
 This study compares my Bullet and Rapid games, predicts substantial mistakes, and uses Maia-2 and Stockfish to explain likely moves with concrete board examples.

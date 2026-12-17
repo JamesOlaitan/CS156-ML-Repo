@@ -1,0 +1,10 @@
+{
+  "model": "encoder",
+  "round": null,
+  "hash_state": "4225079acdaab5577873b8299e6b77f322fba9579c24f31ae1a7d3be063fdb51",
+  "trial_hash": "e7f57cd394a798806eb33f70276c4f9c7116295e25e1cd8beccf33aab55d8d01",
+  "settings": {},
+  "device": "cpu",
+  "seconds": 0.20722475019283593,
+  "n": 474
+}

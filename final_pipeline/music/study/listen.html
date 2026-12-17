@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Last Tenth · Listening room</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(780px,91%);background:#fbf8f0;color:#252921;font:17px/1.52 system-ui}
+header,footer{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #b5b5a3;padding:20px 0}
+header{font:bold 23px Georgia}footer{font-size:13px;color:#52594d;border-top:1px solid #b5b5a3;border-bottom:0}
+main{padding:6vh 0;min-height:77vh}h1{font:normal clamp(36px,6vw,59px)/1.06 Georgia;letter-spacing:-.04em;margin:.36em 0}p{max-width:615px}small,.label{font:600 12px system-ui;letter-spacing:.11em;text-transform:uppercase;color:#275b47}.lead{font:italic 24px/1.4 Georgia;color:#275b47}
+button{font:600 16px system-ui;padding:14px 20px;background:#275b47;color:#fff;border:1px solid #275b47;border-radius:9px;cursor:pointer}button:disabled{opacity:.35;cursor:default}button:focus-visible{outline:3px solid #aa5b34;outline-offset:3px}
+button.alt{color:#275b47;background:none}.row{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.sound{display:flex;gap:18px;align-items:center;background:#eeede0;margin:14px 0;padding:16px;border-radius:10px}.sound button{width:137px;flex-shrink:0}
+.wave{display:flex;flex:1;align-items:center;gap:3px;height:60px;overflow:hidden}.wave i{width:2.2%;background:#a7bca6;display:block;border-radius:5px}.wave .on{background:#275b47}.complete{color:#275b47;font-weight:bold}
+#msg{color:#90421e}.meter{width:100%;background:#dce7d8;margin:14px auto;height:5px}.meter i{display:block;height:100%;background:#275b47}.muted{font-size:14px;color:#5c645a}
+</style><header><span>♫ &nbsp; The Last Tenth</span><small>Listening room</small></header><main id="screen"></main><p id="msg" role="alert"></p><footer><span>CS156 &nbsp; / &nbsp; James Olaitan</span><span>Saved on this Mac</span></footer>
+<script>
+const $=i=>document.getElementById(i),out=$('screen');
+let stage,i,tracks=[],busy=false,listened=[false,false];
+async function load(vote){
+ if(busy)return;busy=true;
+ try{
+  const r=await fetch(vote?'/vote':'/state',vote?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({i,vote})}:{cache:'no-store'});
+  if(!r.ok)throw Error();const data=await r.json();stage=data.stage;i=data.i;
+  $('msg').textContent='';stop();
+  if(stage==='finished'){out.innerHTML='<div class="label">72 of 72 saved</div><h1>That’s a wrap.</h1><p>Your votes are saved. The rankings can now be compared with what you actually chose. You can close this window.</p>';return}
+  if(!vote||i===48){intro();return}
+  show()
+ }catch(e){$('msg').textContent='The session could not connect. Reopen the page to resume at your last saved vote.'}finally{busy=false}
+}
+function intro(){
+ let p=i<48;
+ out.innerHTML='<div class="label">'+(p?'Part one · 48 pairs':'Part two · 24 clips')+'</div><h1>'+(p?'Which one would you<br>play again?':'How much do you<br>like this passage?')+'</h1><p class="lead">'+(p?'Two six-second clips. One vote.':'Some passages repeat with small changes.')+'</p><p>'+(p?'I’ve hidden the games and their scores. Play both clips, then choose the one you’d rather hear again. Use the same headphones and volume throughout.':'Rate each clip on its own, even if you recognize it. Choose 1 if you’d rather skip it and 5 if you’d love to hear it again.')+'</p><p class="muted">'+(p?'About 15–20 minutes altogether, including a second round of 24 single clips. ':'')+'You can take breaks after any vote. '+i+' of 72 saved.</p><button id="start">'+(i?'Continue':'Start listening')+' →</button>';
+ $('start').onclick=show
+}
+function stop(){tracks.forEach(t=>t.pause());tracks=[]}
+function show(){
+ stop();listened=[false,false];let pair=i<48;
+ let acts=pair?[['a','A'],['b','B'],['tie','Equally good'],['skip','Can’t tell']]:['1','2','3','4','5','skip'].map(n=>[n,n==='skip'?'Can’t tell':n]);
+ let controls=acts.map(([k,n])=>'<button disabled data-v="'+k+'" class="'+(['tie','skip'].includes(k)?'alt':'')+'">'+n+'</button>').join('');
+ out.innerHTML='<div class="label">'+(pair?'Pair '+(i+1)+' of 48':'Clip '+(i-47)+' of 24')+'</div><div class="meter"><i style="width:'+i/72*100+'%"></i></div><h1>'+(pair?'Which one would you play again?':'Would you replay it?')+'</h1><p class="muted">Listen all the way through. You can replay as often as you like.</p><div id="clips"></div><p>'+(pair?'My choice':'1 = I’d skip it &nbsp; · &nbsp; 5 = I’d love to replay it')+'</p><div class="row">'+controls+'</div><p class="muted" id="saved">'+i+' of 72 votes saved. Your choice opens the next trial.</p>';
+ for(let k=0;k<(pair?2:1);k++){
+  const a=new Audio('/clip/'+i+'/'+k);tracks.push(a);a.preload='auto';
+  let block=document.createElement('div');block.className='sound';let label=pair?' '+(k?'B':'A'):'';
+  block.innerHTML='<button>▶ &nbsp; Play'+label+'</button><div class="wave">'+Array.from({length:56},(_,j)=>'<i style="height:'+(20+65*Math.sin(.93*j)**2*(.35+.65*Math.cos(j*.315)**2))+'%"></i>').join('')+'</div><span>6s</span>';
+  $('clips').append(block);let btn=block.querySelector('button'),bars=[...block.querySelectorAll('i')],status=block.querySelector('span');
+  btn.onclick=async()=>{tracks.forEach(t=>t.pause());a.currentTime=0;try{await a.play()}catch(e){$('msg').textContent='Playback failed. Reload this page to retry.'}};
+  a.onplay=()=>btn.textContent='↺ Restart'+label;a.onpause=()=>btn.textContent='▶ Play'+label;
+  a.ontimeupdate=()=>bars.forEach((b,j)=>b.classList.toggle('on',j/56<a.currentTime/6));
+  a.onended=()=>{if(!tracks.includes(a))return;listened[k]=true;btn.textContent='↺ Replay'+label;status.textContent='✓';status.className='complete';
+   if(listened[0]&&(!pair||listened[1]))document.querySelectorAll('[data-v]').forEach(b=>b.disabled=false)}
+ }
+ document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>load(b.dataset.v))
+}
+load();
+</script></html>

@@ -1,0 +1,25 @@
+{
+  "assignments": {
+    "bullet": {
+      "clearance": "B",
+      "defender": "B",
+      "fork": "B",
+      "kingside": "A"
+    },
+    "rapid": {
+      "clearance": "A",
+      "defender": "A",
+      "fork": "B",
+      "kingside": "B"
+    }
+  },
+  "extra_sha256": "d0bcc74c8ac3cf767d8c10f5e54bcda627e5f856a2d4d666037b8afda849baa6",
+  "personal_hash": "29fa72edd6addfabe2c9ee4682a907505e995d491d1f7e89cd8dde3eb94dfca3",
+  "seed": 156,
+  "teachers": {
+    "A": "3e13535b7ccf2bd8471d8f0538e55a93cabdc0b9223927bc5343a9e561f645a4",
+    "B": "812ce142944cd97481a9f18dc74db12b19de0ed7d2c64f7cc64aec9b8bd1b715"
+  },
+  "test_sha256": "e7f57cd394a798806eb33f70276c4f9c7116295e25e1cd8beccf33aab55d8d01",
+  "weight": 1.0
+}

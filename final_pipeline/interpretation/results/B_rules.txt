@@ -1,0 +1,43 @@
+|--- victim <= 2.00
+|   |--- danger <= 0.50
+|   |   |--- rank <= 3.50
+|   |   |   |--- attacked <= 0.50
+|   |   |   |   |--- value: [-0.81]
+|   |   |   |--- attacked >  0.50
+|   |   |   |   |--- value: [-0.34]
+|   |   |--- rank >  3.50
+|   |   |   |--- victim <= 0.50
+|   |   |   |   |--- value: [0.07]
+|   |   |   |--- victim >  0.50
+|   |   |   |   |--- value: [1.13]
+|   |--- danger >  0.50
+|   |   |--- mover <= 2.00
+|   |   |   |--- square_distance <= 1.50
+|   |   |   |   |--- value: [-0.37]
+|   |   |   |--- square_distance >  1.50
+|   |   |   |   |--- value: [-1.06]
+|   |   |--- mover >  2.00
+|   |   |   |--- square_distance <= 2.50
+|   |   |   |   |--- value: [-1.38]
+|   |   |   |--- square_distance >  2.50
+|   |   |   |   |--- value: [-1.93]
+|--- victim >  2.00
+|   |--- attacked <= 0.50
+|   |   |--- danger <= 0.50
+|   |   |   |--- value: [1.96]
+|   |   |--- danger >  0.50
+|   |   |   |--- king_distance <= 2.50
+|   |   |   |   |--- value: [-0.21]
+|   |   |   |--- king_distance >  2.50
+|   |   |   |   |--- value: [0.53]
+|   |--- attacked >  0.50
+|   |   |--- targets <= 2.50
+|   |   |   |--- king_distance <= 4.50
+|   |   |   |   |--- value: [1.43]
+|   |   |   |--- king_distance >  4.50
+|   |   |   |   |--- value: [2.23]
+|   |   |--- targets >  2.50
+|   |   |   |--- victim <= 4.00
+|   |   |   |   |--- value: [0.32]
+|   |   |   |--- victim >  4.00
+|   |   |   |   |--- value: [1.41]

@@ -1,0 +1,16 @@
+{
+  "panel_sha256": "50ffb5e809cb82e64b58aa6160c137fa0fcbf805a8bafdb8b2cfcf85c30074c6",
+  "weights_sha256": {
+    "A": "9c6176a2dcf7195bd3a84428fca805ac2024c4bfb50fe9c5055cd62ea5b85baa",
+    "B": "13a975f2f05277e9d994151daabb5db5fb2c3242f3b3995e2087420fa722a7e0",
+    "supervised": "c955384936dec6281a352fd843bdc77172087b72eacab6e34fd858e48e4770dd",
+    "anchored": "8f828b66858711af78870357eccd28a859efa310d82fa268a91c2a677a47f3a7",
+    "encoder": "74e9749dc5e0d4167a3b9adad600975d206ab56129bbb64c0ae5c27285729436",
+    "decoder": "d3f2364d2f4e6ad2902b44763cb95e388d83ed50c4576ed20764584e52e8589b"
+  },
+  "batch": 32,
+  "device": "cpu",
+  "threads": 1,
+  "torch": "2.8.0",
+  "chess": "1.11.2"
+}

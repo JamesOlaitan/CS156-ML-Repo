@@ -1,0 +1,25 @@
+format,genre,rule,rho
+bullet,Cinematic,as composed,0.08342602892102337
+bullet,Electronic,as composed,-0.42246941045606223
+bullet,Jazz,as composed,0.20800889877641823
+rapid,Cinematic,as composed,0.07675194660734148
+rapid,Electronic,as composed,-0.033592880978865404
+rapid,Jazz,as composed,0.04827586206896552
+bullet,Cinematic,reverse mode,0.43003337041156836
+bullet,Electronic,reverse mode,-0.01579532814238042
+bullet,Jazz,reverse mode,-0.019799777530589546
+rapid,Cinematic,reverse mode,0.009121245828698554
+rapid,Electronic,reverse mode,-0.06340378197997774
+rapid,Jazz,reverse mode,0.23515016685205786
+bullet,Cinematic,major only,0.3054505005561735
+bullet,Electronic,major only,-0.3236929922135706
+bullet,Jazz,major only,0.3027808676307008
+rapid,Cinematic,major only,0.10745272525027807
+rapid,Electronic,major only,-0.059844271412680755
+rapid,Jazz,major only,0.14126807563959956
+bullet,Cinematic,minor only,0.3054505005561735
+bullet,Electronic,minor only,-0.3054505005561735
+bullet,Jazz,minor only,-0.017130144605116793
+rapid,Cinematic,minor only,0.10745272525027807
+rapid,Electronic,minor only,-0.07586206896551724
+rapid,Jazz,minor only,0.20177975528364847

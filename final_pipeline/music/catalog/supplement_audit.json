@@ -1,0 +1,14 @@
+[
+  {
+    "format": "bullet",
+    "attempts": 40,
+    "great": 4,
+    "neither": 1
+  },
+  {
+    "format": "rapid",
+    "attempts": 40,
+    "great": 4,
+    "neither": 3
+  }
+]

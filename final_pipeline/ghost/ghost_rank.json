@@ -1,0 +1,23 @@
+{
+  "directions": "Positive gain means lower mean expected loss over all 18 unseen boards.",
+  "format": "rapid",
+  "games": 90,
+  "leave_one_board_out_top_changes": 1,
+  "means": {
+    "clearance": -0.05555555555555555,
+    "defender": 2.777777777777472e-05,
+    "fork": 0.0,
+    "kingside": 0.0,
+    "pin": 0.05466666666666667
+  },
+  "reference": "original",
+  "selection_sha256": "8adec8db0b10df4b1097e056ae059bba2df05cf3caf350c1b6845abf933a02f4",
+  "student": "combined",
+  "student_sha256": "9b88a88002ea5f5deb7df57df98141c26efec804c6719517a35639bfa7893a8f",
+  "taught_ranks": {
+    "clearance": 4.0,
+    "defender": 1.0,
+    "fork": 2.5,
+    "kingside": 2.5
+  }
+}

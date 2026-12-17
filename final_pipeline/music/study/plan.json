@@ -1,0 +1,1085 @@
+{
+ "frozen": "eeff88e97ae7b51f92507023914f8b1de5264ca83f9517ca90741d2e3d500dcf",
+ "trials": [
+  {
+   "left": "140712062087",
+   "right": "174541196442",
+   "format": "rapid",
+   "genre": "Cinematic",
+   "audio": [
+    "140712062087_Cinematic_clip.wav",
+    "174541196442_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "fe34301ff118a346733bf5738008107b14a446967b6f08f89adf410e8c03e033",
+    "57b8d2f5c8bb840e9fd1cfd639cbf946ef415a4790b8c3b68dee013bcf3e9bca"
+   ]
+  },
+  {
+   "left": "70360359707",
+   "right": "5609867877",
+   "format": "bullet",
+   "genre": "Jazz",
+   "audio": [
+    "70360359707_Jazz_clip.wav",
+    "5609867877_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "9543af77eee4e7818f7c652750f2dbed64433519927467c6f92d4a84056e87b6",
+    "191a9d6a56f4ba1502224dd8a906cdebbc7309fa2d62ecd49a4e431628982788"
+   ]
+  },
+  {
+   "left": "174541196442",
+   "right": "184382164606",
+   "format": "rapid",
+   "genre": "Electronic",
+   "audio": [
+    "174541196442_Electronic_clip.wav",
+    "184382164606_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "f0bed9244c4128b8715505a911502a659cf156402274cf962a56550b85460c26",
+    "c5bf9a55aca8ccf32fff9d0bcf2d8e895bdedee41edf95e5c3c465f04e1502bf"
+   ]
+  },
+  {
+   "left": "173826051080",
+   "right": "174049548008",
+   "format": "rapid",
+   "genre": "Cinematic",
+   "audio": [
+    "173826051080_Cinematic_clip.wav",
+    "174049548008_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "b6e01f94a5bdda419a039b57fc083a10f22a746645487d02e757f94c9a091e9d",
+    "6f4fa2b7423e8f9c9928abf38736144ba84ebdad9498795253c5f471fe93e403"
+   ]
+  },
+  {
+   "left": "5895172463",
+   "right": "149212107575",
+   "format": "bullet",
+   "genre": "Jazz",
+   "audio": [
+    "5895172463_Jazz_clip.wav",
+    "149212107575_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "18c96aea9987f05d4a99a6d96493dea67229b1012afc0aef00845e07d0f20f41",
+    "03ef69e05e4cf1cefb8f6f04c0c5dc9db03e9d24b34cb0ed36aec44e2f9cff41"
+   ]
+  },
+  {
+   "left": "152531282393",
+   "right": "149212107575",
+   "format": "bullet",
+   "genre": "Electronic",
+   "audio": [
+    "152531282393_Electronic_clip.wav",
+    "149212107575_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "671445cf0146812465b5961e3216e9faa2893b7f36707d05375c71fb85b18c3b",
+    "8f0ab804d0807ca56c512efb431c56f2b36d3dbf8bf484d142134dfe0d8f830c"
+   ]
+  },
+  {
+   "left": "70361522863",
+   "right": "149211507673",
+   "format": "bullet",
+   "genre": "Cinematic",
+   "audio": [
+    "70361522863_Cinematic_clip.wav",
+    "149211507673_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "9257920e9ba9deba47052c1ece1aa726f8133cd26b7bfaded58b6080b57416be",
+    "21fc63a80b91c9080517169fbd210c8a86adf425a83872f35f27b067890aa1bd"
+   ]
+  },
+  {
+   "left": "5609867877",
+   "right": "152531282393",
+   "format": "bullet",
+   "genre": "Jazz",
+   "audio": [
+    "5609867877_Jazz_clip.wav",
+    "152531282393_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "191a9d6a56f4ba1502224dd8a906cdebbc7309fa2d62ecd49a4e431628982788",
+    "d17bdf28ce5c066907cfb706042cea16fcaa0ae31a0d5823130d53afdc27d26f"
+   ]
+  },
+  {
+   "left": "70360359707",
+   "right": "70361522863",
+   "format": "bullet",
+   "genre": "Electronic",
+   "audio": [
+    "70360359707_Electronic_clip.wav",
+    "70361522863_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "5c6456bf6a67944a46fd772c8a959ed0c6531a5b3b5866e08b65e3929cc32f33",
+    "3e05c24e70a2b314eb440defc679207d6cf0dab8f809fc8b0b3318829704a1f1"
+   ]
+  },
+  {
+   "left": "5895172463",
+   "right": "5269278701",
+   "format": "bullet",
+   "genre": "Cinematic",
+   "audio": [
+    "5895172463_Cinematic_clip.wav",
+    "5269278701_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "c46a1d02dde8c8c4aecafe12a28f84c6c96d6fc07ff46eb97896ea841df20907",
+    "a590596afc0a000eb2592001cb3e59e67678d8c02b7b9ee589b170236c078d2b"
+   ]
+  },
+  {
+   "left": "5637184711",
+   "right": "187234493268",
+   "format": "rapid",
+   "genre": "Jazz",
+   "audio": [
+    "5637184711_Jazz_clip.wav",
+    "187234493268_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "20e3ce292194f5ec4e6b5f1a927610194df251a463d3d2daa6a85b80680d4349",
+    "5acc1f51ac856ddb89b2da84849342e12d6a466c9ced73ff79d3806fe3e7dacb"
+   ]
+  },
+  {
+   "left": "184382164606",
+   "right": "187234493268",
+   "format": "rapid",
+   "genre": "Electronic",
+   "audio": [
+    "184382164606_Electronic_clip.wav",
+    "187234493268_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "c5bf9a55aca8ccf32fff9d0bcf2d8e895bdedee41edf95e5c3c465f04e1502bf",
+    "e10e07853dfe257ee8310c6748938e5cb0b4352f4c8e1f49abff7b2ec239b389"
+   ]
+  },
+  {
+   "left": "184480857740",
+   "right": "173826051080",
+   "format": "rapid",
+   "genre": "Cinematic",
+   "audio": [
+    "184480857740_Cinematic_clip.wav",
+    "173826051080_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "362b829849e5f2363a06921d0fa0748ad82344da4138b25face985d67091770a",
+    "b6e01f94a5bdda419a039b57fc083a10f22a746645487d02e757f94c9a091e9d"
+   ]
+  },
+  {
+   "left": "174049548008",
+   "right": "140712062087",
+   "format": "rapid",
+   "genre": "Jazz",
+   "audio": [
+    "174049548008_Jazz_clip.wav",
+    "140712062087_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "117a7fa90b438e7987b01e7f3cd3119ab806310dc8c47c01f04daebea18d1fb3",
+    "cc6cc6bb6a4694f5af09a7776ee19389255831842a5512494331684f91f1ec3f"
+   ]
+  },
+  {
+   "left": "5637184711",
+   "right": "184480857740",
+   "format": "rapid",
+   "genre": "Electronic",
+   "audio": [
+    "5637184711_Electronic_clip.wav",
+    "184480857740_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "f203eb14f0c34d15717fa8ed4bb89b94f0304733350b15fcc63d8f744a36b0e4",
+    "1020dbfa654604d72a8592b1e9d99a29dc04fa5242d430704db258fc590b8e3f"
+   ]
+  },
+  {
+   "left": "5269278701",
+   "right": "149211507673",
+   "format": "bullet",
+   "genre": "Cinematic",
+   "audio": [
+    "5269278701_Cinematic_clip.wav",
+    "149211507673_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "a590596afc0a000eb2592001cb3e59e67678d8c02b7b9ee589b170236c078d2b",
+    "21fc63a80b91c9080517169fbd210c8a86adf425a83872f35f27b067890aa1bd"
+   ]
+  },
+  {
+   "left": "174541196442",
+   "right": "140712062087",
+   "format": "rapid",
+   "genre": "Jazz",
+   "audio": [
+    "174541196442_Jazz_clip.wav",
+    "140712062087_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "eaac82e4eb87afbe3f558f6005257df517044c0650c5940c412b7eb40602de01",
+    "cc6cc6bb6a4694f5af09a7776ee19389255831842a5512494331684f91f1ec3f"
+   ]
+  },
+  {
+   "left": "5609867877",
+   "right": "70360359707",
+   "format": "bullet",
+   "genre": "Electronic",
+   "audio": [
+    "5609867877_Electronic_clip.wav",
+    "70360359707_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "29799e040c6237fb35da30cc93f62663d05069e869958b03763dbfae78152cb4",
+    "5c6456bf6a67944a46fd772c8a959ed0c6531a5b3b5866e08b65e3929cc32f33"
+   ]
+  },
+  {
+   "left": "184382164606",
+   "right": "174541196442",
+   "format": "rapid",
+   "genre": "Cinematic",
+   "audio": [
+    "184382164606_Cinematic_clip.wav",
+    "174541196442_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "6110f06b8fd55e527ba03efee1cbfcba73d4e6e533cd8c4b78e24a63c2613be8",
+    "57b8d2f5c8bb840e9fd1cfd639cbf946ef415a4790b8c3b68dee013bcf3e9bca"
+   ]
+  },
+  {
+   "left": "174049548008",
+   "right": "173826051080",
+   "format": "rapid",
+   "genre": "Jazz",
+   "audio": [
+    "174049548008_Jazz_clip.wav",
+    "173826051080_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "117a7fa90b438e7987b01e7f3cd3119ab806310dc8c47c01f04daebea18d1fb3",
+    "6d21357f2e1700c8863508ef9d52b6c8710fcdd63ff7807a041ceb3a9cfe9215"
+   ]
+  },
+  {
+   "left": "149212107575",
+   "right": "5895172463",
+   "format": "bullet",
+   "genre": "Electronic",
+   "audio": [
+    "149212107575_Electronic_clip.wav",
+    "5895172463_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "8f0ab804d0807ca56c512efb431c56f2b36d3dbf8bf484d142134dfe0d8f830c",
+    "cda0ada19b0d2946e45db97969a31585a7d3659e497502649e57bf15ba67cc67"
+   ]
+  },
+  {
+   "left": "149212107575",
+   "right": "152531282393",
+   "format": "bullet",
+   "genre": "Cinematic",
+   "audio": [
+    "149212107575_Cinematic_clip.wav",
+    "152531282393_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "63179092e7e25a4ea644a9be42d2c7df86cf28c50fc844eda84f4d3a54bd0505",
+    "bb0369f8924541d84f76dbe80309b5b550b164f2e661d4dac4a718c65e7f3a98"
+   ]
+  },
+  {
+   "left": "149211507673",
+   "right": "70361522863",
+   "format": "bullet",
+   "genre": "Jazz",
+   "audio": [
+    "149211507673_Jazz_clip.wav",
+    "70361522863_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "89365cc5123b83554648040e12fc9982f2a3e8aa8e404c62b6f475a272bbd28f",
+    "c8d381c7d4a859502d2923ca38a4d1c1f6ca925e8b3a595f5e405310c98db41a"
+   ]
+  },
+  {
+   "left": "5609867877",
+   "right": "152531282393",
+   "format": "bullet",
+   "genre": "Electronic",
+   "audio": [
+    "5609867877_Electronic_clip.wav",
+    "152531282393_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "29799e040c6237fb35da30cc93f62663d05069e869958b03763dbfae78152cb4",
+    "671445cf0146812465b5961e3216e9faa2893b7f36707d05375c71fb85b18c3b"
+   ]
+  },
+  {
+   "left": "70361522863",
+   "right": "70360359707",
+   "format": "bullet",
+   "genre": "Cinematic",
+   "audio": [
+    "70361522863_Cinematic_clip.wav",
+    "70360359707_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "9257920e9ba9deba47052c1ece1aa726f8133cd26b7bfaded58b6080b57416be",
+    "fc4b0a7dbadce53ece6911c375ea92991bc44d86ee84243e4dab64c9ae68fe0e"
+   ]
+  },
+  {
+   "left": "5269278701",
+   "right": "5895172463",
+   "format": "bullet",
+   "genre": "Jazz",
+   "audio": [
+    "5269278701_Jazz_clip.wav",
+    "5895172463_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "a6d8c241efedfe7f51aca44995f463e49fbd6c85fbe5321a5cb0e5e7857e879d",
+    "18c96aea9987f05d4a99a6d96493dea67229b1012afc0aef00845e07d0f20f41"
+   ]
+  },
+  {
+   "left": "187234493268",
+   "right": "5637184711",
+   "format": "rapid",
+   "genre": "Electronic",
+   "audio": [
+    "187234493268_Electronic_clip.wav",
+    "5637184711_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "e10e07853dfe257ee8310c6748938e5cb0b4352f4c8e1f49abff7b2ec239b389",
+    "f203eb14f0c34d15717fa8ed4bb89b94f0304733350b15fcc63d8f744a36b0e4"
+   ]
+  },
+  {
+   "left": "187234493268",
+   "right": "184382164606",
+   "format": "rapid",
+   "genre": "Cinematic",
+   "audio": [
+    "187234493268_Cinematic_clip.wav",
+    "184382164606_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "6bf8092aee625bf73774f4a201774b7659fbce254895dc8bd04f2c7696b6451b",
+    "6110f06b8fd55e527ba03efee1cbfcba73d4e6e533cd8c4b78e24a63c2613be8"
+   ]
+  },
+  {
+   "left": "173826051080",
+   "right": "184480857740",
+   "format": "rapid",
+   "genre": "Jazz",
+   "audio": [
+    "173826051080_Jazz_clip.wav",
+    "184480857740_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "6d21357f2e1700c8863508ef9d52b6c8710fcdd63ff7807a041ceb3a9cfe9215",
+    "447ee72fdee19d6ff3009960fe9f377fbe60533b7f6aa1c3a90cd190bbee601b"
+   ]
+  },
+  {
+   "left": "140712062087",
+   "right": "174049548008",
+   "format": "rapid",
+   "genre": "Electronic",
+   "audio": [
+    "140712062087_Electronic_clip.wav",
+    "174049548008_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "1a6766a1ad6adc10c67ae26d68169016336400c393315174e498f01440f6b82e",
+    "52c1894b06396560598b6b6336784b65c8cc6401ecc39512fbae0fc586682f85"
+   ]
+  },
+  {
+   "left": "184480857740",
+   "right": "5637184711",
+   "format": "rapid",
+   "genre": "Cinematic",
+   "audio": [
+    "184480857740_Cinematic_clip.wav",
+    "5637184711_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "362b829849e5f2363a06921d0fa0748ad82344da4138b25face985d67091770a",
+    "b7b99e81a75a16ff4c71bb4d302c3b5f21beb8e40a02e0a96f33acad841a52c9"
+   ]
+  },
+  {
+   "left": "5269278701",
+   "right": "149211507673",
+   "format": "bullet",
+   "genre": "Jazz",
+   "audio": [
+    "5269278701_Jazz_clip.wav",
+    "149211507673_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "a6d8c241efedfe7f51aca44995f463e49fbd6c85fbe5321a5cb0e5e7857e879d",
+    "89365cc5123b83554648040e12fc9982f2a3e8aa8e404c62b6f475a272bbd28f"
+   ]
+  },
+  {
+   "left": "174541196442",
+   "right": "140712062087",
+   "format": "rapid",
+   "genre": "Electronic",
+   "audio": [
+    "174541196442_Electronic_clip.wav",
+    "140712062087_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "f0bed9244c4128b8715505a911502a659cf156402274cf962a56550b85460c26",
+    "1a6766a1ad6adc10c67ae26d68169016336400c393315174e498f01440f6b82e"
+   ]
+  },
+  {
+   "left": "70360359707",
+   "right": "5609867877",
+   "format": "bullet",
+   "genre": "Cinematic",
+   "audio": [
+    "70360359707_Cinematic_clip.wav",
+    "5609867877_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "fc4b0a7dbadce53ece6911c375ea92991bc44d86ee84243e4dab64c9ae68fe0e",
+    "d1bded3c155438624de93060c03dc4a3bc6f6ef41b83c2b594fe7537f30dfa4f"
+   ]
+  },
+  {
+   "left": "184382164606",
+   "right": "174541196442",
+   "format": "rapid",
+   "genre": "Jazz",
+   "audio": [
+    "184382164606_Jazz_clip.wav",
+    "174541196442_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "cbbcf8aa31160d72f70ea31a0fec88d8c757d0bcfd1b2b40c0ee452a7bf67183",
+    "eaac82e4eb87afbe3f558f6005257df517044c0650c5940c412b7eb40602de01"
+   ]
+  },
+  {
+   "left": "173826051080",
+   "right": "174049548008",
+   "format": "rapid",
+   "genre": "Electronic",
+   "audio": [
+    "173826051080_Electronic_clip.wav",
+    "174049548008_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "be9015720fa4cdde31e5e9646a7de169f28ce9b344e86d56aca367c2e03bddba",
+    "52c1894b06396560598b6b6336784b65c8cc6401ecc39512fbae0fc586682f85"
+   ]
+  },
+  {
+   "left": "149212107575",
+   "right": "5895172463",
+   "format": "bullet",
+   "genre": "Cinematic",
+   "audio": [
+    "149212107575_Cinematic_clip.wav",
+    "5895172463_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "63179092e7e25a4ea644a9be42d2c7df86cf28c50fc844eda84f4d3a54bd0505",
+    "c46a1d02dde8c8c4aecafe12a28f84c6c96d6fc07ff46eb97896ea841df20907"
+   ]
+  },
+  {
+   "left": "152531282393",
+   "right": "149212107575",
+   "format": "bullet",
+   "genre": "Jazz",
+   "audio": [
+    "152531282393_Jazz_clip.wav",
+    "149212107575_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "d17bdf28ce5c066907cfb706042cea16fcaa0ae31a0d5823130d53afdc27d26f",
+    "03ef69e05e4cf1cefb8f6f04c0c5dc9db03e9d24b34cb0ed36aec44e2f9cff41"
+   ]
+  },
+  {
+   "left": "70361522863",
+   "right": "149211507673",
+   "format": "bullet",
+   "genre": "Electronic",
+   "audio": [
+    "70361522863_Electronic_clip.wav",
+    "149211507673_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "3e05c24e70a2b314eb440defc679207d6cf0dab8f809fc8b0b3318829704a1f1",
+    "61437f38b4ff649604318cba92ebba7bfd2ef5ba0c141603b6d047ad73f8862f"
+   ]
+  },
+  {
+   "left": "5609867877",
+   "right": "152531282393",
+   "format": "bullet",
+   "genre": "Cinematic",
+   "audio": [
+    "5609867877_Cinematic_clip.wav",
+    "152531282393_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "d1bded3c155438624de93060c03dc4a3bc6f6ef41b83c2b594fe7537f30dfa4f",
+    "bb0369f8924541d84f76dbe80309b5b550b164f2e661d4dac4a718c65e7f3a98"
+   ]
+  },
+  {
+   "left": "70361522863",
+   "right": "70360359707",
+   "format": "bullet",
+   "genre": "Jazz",
+   "audio": [
+    "70361522863_Jazz_clip.wav",
+    "70360359707_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "c8d381c7d4a859502d2923ca38a4d1c1f6ca925e8b3a595f5e405310c98db41a",
+    "9543af77eee4e7818f7c652750f2dbed64433519927467c6f92d4a84056e87b6"
+   ]
+  },
+  {
+   "left": "5895172463",
+   "right": "5269278701",
+   "format": "bullet",
+   "genre": "Electronic",
+   "audio": [
+    "5895172463_Electronic_clip.wav",
+    "5269278701_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "cda0ada19b0d2946e45db97969a31585a7d3659e497502649e57bf15ba67cc67",
+    "63bc63b9d9cd4f4dd4661dfdde27e602e18da1f3766f686a46116ed5f083abdd"
+   ]
+  },
+  {
+   "left": "5637184711",
+   "right": "187234493268",
+   "format": "rapid",
+   "genre": "Cinematic",
+   "audio": [
+    "5637184711_Cinematic_clip.wav",
+    "187234493268_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "b7b99e81a75a16ff4c71bb4d302c3b5f21beb8e40a02e0a96f33acad841a52c9",
+    "6bf8092aee625bf73774f4a201774b7659fbce254895dc8bd04f2c7696b6451b"
+   ]
+  },
+  {
+   "left": "184382164606",
+   "right": "187234493268",
+   "format": "rapid",
+   "genre": "Jazz",
+   "audio": [
+    "184382164606_Jazz_clip.wav",
+    "187234493268_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "cbbcf8aa31160d72f70ea31a0fec88d8c757d0bcfd1b2b40c0ee452a7bf67183",
+    "5acc1f51ac856ddb89b2da84849342e12d6a466c9ced73ff79d3806fe3e7dacb"
+   ]
+  },
+  {
+   "left": "173826051080",
+   "right": "184480857740",
+   "format": "rapid",
+   "genre": "Electronic",
+   "audio": [
+    "173826051080_Electronic_clip.wav",
+    "184480857740_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "be9015720fa4cdde31e5e9646a7de169f28ce9b344e86d56aca367c2e03bddba",
+    "1020dbfa654604d72a8592b1e9d99a29dc04fa5242d430704db258fc590b8e3f"
+   ]
+  },
+  {
+   "left": "174049548008",
+   "right": "140712062087",
+   "format": "rapid",
+   "genre": "Cinematic",
+   "audio": [
+    "174049548008_Cinematic_clip.wav",
+    "140712062087_Cinematic_clip.wav"
+   ],
+   "hashes": [
+    "6f4fa2b7423e8f9c9928abf38736144ba84ebdad9498795253c5f471fe93e403",
+    "fe34301ff118a346733bf5738008107b14a446967b6f08f89adf410e8c03e033"
+   ]
+  },
+  {
+   "left": "5637184711",
+   "right": "184480857740",
+   "format": "rapid",
+   "genre": "Jazz",
+   "audio": [
+    "5637184711_Jazz_clip.wav",
+    "184480857740_Jazz_clip.wav"
+   ],
+   "hashes": [
+    "20e3ce292194f5ec4e6b5f1a927610194df251a463d3d2daa6a85b80680d4349",
+    "447ee72fdee19d6ff3009960fe9f377fbe60533b7f6aa1c3a90cd190bbee601b"
+   ]
+  },
+  {
+   "left": "149211507673",
+   "right": "5269278701",
+   "format": "bullet",
+   "genre": "Electronic",
+   "audio": [
+    "149211507673_Electronic_clip.wav",
+    "5269278701_Electronic_clip.wav"
+   ],
+   "hashes": [
+    "61437f38b4ff649604318cba92ebba7bfd2ef5ba0c141603b6d047ad73f8862f",
+    "63bc63b9d9cd4f4dd4661dfdde27e602e18da1f3766f686a46116ed5f083abdd"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Jazz",
+   "code": 1,
+   "audio": [
+    "5895511464_Jazz_cue1.wav"
+   ],
+   "at": 2.4842564001166583,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "fd04e73591d92bf3fb78a30d59be68870028b935222c8fc494fb1dbef625502f"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Jazz",
+   "code": 3,
+   "audio": [
+    "37742336371_Jazz_cue3.wav"
+   ],
+   "at": 0.3911368039163823,
+   "counts": [
+    1,
+    3
+   ],
+   "hashes": [
+    "2164d24369fc2a996684fe8828add9d6fec02a5c3d97a94c3a55e2e5f2075226"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Cinematic",
+   "code": 3,
+   "audio": [
+    "5895511464_Cinematic_cue3.wav"
+   ],
+   "at": 3.2517148039524955,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "555f8e58060b86cbd283d64f237c8ae22c232b96e5fda0a1f5a831ae5e2faf4e"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Jazz",
+   "code": 2,
+   "audio": [
+    "5895511464_Jazz_cue2.wav"
+   ],
+   "at": 2.4842564001166583,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "9504c85de501266aa1198cd91080f0c3447557cf232e0a95cfac787eb15e0482"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Cinematic",
+   "code": 3,
+   "audio": [
+    "37742336371_Cinematic_cue3.wav"
+   ],
+   "at": 0.8227369644028286,
+   "counts": [
+    1,
+    3
+   ],
+   "hashes": [
+    "01821a9e180cf0d8a2547c2f722fb2de33decd37b221de68d9fe3fcaac4a1bb8"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Cinematic",
+   "code": 0,
+   "audio": [
+    "5895511464_Cinematic_cue0.wav"
+   ],
+   "at": 3.2517148039524955,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "b0130f14f9b8e3bf75538464b7db9756899fe60cae398b51b0b3cec8a7343ad7"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Jazz",
+   "code": 0,
+   "audio": [
+    "37742336371_Jazz_cue0.wav"
+   ],
+   "at": 0.3911368039163823,
+   "counts": [
+    1,
+    3
+   ],
+   "hashes": [
+    "dbf737bc58164c40a84337fc272de5332049a1179399bbd0bb6e9d83e7b9009b"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Electronic",
+   "code": 2,
+   "audio": [
+    "37742336371_Electronic_cue2.wav"
+   ],
+   "at": 0.1,
+   "counts": [
+    1,
+    4
+   ],
+   "hashes": [
+    "5e29e2adb4f2ce09b96cd80122c8df998a7ec1937c1238b949936fb72e2662e6"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Electronic",
+   "code": 1,
+   "audio": [
+    "37742336371_Electronic_cue1.wav"
+   ],
+   "at": 0.1,
+   "counts": [
+    1,
+    4
+   ],
+   "hashes": [
+    "5726b185a0e466d628bc543cd1a1a40bd06b4636984fd33382e183498f128f38"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Electronic",
+   "code": 1,
+   "audio": [
+    "5895511464_Electronic_cue1.wav"
+   ],
+   "at": 1.6908319432481296,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "ae66cb5f9e74e42e1a425828b0b9689a24369f52f922f16224aabe22b68c4cfb"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Electronic",
+   "code": 0,
+   "audio": [
+    "5895511464_Electronic_cue0.wav"
+   ],
+   "at": 1.6908319432481296,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "21cedfe94bc35dc941648e40b6ba86a7bff66f5140b50cc361880297d5572d50"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Electronic",
+   "code": 0,
+   "audio": [
+    "37742336371_Electronic_cue0.wav"
+   ],
+   "at": 0.1,
+   "counts": [
+    1,
+    4
+   ],
+   "hashes": [
+    "9d34d121d657f60a3c140c245aaddb2abc0c3fb7960759eb9dbd36c1ad089fa3"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Electronic",
+   "code": 2,
+   "audio": [
+    "5895511464_Electronic_cue2.wav"
+   ],
+   "at": 1.6908319432481296,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "d82ce4a4c7509f1bd63735722299e5c7a49a9c7f92229f4145e8548ba2fd9b9f"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Cinematic",
+   "code": 1,
+   "audio": [
+    "37742336371_Cinematic_cue1.wav"
+   ],
+   "at": 0.8227369644028286,
+   "counts": [
+    1,
+    3
+   ],
+   "hashes": [
+    "a23920026a1dddf7cab8b908af5ba85c914c725b602a8262ca11fca58920f5e7"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Jazz",
+   "code": 1,
+   "audio": [
+    "37742336371_Jazz_cue1.wav"
+   ],
+   "at": 0.3911368039163823,
+   "counts": [
+    1,
+    3
+   ],
+   "hashes": [
+    "ed9071864a730968f5516acb4c02d7c0fd5e1d4a55d9c55f20cc00a887cca93a"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Cinematic",
+   "code": 1,
+   "audio": [
+    "5895511464_Cinematic_cue1.wav"
+   ],
+   "at": 3.2517148039524955,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "3707ab7d4f6e01b30a588bf3eda21c48d57bf2eface8983afa8db72dda725fb2"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Cinematic",
+   "code": 0,
+   "audio": [
+    "37742336371_Cinematic_cue0.wav"
+   ],
+   "at": 0.8227369644028286,
+   "counts": [
+    1,
+    3
+   ],
+   "hashes": [
+    "6b0e00155b4cfa5059ebf2a9e9f2bf9049d7d72347b86dfffadcdf8826e72969"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Cinematic",
+   "code": 2,
+   "audio": [
+    "5895511464_Cinematic_cue2.wav"
+   ],
+   "at": 3.2517148039524955,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "a1e5aa5624ae9b4f60a99e365eadcd158db21bd4589a5031221e582350760a20"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Cinematic",
+   "code": 2,
+   "audio": [
+    "37742336371_Cinematic_cue2.wav"
+   ],
+   "at": 0.8227369644028286,
+   "counts": [
+    1,
+    3
+   ],
+   "hashes": [
+    "44e0d28f6ef44be44c5df48513898dd87587a02f377e3a78dcf4eaf064317ea9"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Jazz",
+   "code": 2,
+   "audio": [
+    "37742336371_Jazz_cue2.wav"
+   ],
+   "at": 0.3911368039163823,
+   "counts": [
+    1,
+    3
+   ],
+   "hashes": [
+    "185bb2564e89360be9a8bf115fbdbace2965cc61a81228df6d5cb477b9ca5a5c"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Electronic",
+   "code": 3,
+   "audio": [
+    "5895511464_Electronic_cue3.wav"
+   ],
+   "at": 1.6908319432481296,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "f01e20ebf2bd7592b362733cd4e5a885306116816869c216bb312f8bb240136d"
+   ]
+  },
+  {
+   "format": "rapid",
+   "game": "37742336371",
+   "genre": "Electronic",
+   "code": 3,
+   "audio": [
+    "37742336371_Electronic_cue3.wav"
+   ],
+   "at": 0.1,
+   "counts": [
+    1,
+    4
+   ],
+   "hashes": [
+    "06a14960d3af0dfe3099639d935dc2f251e79b541e845684d0d3b96949d8b911"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Jazz",
+   "code": 3,
+   "audio": [
+    "5895511464_Jazz_cue3.wav"
+   ],
+   "at": 2.4842564001166583,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "3b741471ae2b1dc4d94094725ac8ec7991aec111346622120a9c89719f6d3fbe"
+   ]
+  },
+  {
+   "format": "bullet",
+   "game": "5895511464",
+   "genre": "Jazz",
+   "code": 0,
+   "audio": [
+    "5895511464_Jazz_cue0.wav"
+   ],
+   "at": 2.4842564001166583,
+   "counts": [
+    1,
+    2
+   ],
+   "hashes": [
+    "c8a8b6d78f55dbc3ab6bb3a87331f3c2e71661b8737cd7bc3a5a2ce4d0436538"
+   ]
+  }
+ ]
+}

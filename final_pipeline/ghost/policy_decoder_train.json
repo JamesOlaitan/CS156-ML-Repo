@@ -1,0 +1,10 @@
+{
+  "model": "decoder",
+  "round": null,
+  "hash_state": "975a86e218db21d618d505a6be76984655db4b92e848b82a7d55ec40f019d758",
+  "trial_hash": "e7f57cd394a798806eb33f70276c4f9c7116295e25e1cd8beccf33aab55d8d01",
+  "settings": {},
+  "device": "cpu",
+  "seconds": 0.9825798331294209,
+  "n": 2432
+}

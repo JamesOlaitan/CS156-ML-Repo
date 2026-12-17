@@ -1,0 +1,25 @@
+model,row_id,effect,line,fen,uci,nodes,expected,loss,pv
+A,184912194330:35,help,unrestricted,rnb1r1k1/1p2pp1p/p2p2p1/q1p4P/2B2BP1/1PN1PQ2/1bP2P2/3KR1NR b - - 0 18,b2c3,250228,0.5215,0.0,18...Bxc3 19. e4
+A,184912194330:35,help,direct,rnb1r1k1/1p2pp1p/p2p2p1/q1p4P/2B2BP1/1PN1PQ2/1bP2P2/3KR1NR b - - 0 18,a5c3,250208,0.0,0.5215,18...Qxc3 19. hxg6 Qxc4 20. bxc4 fxg6 21. Qh3 h5 22. Qg2
+A,184912194330:35,help,searched,rnb1r1k1/1p2pp1p/p2p2p1/q1p4P/2B2BP1/1PN1PQ2/1bP2P2/3KR1NR b - - 0 18,b2c3,250099,0.5275,0.0,18...Bxc3 19. e4
+A,185491009816:17,harm,unrestricted,rn1q1rk1/pp3pbp/2pp1np1/4p1B1/3PP1b1/2N2NP1/PPP2PBP/R2Q1RK1 b - - 0 9,e5d4,250079,0.5225,0.0,9...exd4 10. Qxd4
+A,185491009816:17,harm,direct,rn1q1rk1/pp3pbp/2pp1np1/4p1B1/3PP1b1/2N2NP1/PPP2PBP/R2Q1RK1 b - - 0 9,g4f3,250062,0.501,0.021499999999999964,9...Bxf3 10. Bxf3
+A,185491009816:17,harm,searched,rn1q1rk1/pp3pbp/2pp1np1/4p1B1/3PP1b1/2N2NP1/PPP2PBP/R2Q1RK1 b - - 0 9,g7h6,250190,0.0,0.5225,9...Bh6 10. Bxh6 d5 11. Bxf8 dxe4 12. Bh6 Na6
+B,187235928008:56,help,unrestricted,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,d5f6,250215,1.0,0.0,29. Nf6+ Kh8 30. Qc3 Rd4 31. Rxd4 cxd4 32. Qxd4 Rd8
+B,187235928008:56,help,direct,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,e5f6,250122,0.0,1.0,29. Qf6 Rxd5 30. Rxd5 Qxd5 31. Re1 Rf8 32. c3 Qd6
+B,187235928008:56,help,searched,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,d5f6,250033,1.0,0.0,29. Nf6+ Kh8 30. Qc3 Rd4 31. Rxd4 cxd4 32. Qxd4 Rd8
+B,173548850336:15,harm,unrestricted,r1bqkb1r/1p3ppp/p1n2n2/2pp4/P2P4/1BP2N2/1P3PPP/RNBQK2R b KQkq - 0 8,c8g4,250204,0.514,0.0,8...Bg4 9. O-O
+B,173548850336:15,harm,direct,r1bqkb1r/1p3ppp/p1n2n2/2pp4/P2P4/1BP2N2/1P3PPP/RNBQK2R b KQkq - 0 8,c6e7,250213,0.33,0.184,8...Ne7 9. Qe2 Be6 10. dxc5 Nc6 11. Be3 Ne4 12. Nbd2
+B,173548850336:15,harm,searched,r1bqkb1r/1p3ppp/p1n2n2/2pp4/P2P4/1BP2N2/1P3PPP/RNBQK2R b KQkq - 0 8,c6b4,250131,0.0,0.514,8...Nb4 9. cxb4 c4 10. Bc2 Bxb4+ 11. Nc3 O-O 12. Ne5
+supervised,187235928008:56,help,unrestricted,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,d5f6,250215,1.0,0.0,29. Nf6+ Kh8 30. Qc3 Rd4 31. Rxd4 cxd4 32. Qxd4 Rd8
+supervised,187235928008:56,help,direct,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,d5c7,250177,0.0,1.0,29. Nc7 Nxe5 30. Nxa8 Nf7 31. Rxd8+ Nxd8 32. Kg1 Qxa8
+supervised,187235928008:56,help,searched,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,e5e6,250197,0.999,0.0010000000000000009,29. Qe6 Kf8
+supervised,172526022544:31,harm,unrestricted,r1b1k2r/1p1p1ppp/p1n1p3/4b3/2PN4/2PB4/Pq1QK1PP/RN3R2 b kq - 3 16,c6d4,250085,1.0,0.0,16...Nxd4+ 17. Kf2 Qxa1 18. Kg1 d6 19. Qf2 f5 20. Kh1
+supervised,172526022544:31,harm,direct,r1b1k2r/1p1p1ppp/p1n1p3/4b3/2PN4/2PB4/Pq1QK1PP/RN3R2 b kq - 3 16,b2d2,250218,1.0,0.0,16...Qxd2+ 17. Nxd2 Nxd4+ 18. cxd4 Bxd4 19. Rab1 b6 20. a4
+supervised,172526022544:31,harm,searched,r1b1k2r/1p1p1ppp/p1n1p3/4b3/2PN4/2PB4/Pq1QK1PP/RN3R2 b kq - 3 16,b2a1,250176,0.507,0.493,16...Qxa1 17. Nb3
+anchored,187235928008:56,help,unrestricted,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,d5f6,250215,1.0,0.0,29. Nf6+ Kh8 30. Qc3 Rd4 31. Rxd4 cxd4 32. Qxd4 Rd8
+anchored,187235928008:56,help,direct,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,e5f6,250122,0.0,1.0,29. Qf6 Rxd5 30. Rxd5 Qxd5 31. Re1 Rf8 32. c3 Qd6
+anchored,187235928008:56,help,searched,r2r2k1/pq3n1p/1p4p1/2pNQp2/5P2/1P5P/1PP3P1/R2R3K w - - 1 29,e5c7,250118,0.5,0.5,29. Qc7 Qxc7 30. Nxc7 Rxd1+ 31. Rxd1 Rd8 32. Ra1 a5
+anchored,174545371782:51,harm,unrestricted,3q1rk1/1b2bp2/pn2p1p1/1p4p1/3PP1N1/5PPN/P2Q2BP/2R4K b - - 7 26,b6c4,250035,0.9,0.0,26...Nc4 27. Qc3
+anchored,174545371782:51,harm,direct,3q1rk1/1b2bp2/pn2p1p1/1p4p1/3PP1N1/5PPN/P2Q2BP/2R4K b - - 7 26,b6c4,250105,0.9195,0.0,26...Nc4 27. Qc3 Qb6 28. f4 f5 29. Nh6+ Kg7 30. fxg5
+anchored,174545371782:51,harm,searched,3q1rk1/1b2bp2/pn2p1p1/1p4p1/3PP1N1/5PPN/P2Q2BP/2R4K b - - 7 26,f7f5,250196,0.4925,0.40750000000000003,26...f5 27. Ne5

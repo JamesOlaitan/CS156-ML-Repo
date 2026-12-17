@@ -1,0 +1,64 @@
+{
+  "recapture": {
+    "best": {
+      "cp": 126,
+      "expected": 0.873,
+      "nodes": 250142,
+      "pv": "11. gxf3 Ned7"
+    },
+    "e2f3": {
+      "cp": -65,
+      "expected": 0.405,
+      "nodes": 250285,
+      "pv": "11. Bxf3 Nxc4"
+    },
+    "g2f3": {
+      "cp": 133,
+      "expected": 0.8995,
+      "nodes": 250056,
+      "pv": "11. gxf3 Na6"
+    }
+  },
+  "early": {
+    "best": {
+      "cp": -189,
+      "expected": 0.0105,
+      "nodes": 250025,
+      "pv": "13. h3 Rad8 14. Nc3 Rfe8 15. Qd4 Be5 16. Qh4 h6"
+    },
+    "c2h7": {
+      "cp": -770,
+      "expected": 0.0,
+      "nodes": 250275,
+      "pv": "13. Bxh7+ Nxh7 14. Nc3 Rfe8 15. Ne4 Be7 16. Nfg3 c5"
+    }
+  },
+  "c_file": {
+    "best": {
+      "cp": 404,
+      "expected": 1.0,
+      "nodes": 250150,
+      "pv": "16. Bxh7+ Nxh7 17. Rxc7 Bxc7 18. Bd4 Rfe8 19. Qd2 Rac8"
+    },
+    "c2h7": {
+      "cp": 405,
+      "expected": 1.0,
+      "nodes": 250189,
+      "pv": "16. Bxh7+ Nxh7 17. Rxc7 Bxc7 18. Bd4 Rac8 19. Qd2 Rfe8"
+    }
+  },
+  "b_file": {
+    "best": {
+      "cp": -41,
+      "expected": 0.47,
+      "nodes": 250094,
+      "pv": "16. Rc1 Qe7"
+    },
+    "c2h7": {
+      "cp": -673,
+      "expected": 0.0,
+      "nodes": 250100,
+      "pv": "16. Bxh7+ Nxh7 17. Rc1 Qd7 18. Qd2 Rfe8 19. f4 f6"
+    }
+  }
+}

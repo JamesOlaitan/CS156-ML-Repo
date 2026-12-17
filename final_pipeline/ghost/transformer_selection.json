@@ -1,0 +1,10 @@
+{
+  "assignments": {
+    "bullet": "decoder",
+    "rapid": "encoder"
+  },
+  "teachers": {
+    "decoder": "975a86e218db21d618d505a6be76984655db4b92e848b82a7d55ec40f019d758",
+    "encoder": "4225079acdaab5577873b8299e6b77f322fba9579c24f31ae1a7d3be063fdb51"
+  }
+}

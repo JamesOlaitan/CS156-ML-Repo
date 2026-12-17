@@ -1,0 +1,14 @@
+{
+  "model": "A",
+  "round": 24,
+  "hash_state": "3e13535b7ccf2bd8471d8f0538e55a93cabdc0b9223927bc5343a9e561f645a4",
+  "trial_hash": "e7f57cd394a798806eb33f70276c4f9c7116295e25e1cd8beccf33aab55d8d01",
+  "settings": {
+    "sims": 400,
+    "depth": 32,
+    "width": 8
+  },
+  "device": "cpu",
+  "seconds": 38.02880562492646,
+  "n": 474
+}

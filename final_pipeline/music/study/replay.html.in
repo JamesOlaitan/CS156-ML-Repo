@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Tenth · Replay</title>
+<style>
+*{box-sizing:border-box}body{background:#fbf8f0;color:#252921;font:16px/1.5 system-ui;margin:auto;width:min(1010px,92%)}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{margin:4vh 0 32px;border-bottom:1px solid #a4a595;padding-bottom:16px}h1{font:normal clamp(32px,5vw,55px) Georgia;margin:.2em 0;letter-spacing:-.04em}
+small,b{font-weight:650;font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:#275b47}
+main{display:grid;grid-template-columns:41% 1fr;gap:5%;align-items:center}svg,audio{display:block;width:100%} #board{background:#efe8d4}
+#score{cursor:crosshair;margin:13px auto 5px;background:#f0efe5}
+#clock{border:1px solid #b5b5a3;display:flex;justify-content:space-between;padding:9px 13px;font-weight:550;font-variant-numeric:tabular-nums}
+button,select{font:550 15px system-ui;color:#275b47;background:none;border:1px solid #275b47;border-radius:40px;padding:10px 16px;cursor:pointer}
+button:hover,button:focus-visible{color:#fff;background:#275b47}
+#mark{font-size:17px;min-height:52px;margin-top:4px}#move{font:normal 36px Georgia}
+#hint{font-size:14px;color:#555b4b}footer{margin-top:26px;border-top:1px solid #b5b5a3;padding-top:13px;color:#535b4b;font-size:14px} .buttons{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}
+@media(max-width:730px){main{display:block}section:first-child{max-width:320px;margin:0 auto 18px}header{margin:12px 0}#mark{min-height:42px}}
+</style>
+<header><div><small>Bullet &nbsp; / &nbsp; 60 seconds a side</small><h1>The Last Tenth</h1></div><label>Arrangement &nbsp;<select id="genre"><option>Cinematic</option><option>Jazz</option><option>Electronic</option></select></label></header>
+<main><section><svg id="board" role="img" aria-label="Position after the highlighted move" viewBox="0 0 360 360"><defs>__DEFS__</defs><g id="squares"></g></svg><div id="clock"><span id="w">White</span><span id="b">Black</span></div></section>
+<section><div class="row"><span id="move">Ready</span><b id="bpm">64 bpm</b></div><div id="mark"></div>
+<audio controls preload="auto" id="player"></audio>
+<svg id="score" viewBox="0 0 500 130" role="img" aria-label="Pitch against time, with rising triangles for Great moves and red strikes for mistakes"><g id="notes"></g><path id="line" stroke="#222" stroke-width="1.7" d=""/></svg>
+<div class="row"><small style="color:#345477" id="white"></small><small id="black"></small></div>
+<p id="hint">Each dash is a move. Higher dashes play higher notes. Select a point in the score to hear it. Only White’s moves get accents in this version.</p>
+<div class="buttons"><button data-t="0">Opening</button><button data-t="10">Two accents</button><button data-t="34">Clock race</button></div>
+<div class="row"><span id="good" style="color:#275b47"></span><span id="bad" style="color:#914521"></span></div></section></main>
+<footer><span>James Olaitan &nbsp; / &nbsp; CS156 &nbsp; · &nbsp; Cell M10</span><span>Game 149621891317 · Pieces by Cburnett via python-chess</span></footer>
+<script>
+const events=__MOVES__, audioFiles=__AUDIO__, $=s=>document.getElementById(s),player=$('player'),genre=$('genre')
+const labels={Cinematic:['Piano','Strings','Harp','Timpani'],Jazz:['Electric piano','Bass','Keys and cymbal','Cross-stick'],Electronic:['Lead','Low synth','Arpeggio','Bass slide']};
+let last=-1, selected, width=47.65;
+function draw(i){
+ let e=events[i]||{squares:'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR',last:[],w:60,b:60,san:'Opening',bpm:64},s='',j=0
+ for(let c of e.squares.replaceAll('/','').replace(/[1-8]/g,n=>'.'.repeat(Number(n)))){
+  let x=j%8,y=Math.floor(j/8),fill=e.last.includes(j)?'#deb879':((x+y)%2?'#93ac98':'#efe8d4')
+  s+='<rect x="'+(x*45)+'" y="'+(y*45)+'" width="45" height="45" fill="'+fill+'"/>'
+  if(c!=='.')s+='<use href="#p'+c+'" x="'+x*45+'" y="'+y*45+'"/>'
+  j++
+ }
+ $('squares').innerHTML=s
+ for(let k of ['w','b'])$(k).textContent=(k==='w'?'White   ':'Black   ')+e[k].toFixed(1)+' s'
+ $('move').textContent=e.san;$('bpm').textContent=e.bpm+' bpm'
+ let a=events.slice(0,i+1).reverse().find(x=>x.flag&&player.currentTime-x.t<.84)
+ $('mark').textContent=a?(a.flag==='great'? '▲ '+a.san+' · Great move · gap '+a.gap.toFixed(3):'● '+a.san+' · Mistake or blunder · loss '+a.loss.toFixed(3)):''
+ $('mark').style.color=a?.flag==='great'?'#275b47':'#914521';last=i
+}
+function update(){let t=player.currentTime,i=events.findLastIndex(e=>e.t<=t);if(last!==i||player.paused||$('mark').textContent)draw(i);let x=t*500/width;$('line').setAttribute('d','M'+x+' 0v130')}
+function loop(){update();if(!player.paused)requestAnimationFrame(loop)}
+function change(){
+ let t=player.currentTime,wasPlaying=!player.paused
+ selected=genre.value
+ let [w,b,g,r]=labels[selected]
+ $('white').textContent='White  /  '+w;$('black').textContent='Black  /  '+b
+ $('good').textContent='▲ Great · '+g;$('bad').textContent='● Error · '+r
+ player.onloadedmetadata=()=>{
+  width=player.duration;player.currentTime=t
+  $('notes').innerHTML=events.map(e=>{let x=500*e.t/width,y=104-(e.pitch-44)*1.95
+   return '<path d="M'+x+' '+y+'h3" stroke="'+(e.white?'#345477':'#275b47')+'" stroke-width="4"/>'+(e.flag==='great'?'<path fill="#275b47" d="M'+x+' 6l-4 9h8z"/>':e.flag==='error'?'<circle cx="'+x+'" cy="118" r="4" fill="#914521"/>':'')
+  }).join('');update()
+ }
+ player.src=audioFiles[selected];if(wasPlaying)player.play()
+}
+genre.onchange=change;player.onplay=loop;player.onseeked=update;player.onpause=update
+function jump(t){player.currentTime=t;player.play()}
+$('score').onclick=e=>{let r=$('score').getBoundingClientRect();jump(width*(e.clientX-r.left)/r.width)}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>jump(+b.dataset.t))
+draw(-1);change()
+</script></html>

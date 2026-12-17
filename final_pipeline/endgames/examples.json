@@ -1,0 +1,90 @@
+[
+  {
+    "dtz": 7,
+    "fen": "3k4/8/8/8/8/4PK2/8/8 w - - 0 1",
+    "id": 1,
+    "move_dtz": {
+      "e3e4": 0,
+      "f3e2": 0,
+      "f3e4": 6,
+      "f3f2": 0,
+      "f3f4": 6,
+      "f3g2": 0,
+      "f3g3": 0,
+      "f3g4": 8
+    },
+    "move_wdl": {
+      "e3e4": 0,
+      "f3e2": 0,
+      "f3e4": 2,
+      "f3f2": 0,
+      "f3f4": 2,
+      "f3g2": 0,
+      "f3g3": 0,
+      "f3g4": 2
+    },
+    "pawn": "white",
+    "san": {
+      "e3e4": "e4",
+      "f3e2": "Ke2",
+      "f3e4": "Ke4",
+      "f3f2": "Kf2",
+      "f3f4": "Kf4",
+      "f3g2": "Kg2",
+      "f3g3": "Kg3",
+      "f3g4": "Kg4"
+    },
+    "task": "win",
+    "turn": "white",
+    "wdl": 2,
+    "decisions": {
+      "A": "Kg3",
+      "A400": "e4",
+      "A800": "e4",
+      "B": "Kf2",
+      "B400": "e4",
+      "B800": "e4",
+      "supervised": "e4",
+      "supervised400": "e4",
+      "supervised800": "e4",
+      "anchored400": "e4",
+      "encoder": "e4",
+      "decoder": "e4"
+    }
+  },
+  {
+    "dtz": 0,
+    "fen": "k7/2P5/8/8/1K6/8/8/8 b - - 0 1",
+    "id": 2,
+    "move_dtz": {
+      "a8a7": -1,
+      "a8b7": 0
+    },
+    "move_wdl": {
+      "a8a7": -2,
+      "a8b7": 0
+    },
+    "pawn": "white",
+    "san": {
+      "a8a7": "Ka7",
+      "a8b7": "Kb7"
+    },
+    "task": "draw",
+    "turn": "black",
+    "wdl": 0,
+    "decisions": {
+      "A": "Kb7",
+      "A400": "Kb7",
+      "A800": "Kb7",
+      "B": "Kb7",
+      "B400": "Kb7",
+      "B800": "Kb7",
+      "supervised": "Kb7",
+      "supervised400": "Kb7",
+      "supervised800": "Kb7",
+      "anchored400": "Kb7",
+      "encoder": "Ka7",
+      "decoder": "Kb7"
+    }
+  }
+]

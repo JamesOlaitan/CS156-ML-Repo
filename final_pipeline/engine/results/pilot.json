@@ -1,0 +1,72 @@
+[
+  {
+    "device": "cpu",
+    "batch": 1,
+    "width": 8,
+    "sims": 400,
+    "s": 0.05280812503769994,
+    "simulations_per_s": 7574.591972626151,
+    "ms_per_board": 52.80812503769994,
+    "avg_depth": 4.155
+  },
+  {
+    "device": "cpu",
+    "batch": 16,
+    "width": 8,
+    "sims": 400,
+    "s": 0.7183356250170618,
+    "simulations_per_s": 8909.484337280346,
+    "ms_per_board": 44.895976563566364,
+    "avg_depth": 4.09375
+  },
+  {
+    "device": "mps",
+    "batch": 1,
+    "width": 8,
+    "sims": 400,
+    "s": 0.2828585000243038,
+    "simulations_per_s": 1414.1346290305264,
+    "ms_per_board": 282.8585000243038,
+    "avg_depth": 4.155
+  },
+  {
+    "device": "mps",
+    "batch": 16,
+    "width": 8,
+    "sims": 400,
+    "s": 0.4684092500247061,
+    "simulations_per_s": 13663.265615831528,
+    "ms_per_board": 29.275578126544133,
+    "avg_depth": 4.09375
+  },
+  {
+    "device": "mps",
+    "batch": 64,
+    "width": 4,
+    "sims": 400,
+    "s": 0.6826840001158416,
+    "simulations_per_s": 37499.04786937448,
+    "ms_per_board": 10.666937501810025,
+    "avg_depth": 3.836875
+  },
+  {
+    "device": "mps",
+    "batch": 64,
+    "width": 8,
+    "sims": 400,
+    "s": 0.4200551670510322,
+    "simulations_per_s": 60944.375901201274,
+    "ms_per_board": 6.563361985172378,
+    "avg_depth": 3.75375
+  },
+  {
+    "device": "mps",
+    "batch": 128,
+    "width": 4,
+    "sims": 400,
+    "s": 0.9961754172109067,
+    "simulations_per_s": 51396.57043871834,
+    "ms_per_board": 7.782620446960209,
+    "avg_depth": 3.84896484375
+  }
+]

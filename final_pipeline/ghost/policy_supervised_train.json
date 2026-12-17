@@ -1,0 +1,13 @@
+{
+  "model": "supervised",
+  "hash_state": "e766457dbedf8c3415930516d9f3fb72117361aac33f5e70817d299dc602a4b1",
+  "trial_hash": "e7f57cd394a798806eb33f70276c4f9c7116295e25e1cd8beccf33aab55d8d01",
+  "settings": {
+    "sims": 0,
+    "depth": 32,
+    "width": 8
+  },
+  "device": "cpu",
+  "seconds": 0.6471785421017557,
+  "n": 2432
+}

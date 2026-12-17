@@ -1,0 +1,6 @@
+model,positions,common_legal,raw_legal,matches,median_first_legal_rank,other_illegal,legal,no_friendly_piece,occupied_by_friend,stationary
+B_supervised,1444,407,407,420,3.0,1036,407.0,1.0,0.0,0.0
+decoder_masked,1444,0,0,418,857.0,18,0.0,1417.0,8.0,1.0
+decoder_primary,1444,352,239,429,5.0,1205,239.0,0.0,0.0,0.0
+encoder_masked,1444,1,1,455,265.0,51,1.0,1392.0,0.0,0.0
+encoder_primary,1444,456,456,437,3.0,988,456.0,0.0,0.0,0.0

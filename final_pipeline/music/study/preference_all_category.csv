@@ -1,0 +1,7 @@
+genre,all_category,size,mean
+Cinematic,both,12,-0.002808842646829008
+Cinematic,errors,4,0.008426558831739275
+Electronic,both,12,0.1261127181464794
+Electronic,errors,4,-0.3783382362147134
+Jazz,both,12,0.05004692476094847
+Jazz,errors,4,-0.15014078435363673

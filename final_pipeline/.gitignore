@@ -1,0 +1,14 @@
+.local/
+**/__pycache__/
+*.pyc
+*.sqlite*
+.DS_Store
+/review/
+/The_Last_Tenth.zip
+*.log
+**/cache/
+**/.cache/
+**/.ipynb_checkpoints/
+/fresh/weights/
+/ghost/weights/
+/music/The_Last_Tenth.ipynb

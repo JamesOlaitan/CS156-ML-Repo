@@ -1,0 +1,150 @@
+{
+  "archive_sha256": "7472f38e4f383440e4b65a9942c2285039b96d569140c2abaa41e01ed8bb008d",
+  "train": {
+    "raw": {
+      "games": 2110,
+      "turns": 71168,
+      "results": {
+        "won_on_time": 786,
+        "checkmate": 720,
+        "lost_on_time": 429,
+        "other": 79,
+        "resignation": 58,
+        "material_draw": 38
+      },
+      "responses": {
+        "moved": 70113,
+        "flag_before_reply": 785,
+        "checkmate": 168,
+        "resignation": 44,
+        "material_draw": 32,
+        "other": 26
+      },
+      "completed_replies": 70113,
+      "opponent_at_most_10": 8734,
+      "excluded_games": [
+        "149621891317"
+      ]
+    },
+    "eligible": {
+      "games": 2109,
+      "turns": 71104,
+      "results": {
+        "won_on_time": 786,
+        "checkmate": 720,
+        "lost_on_time": 428,
+        "other": 79,
+        "resignation": 58,
+        "material_draw": 38
+      },
+      "responses": {
+        "moved": 70049,
+        "flag_before_reply": 785,
+        "checkmate": 168,
+        "resignation": 44,
+        "material_draw": 32,
+        "other": 26
+      },
+      "completed_replies": 70049,
+      "opponent_at_most_10": 8712,
+      "excluded_games": []
+    }
+  },
+  "validation": {
+    "raw": {
+      "games": 72,
+      "turns": 2446,
+      "results": {
+        "won_on_time": 30,
+        "lost_on_time": 19,
+        "checkmate": 17,
+        "resignation": 4,
+        "other": 1,
+        "material_draw": 1
+      },
+      "responses": {
+        "moved": 2407,
+        "flag_before_reply": 30,
+        "checkmate": 6,
+        "resignation": 2,
+        "material_draw": 1
+      },
+      "completed_replies": 2407,
+      "opponent_at_most_10": 293,
+      "excluded_games": [
+        "172363261062"
+      ]
+    },
+    "eligible": {
+      "games": 71,
+      "turns": 2424,
+      "results": {
+        "won_on_time": 30,
+        "lost_on_time": 19,
+        "checkmate": 16,
+        "resignation": 4,
+        "other": 1,
+        "material_draw": 1
+      },
+      "responses": {
+        "moved": 2385,
+        "flag_before_reply": 30,
+        "checkmate": 6,
+        "resignation": 2,
+        "material_draw": 1
+      },
+      "completed_replies": 2385,
+      "opponent_at_most_10": 293,
+      "excluded_games": []
+    }
+  },
+  "test": {
+    "raw": {
+      "games": 93,
+      "turns": 3276,
+      "results": {
+        "checkmate": 30,
+        "won_on_time": 30,
+        "lost_on_time": 26,
+        "resignation": 4,
+        "other": 2,
+        "material_draw": 1
+      },
+      "responses": {
+        "moved": 3228,
+        "flag_before_reply": 30,
+        "checkmate": 14,
+        "resignation": 3,
+        "other": 1
+      },
+      "completed_replies": 3228,
+      "opponent_at_most_10": 392,
+      "excluded_games": [
+        "187559924502",
+        "187561403378"
+      ]
+    },
+    "eligible": {
+      "games": 91,
+      "turns": 3198,
+      "results": {
+        "won_on_time": 30,
+        "checkmate": 29,
+        "lost_on_time": 25,
+        "resignation": 4,
+        "other": 2,
+        "material_draw": 1
+      },
+      "responses": {
+        "moved": 3150,
+        "flag_before_reply": 30,
+        "checkmate": 14,
+        "resignation": 3,
+        "other": 1
+      },
+      "completed_replies": 3150,
+      "opponent_at_most_10": 388,
+      "excluded_games": []
+    }
+  }
+}

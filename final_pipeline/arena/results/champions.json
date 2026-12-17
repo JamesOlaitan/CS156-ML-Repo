@@ -1,0 +1,10 @@
+{
+ "bullet": {
+  "transformer": "decoder",
+  "engine": "B400"
+ },
+ "rapid": {
+  "transformer": "encoder",
+  "engine": "B400"
+ }
+}

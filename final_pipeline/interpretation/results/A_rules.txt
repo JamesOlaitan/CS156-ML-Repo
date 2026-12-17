@@ -1,0 +1,46 @@
+|--- capture <= 0.50
+|   |--- rank <= 3.50
+|   |   |--- square_distance <= 1.50
+|   |   |   |--- king_distance <= 5.50
+|   |   |   |   |--- value: [-0.65]
+|   |   |   |--- king_distance >  5.50
+|   |   |   |   |--- value: [-0.85]
+|   |   |--- square_distance >  1.50
+|   |   |   |--- mover <= 4.00
+|   |   |   |   |--- value: [-1.27]
+|   |   |   |--- mover >  4.00
+|   |   |   |   |--- value: [-0.84]
+|   |--- rank >  3.50
+|   |   |--- mover <= 4.00
+|   |   |   |--- square_distance <= 2.50
+|   |   |   |   |--- value: [-0.11]
+|   |   |   |--- square_distance >  2.50
+|   |   |   |   |--- value: [-0.70]
+|   |   |--- mover >  4.00
+|   |   |   |--- rank <= 4.50
+|   |   |   |   |--- value: [-0.76]
+|   |   |   |--- rank >  4.50
+|   |   |   |   |--- value: [-0.60]
+|--- capture >  0.50
+|   |--- victim <= 4.00
+|   |   |--- square_distance <= 3.50
+|   |   |   |--- victim <= 2.00
+|   |   |   |   |--- value: [0.65]
+|   |   |   |--- victim >  2.00
+|   |   |   |   |--- value: [1.00]
+|   |   |--- square_distance >  3.50
+|   |   |   |--- square_distance <= 5.50
+|   |   |   |   |--- value: [0.24]
+|   |   |   |--- square_distance >  5.50
+|   |   |   |   |--- value: [0.66]
+|   |--- victim >  4.00
+|   |   |--- square_distance <= 3.50
+|   |   |   |--- mover <= 4.00
+|   |   |   |   |--- value: [1.39]
+|   |   |   |--- mover >  4.00
+|   |   |   |   |--- value: [1.73]
+|   |   |--- square_distance >  3.50
+|   |   |   |--- king_distance <= 2.50
+|   |   |   |   |--- value: [0.82]
+|   |   |   |--- king_distance >  2.50
+|   |   |   |   |--- value: [1.45]

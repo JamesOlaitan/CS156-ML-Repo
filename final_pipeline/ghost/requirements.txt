@@ -1,0 +1,11 @@
+chess==1.11.2
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pyzstd==0.19.1
+maia2==0.11.0
+torch==2.8.0
+
+threadpoolctl==3.8.0

@@ -1,0 +1,57 @@
+[
+  {
+    "arm": "A",
+    "rounds": 24,
+    "positions": 147456,
+    "distinct_positions": 141692,
+    "simulations": 58982400,
+    "inherited": 25407562,
+    "new_inputs": 58103455,
+    "updates": 2304,
+    "reasons": {
+      "CHECKMATE": 491,
+      "THREEFOLD": 126,
+      "INSUFFICIENT_MATERIAL": 165,
+      "FIFTY_MOVES": 74,
+      "STALEMATE": 1
+    },
+    "ended": 857,
+    "completed": 857,
+    "live": 64,
+    "decisive": 491,
+    "white_wins": 246,
+    "black_wins": 245,
+    "unresolved_positions": 7161,
+    "resolved_positions": 140295,
+    "seconds": 1648.2312291674316,
+    "learning_seconds": 63.560292958747596
+  },
+  {
+    "arm": "B",
+    "rounds": 24,
+    "positions": 147456,
+    "distinct_positions": 143711,
+    "simulations": 58982400,
+    "inherited": 29324677,
+    "new_inputs": 58277291,
+    "updates": 2304,
+    "reasons": {
+      "CHECKMATE": 699,
+      "THREEFOLD": 42,
+      "FIFTY_MOVES": 105,
+      "INSUFFICIENT_MATERIAL": 23,
+      "CUT": 6,
+      "STALEMATE": 1
+    },
+    "ended": 876,
+    "completed": 870,
+    "live": 64,
+    "decisive": 699,
+    "white_wins": 363,
+    "black_wins": 336,
+    "unresolved_positions": 10655,
+    "resolved_positions": 136801,
+    "seconds": 1532.6062365421094,
+    "learning_seconds": 64.44215825153515
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "sources": {
+    "nov.json": "cd1c0f8855993dc27cec32e0633e1f4c72a42c42a5f7e672af58592cf2b40fb2",
+    "dec.json": "c6306a9a42a5c8cc14367deb2dd1fb0f0a8d96107bb1b5196df86f470d9ea142"
+  },
+  "after_timestamp": 1795589965,
+  "removed_music_reviews": [
+    "https://www.chess.com/game/live/189258573984",
+    "https://www.chess.com/game/live/189259932020",
+    "https://www.chess.com/game/live/189770687526"
+  ],
+  "old_snapshot": 3543,
+  "recent_games": 100,
+  "splits": {
+    "bullet_train": {
+      "games": 16,
+      "start_utc": "2026-12-16T06:13:53+00:00",
+      "end_utc": "2026-12-16T22:56:55+00:00",
+      "sampled_games": 16,
+      "sampled_turns": 192,
+      "novel_turns": 186,
+      "earlier_opponent_rating": 12
+    },
+    "bullet_validation": {
+      "games": 4,
+      "start_utc": "2026-12-16T22:57:03+00:00",
+      "end_utc": "2026-12-16T23:04:29+00:00",
+      "sampled_games": 4,
+      "sampled_turns": 46,
+      "novel_turns": 44,
+      "earlier_opponent_rating": 24
+    },
+    "bullet_test": {
+      "games": 7,
+      "start_utc": "2026-12-16T23:04:40+00:00",
+      "end_utc": "2026-12-16T23:19:44+00:00",
+      "sampled_games": 7,
+      "sampled_turns": 84,
+      "novel_turns": 84,
+      "earlier_opponent_rating": 0
+    },
+    "rapid_train": {
+      "games": 43,
+      "start_utc": "2026-11-27T01:03:52+00:00",
+      "end_utc": "2026-12-13T00:07:55+00:00",
+      "sampled_games": 43,
+      "sampled_turns": 501,
+      "novel_turns": 492,
+      "earlier_opponent_rating": 12
+    },
+    "rapid_validation": {
+      "games": 11,
+      "start_utc": "2026-12-13T00:08:10+00:00",
+      "end_utc": "2026-12-15T02:31:20+00:00",
+      "sampled_games": 11,
+      "sampled_turns": 119,
+      "novel_turns": 119,
+      "earlier_opponent_rating": 7
+    },
+    "rapid_test": {
+      "games": 19,
+      "start_utc": "2026-12-15T02:31:35+00:00",
+      "end_utc": "2026-12-16T20:51:20+00:00",
+      "sampled_games": 19,
+      "sampled_turns": 211,
+      "novel_turns": 208,
+      "earlier_opponent_rating": 0
+    }
+  },
+  "replay": {
+    "all_personal_turns_in_replayed_games": 3436,
+    "personal_turns_outside_move_window": 835,
+    "eligible_personal_turns": 2581,
+    "eligible_personal_turns_not_sampled_due_to_cap": 1428,
+    "forced_personal_turns_in_move_window": 20
+  },
+  "binary_sha256": "8eed61129d1493c5d1f2fd9323f0c54c47ac49319911fbde18c6b9c87e8b13c5",
+  "eligible_before_review_filter": 103,
+  "review_eligibility": [
+    {
+      "url": "https://www.chess.com/game/live/189258573984",
+      "format": "rapid",
+      "time_control": "600",
+      "rated": true,
+      "rules": "chess",
+      "eligible_before_review_filter": true,
+      "start_utc": "2026-12-10T18:30:39+00:00",
+      "end_utc": "2026-12-10T18:37:44+00:00"
+    },
+    {
+      "url": "https://www.chess.com/game/live/189259932020",
+      "format": "rapid",
+      "time_control": "600",
+      "rated": true,
+      "rules": "chess",
+      "eligible_before_review_filter": true,
+      "start_utc": "2026-12-10T18:46:28+00:00",
+      "end_utc": "2026-12-10T19:02:40+00:00"
+    },
+    {
+      "url": "https://www.chess.com/game/live/189770687526",
+      "format": "rapid",
+      "time_control": "600",
+      "rated": true,
+      "rules": "chess",
+      "eligible_before_review_filter": true,
+      "start_utc": "2026-12-15T22:39:51+00:00",
+      "end_utc": "2026-12-15T22:57:31+00:00"
+    }
+  ]
+}
